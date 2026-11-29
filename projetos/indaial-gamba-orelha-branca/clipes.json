@@ -1,0 +1,18 @@
+{
+  "alvo": 21.5,
+  "total": 12.18,
+  "clipes": [
+    {
+      "arquivo": "work/indaial-gamba-orelha-branca/clipe-01.mp4",
+      "duracao": 12.18,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "gamba-warnow.mov",
+        "inicio": 0,
+        "fim": 12.18,
+        "nota": 34
+      }
+    }
+  ]
+}

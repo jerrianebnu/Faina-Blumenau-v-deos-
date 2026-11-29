@@ -26,6 +26,25 @@ export const cores = {
   terra: '#8A5A33',
 } as const;
 
+/** Estilo oficial Fauna de Blumenau (vídeo de referência do jacu). */
+export const estiloFauna = {
+  /** Sol amarelo da vinheta */
+  sol: '#F5C518',
+  /** Bloco verde atrás da manchete */
+  verdeBloco: '#1E5A31',
+  /** Faixas da manchete */
+  faixa: '#FFFFFF',
+  textoManchete: '#111111',
+  fonteVinheta: 'Quicksand, "Helvetica Neue", Arial, sans-serif',
+  fonteManchete: 'Rubik, "Arial Black", Arial, sans-serif',
+  /** Duração da vinheta de abertura sobre o 1º plano (s) */
+  abertura: 2.2,
+  /** Duração da vinheta de encerramento sobre o último plano (s) */
+  encerramento: 2.6,
+  /** Tela preta ao final (s) */
+  pretoFinal: 0.5,
+} as const;
+
 export const fontes = {
   titulo: '"Cormorant Garamond", "Times New Roman", serif',
   rotulo: 'Montserrat, "Helvetica Neue", Arial, sans-serif',

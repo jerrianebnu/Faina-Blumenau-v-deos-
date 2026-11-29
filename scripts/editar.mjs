@@ -70,6 +70,7 @@ export const projetoDoPedido = (campos) => {
 
   const enq = semAcento(campo(c, 'enquadramento', 'formato') ?? 'auto');
   return {
+    estilo: semAcento(campo(c, 'estilo') ?? 'fauna').startsWith('doc') ? 'documentario' : 'fauna',
     manchete,
     // Extras desligados por padrão — só aparecem se pedidos.
     extras: {
@@ -84,7 +85,8 @@ export const projetoDoPedido = (campos) => {
     },
     local: campo(c, 'local', 'lugar') ?? '',
     narracao,
-    trilha: ehNao(campo(c, 'trilha', 'musica') ?? 'sim') ? '' : 'brand/trilha-ambiente.m4a',
+    // Som original por padrão; trilha só se pedida.
+    trilha: ehSim(campo(c, 'trilha', 'musica')) ? 'brand/trilha-ambiente.m4a' : '',
     enquadramento: enq.startsWith('inteir') ? 'inteiro' : enq.startsWith('cort') ? 'cortar' : enq.startsWith('desf') ? 'desfocado' : 'auto',
     estabilizar: !ehNao(campo(c, 'estabilizar', 'estabilizacao') ?? 'sim'),
     cor: semAcento(campo(c, 'cor') ?? 'natural').startsWith('doc') ? 'documentario' : 'natural',

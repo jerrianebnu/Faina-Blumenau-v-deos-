@@ -19,13 +19,27 @@ As características reais dos animais devem ser preservadas integralmente:
 - Não inventar dados científicos: se o nome científico não foi informado e você não tiver certeza,
   deixe vazio e avise o usuário.
 
-## Padrão visual (não alterar sem pedido)
+## Padrão visual (estilo oficial "fauna" — não alterar sem pedido)
 
-- Vinheta inicial → melhores cenas → vinheta final com o crédito.
-- Único texto sobre as imagens: a manchete (branca, barra verde). Sem legendas, espécie, local
-  ou textos inferiores, a menos que o usuário peça explicitamente (campos `Legendas: sim`,
-  `Mostrar espécie: sim`, `Mostrar local: sim`).
-- Se o usuário não der manchete, pergunte ou proponha uma curta (até ~5 palavras).
+Referência: vídeo do jacu enviado pelo Fauna de Blumenau.
+- Vinheta de abertura SOBRE o 1º plano: caixa de cantos arredondados (contorno branco),
+  sol amarelo na borda superior e "Fauna de Blumenau" sendo digitado (~2 s).
+- Manchete em CAIXA ALTA, texto preto em faixas brancas (uma por linha) com bloco verde
+  à esquerda, no terço inferior, durante todo o miolo do vídeo. Logo oficial acima dela,
+  só se existir `public/brand/logo.png` (nunca recriar o logo).
+- Vinheta de encerramento igual à abertura sobre o último plano + 0,5 s de preto.
+- Som original do vídeo; trilha só se pedida. Sem legendas/ficha/local, salvo pedido.
+- Vídeo curto (≤ ~20 s): usado inteiro, sem picotar.
+- Estilo alternativo: `Estilo: documentário` (vinhetas em tela verde e manchete serifada).
+
+## Regra da manchete
+
+- Começa SEMPRE pelo local: **nome do bairro** se for em Blumenau; **nome da cidade** se for fora.
+  Ex.: "Indaial: gambá-de-orelha-branca (*Didelphis albiventris*) entra em uma casa no bairro Warnow";
+  "Itoupava Central: …".
+- Frase direta no presente, fiel à informação recebida (texto/foto do usuário). Não inventar fatos.
+- Nome científico entre parênteses e entre asteriscos (`*Didelphis albiventris*`) → itálico, sem caixa alta.
+- Se o usuário mandar uma foto/print com a descrição, use-a só para redigir a manchete.
 
 ## Passo a passo
 

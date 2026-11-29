@@ -31,7 +31,12 @@ export const renderizar = async (slug, {rascunho = false, frames} = {}) => {
 
   log('empacotando projeto Remotion…');
   const serveUrl = await bundle({entryPoint: path.join(RAIZ, 'src', 'index.ts'), publicDir: PUBLIC});
-  const composicao = await selectComposition({serveUrl, id: 'FaunaDoc', inputProps: plano, browserExecutable});
+  const composicao = await selectComposition({
+    serveUrl,
+    id: plano.estilo === 'documentario' ? 'FaunaDoc' : 'FaunaReels',
+    inputProps: plano,
+    browserExecutable,
+  });
   log(`renderizando ${composicao.width}×${composicao.height} · ${composicao.fps} fps · ${(composicao.durationInFrames / composicao.fps).toFixed(1)}s`);
 
   const tmp = destino.replace(/\.mp4$/, '.tmp.mp4');
@@ -85,7 +90,7 @@ export const renderizar = async (slug, {rascunho = false, frames} = {}) => {
       id: 'Capa',
       inputProps: {
         imagem: `work/${slug}/capa-fundo.jpg`,
-        manchete: plano.manchete,
+        manchete: plano.manchete.replace(/\*/g, ''),
       },
       browserExecutable,
     });

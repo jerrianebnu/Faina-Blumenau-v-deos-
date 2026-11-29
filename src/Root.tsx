@@ -5,6 +5,7 @@ import {Capa} from './Capa';
 import {VinhetaAbertura} from './components/VinhetaAbertura';
 import {VinhetaFinal} from './components/VinhetaFinal';
 import {calcularMetadados, FaunaDoc} from './FaunaDoc';
+import {calcularMetadadosReels, FaunaReels} from './FaunaReels';
 import {faunaDocSchema} from './schema';
 
 /**
@@ -15,6 +16,36 @@ import {faunaDocSchema} from './schema';
 export const RemotionRoot: React.FC = () => {
   return (
     <Folder name="Fauna-de-Blumenau">
+      {/* Estilo oficial (padrão) */}
+      <Composition
+        id="FaunaReels"
+        component={FaunaReels}
+        schema={faunaDocSchema}
+        calculateMetadata={calcularMetadadosReels}
+        durationInFrames={450}
+        fps={formato.fps}
+        width={formato.largura}
+        height={formato.altura}
+        defaultProps={{
+          estilo: 'fauna',
+          manchete: 'Indaial: gambá-de-orelha-branca (*Didelphis albiventris*) entra em uma casa no bairro Warnow',
+          logo: '',
+          clipes: [{arquivo: 'work/demo/clipe-01.mp4', duracao: 10, zoom: 'nenhum', velocidade: 1}],
+          layout: 'cheio',
+          extras: {especie: false, legendas: false, local: false},
+          especie: {nomePopular: '', nomeCientifico: '', detalhe: ''},
+          local: '',
+          narracao: '',
+          narracaoInicio: 0,
+          trilha: '',
+          volumeTrilha: 0.3,
+          volumeAmbiente: 1,
+          legendas: [],
+          credito: '',
+          assinatura: '',
+        }}
+      />
+      {/* Estilo alternativo "documentário" */}
       <Composition
         id="FaunaDoc"
         component={FaunaDoc}
@@ -25,7 +56,9 @@ export const RemotionRoot: React.FC = () => {
         width={formato.largura}
         height={formato.altura}
         defaultProps={{
+          estilo: 'documentario',
           manchete: 'Guardiões da Mata Atlântica',
+          logo: '',
           clipes: [
             {arquivo: 'work/demo/clipe-01.mp4', duracao: 5, zoom: 'nenhum', velocidade: 1},
             {arquivo: 'work/demo/clipe-02.mp4', duracao: 5, zoom: 'nenhum', velocidade: 1},

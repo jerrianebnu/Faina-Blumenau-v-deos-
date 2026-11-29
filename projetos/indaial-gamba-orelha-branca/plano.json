@@ -1,0 +1,33 @@
+{
+  "estilo": "fauna",
+  "manchete": "Indaial: gambá-de-orelha-branca (*Didelphis albiventris*) entra em uma casa no bairro Warnow",
+  "logo": "",
+  "clipes": [
+    {
+      "arquivo": "work/indaial-gamba-orelha-branca/clipe-01.mp4",
+      "duracao": 12.18,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "Gambá-de-orelha-branca",
+    "nomeCientifico": "Didelphis albiventris",
+    "detalhe": ""
+  },
+  "local": "Bairro Warnow · Indaial/SC",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

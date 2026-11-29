@@ -6,12 +6,15 @@ Só o **Link** é obrigatório.
 ```
 Link: https://drive.google.com/file/d/XXXXXXXX/view?usp=sharing
 Link: https://drive.google.com/file/d/YYYYYYYY/view?usp=sharing
-Manchete: Guardiões da Mata Atlântica
-Crédito final: Imagens: Seu Nome
+Manchete: Indaial: gambá-de-orelha-branca (*Didelphis albiventris*) entra em uma casa no bairro Warnow
 ```
 
-O vídeo sai assim: **vinheta inicial (2,6 s) → melhores cenas, com a manchete no primeiro plano → vinheta final com o crédito**.
-Nenhum outro texto aparece sobre as imagens.
+O vídeo sai no estilo oficial: **vinheta com sol sobre a 1ª cena → manchete em faixas brancas com bloco verde
+(+ logo) → vinheta sobre a última cena → preto**. Vídeos curtos são usados inteiros, com o som original.
+
+**Regra da manchete:** comece pelo **bairro** (se for em Blumenau) ou pela **cidade** (se for fora).
+Nome científico entre `*asteriscos*` sai em itálico. Se preferir, mande só a descrição (ou um print)
+e o Claude redige a manchete.
 
 ## Campos opcionais
 
@@ -21,7 +24,8 @@ Nenhum outro texto aparece sobre as imagens.
 | Assinatura | linha extra na vinheta final (ex.: `@faunadeblumenau`) | vazio |
 | Enquadramento | `automático` (horizontal aparece inteiro) · `cortar` (preenche a tela) | automático |
 | Estabilizar | `sim` / `não` | sim |
-| Trilha | `sim` / `não` (trilha ambiente suave; o som original é mantido) | sim |
+| Trilha | `sim` / `não` (trilha ambiente suave por baixo do som original) | não |
+| Estilo | `fauna` (oficial) · `documentário` (alternativo, vinhetas em tela verde) | fauna |
 
 ### Só quando você pedir (desligados no padrão)
 

@@ -21,8 +21,12 @@ export const clipeSchema = z.object({
 });
 
 export const faunaDocSchema = z.object({
-  /** Manchete principal (único texto sobre as imagens no padrão). */
+  /** "fauna" = estilo oficial (caixa com sol, faixas brancas, logo); "documentario" = alternativo. */
+  estilo: z.enum(['fauna', 'documentario']),
+  /** Manchete principal. "*texto*" = itálico (ex.: nome científico). */
   manchete: z.string(),
+  /** Logo oficial em public/ (PNG transparente) ou vazio. */
+  logo: z.string(),
   clipes: z.array(clipeSchema),
   /** "faixa": vídeo horizontal inteiro no centro → manchete na área livre acima. */
   layout: z.enum(['cheio', 'faixa']),

@@ -123,11 +123,27 @@ export const preparar = async (slug, {duracao} = {}) => {
   const transicao = 0.5;
   const necessario =
     Number(duracao ?? projeto.duracaoAlvo ?? 0) ||
-    (narr ? narr.duracao + (projeto.narracaoInicio ?? 0.8) + 1.8 : 20);
+    (narr?.duracao > 0 ? narr.duracao + (projeto.narracaoInicio ?? 0.8) + 1.8 : 20);
   const trechos = escolherTrechos(analise, necessario + 3 * transicao, projeto.selecao ?? {});
   // Recalcula com o nº real de transições.
   const alvoFinal = necessario + trechos.length * transicao;
-  const trechosFinais = escolherTrechos(analise, alvoFinal, projeto.selecao ?? {});
+  let trechosFinais = escolherTrechos(analise, alvoFinal, projeto.selecao ?? {});
+  // Material curto (soma ≤ alvo, ou "selecao.inteiro": true): usa cada vídeo inteiro,
+  // sem picotar — preserva a ação contínua do animal.
+  const totalFontes = analise.fontes.reduce((s, f) => s + f.duracao, 0);
+  if (projeto.selecao?.inteiro === true || (projeto.selecao?.inteiro !== false && totalFontes <= alvoFinal + 2)) {
+    trechosFinais = analise.fontes.map((f) => {
+      const notas = analise.candidatos.filter((c) => c.arquivo === f.arquivo).map((c) => c.nota);
+      return {
+        arquivo: f.arquivo,
+        inicio: 0,
+        fim: +(f.duracao - 0.05).toFixed(2),
+        duracao: +(f.duracao - 0.05).toFixed(2),
+        nota: notas.length ? Math.max(...notas) : null,
+      };
+    });
+    log(`material curto (${totalFontes.toFixed(1)}s): usando ${trechosFinais.length} vídeo(s) inteiro(s)`);
+  }
 
   const dirSaida = ensureDir(path.join(PUBLIC, 'work', slug));
   const tmp = ensureDir(path.join(RAIZ, '.cache', slug));
@@ -156,7 +172,7 @@ export const preparar = async (slug, {duracao} = {}) => {
   }
   const total = clipes.reduce((s, c) => s + c.duracao, 0);
   if (total < alvoFinal - 0.5) {
-    log(`atenção: material insuficiente (${total.toFixed(1)}s de ${alvoFinal.toFixed(1)}s). O último plano será estendido em câmera lenta.`);
+    log(`atenção: material insuficiente (${total.toFixed(1)}s de ${alvoFinal.toFixed(1)}s). Velocidade real mantida; o vídeo fica mais curto.`);
   }
   writeFileSync(path.join(dirProjeto, 'clipes.json'), JSON.stringify({alvo: alvoFinal, total, clipes}, null, 2));
   log(`${clipes.length} clipes (${total.toFixed(1)}s) → public/work/${slug}/`);

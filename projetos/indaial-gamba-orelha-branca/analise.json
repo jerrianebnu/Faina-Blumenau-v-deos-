@@ -1,0 +1,80 @@
+{
+  "projeto": "indaial-gamba-orelha-branca",
+  "geradoEm": "2026-11-29T02:04:06.946Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "gamba-warnow.mov",
+      "duracao": 12.231667,
+      "largura": 464,
+      "altura": 832,
+      "fps": 30.004087750374712,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "gamba-warnow.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.04,
+      "duracao": 4.04,
+      "nota": 34,
+      "metricas": {
+        "nitidez": 0.24,
+        "exposicao": 0.96,
+        "cor": 0.32,
+        "estabilidade": 0,
+        "blur": 7.34,
+        "luma": 121.8,
+        "saturacao": 17.9,
+        "variacao": 28.89
+      }
+    },
+    {
+      "arquivo": "gamba-warnow.mov",
+      "cena": 1,
+      "inicio": 8.09,
+      "fim": 12.13,
+      "duracao": 4.04,
+      "nota": 33.5,
+      "metricas": {
+        "nitidez": 0.2,
+        "exposicao": 0.94,
+        "cor": 0.38,
+        "estabilidade": 0,
+        "blur": 7.62,
+        "luma": 112.4,
+        "saturacao": 21.1,
+        "variacao": 31.72
+      }
+    },
+    {
+      "arquivo": "gamba-warnow.mov",
+      "cena": 1,
+      "inicio": 4.04,
+      "fim": 8.09,
+      "duracao": 4.04,
+      "nota": 30.1,
+      "metricas": {
+        "nitidez": 0.13,
+        "exposicao": 0.96,
+        "cor": 0.32,
+        "estabilidade": 0,
+        "blur": 8.09,
+        "luma": 113.6,
+        "saturacao": 17.8,
+        "variacao": 39.68
+      }
+    }
+  ]
+}

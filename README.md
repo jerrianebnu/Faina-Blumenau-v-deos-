@@ -35,14 +35,17 @@ npm run whisper:instalar # compila whisper.cpp e baixa o modelo "small" (≈490 
    A skill `fauna-editar` faz o resto e devolve o MP4 na conversa.
 3. Ou, no terminal: `npm run editar -- pedido.txt` (modelo em [`PEDIDO-MODELO.md`](PEDIDO-MODELO.md)).
 
-## Padrão visual
+## Padrão visual (estilo oficial "fauna")
 
-**Vinheta inicial (2,6 s) → melhores cenas → vinheta final (2,6 s).**
+Baseado no vídeo de referência do Fauna de Blumenau (jacu):
 
-- Único texto sobre as imagens: a **manchete** — branca, com barra vertical verde ao lado, por ~4,5 s no primeiro plano.
-- Sem legendas, nome de espécie, local ou textos inferiores — a não ser que o pedido ligue (`Legendas: sim`, `Mostrar espécie: sim`, `Mostrar local: sim`).
-- Vinhetas: fundo verde-mata, barra verde + “FAUNA / DE BLUMENAU”; a final tem o crédito. Exporte-as soltas com `npm run vinhetas`.
-- Identidade centralizada em `src/brand/theme.ts` (cor `verde` da barra, fontes, tempos).
+- **Abertura sobre a 1ª cena:** caixa arredondada com contorno branco, sol amarelo e “Fauna de Blumenau” digitado (Quicksand).
+- **Manchete:** CAIXA ALTA preta em faixas brancas + bloco verde (Rubik), no terço inferior, durante o vídeo.
+  Começa pelo **bairro** (Blumenau) ou pela **cidade** (fora). `*Nome científico*` sai em itálico.
+- **Logo oficial** acima da manchete — coloque o PNG transparente em `public/brand/logo.png`.
+- **Encerramento** igual à abertura sobre a última cena + 0,5 s de preto. Som original; trilha só se pedida.
+- Estilo alternativo `documentario` (vinhetas em tela verde, manchete serifada) continua disponível.
+- Cores e tempos em `src/brand/theme.ts` (`estiloFauna`); componentes em `src/components/fauna/`.
 
 ## Integridade das imagens
 

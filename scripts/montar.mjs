@@ -6,7 +6,7 @@
  */
 import {existsSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
-import {argumentos, caminhoProjeto, lerJSON, log} from './lib/util.mjs';
+import {argumentos, caminhoProjeto, lerJSON, log, PUBLIC} from './lib/util.mjs';
 
 const TRANSICAO = 0.5;
 
@@ -39,7 +39,10 @@ export const montar = (slug) => {
     p.credito ?? (p.creditos?.[0] ? `${p.creditos[0].funcao}: ${p.creditos[0].nomes.join(', ')}` : '');
 
   const plano = {
+    estilo: p.estilo ?? 'fauna',
     manchete: p.manchete ?? p.titulo ?? '',
+    // Logo oficial: só se o arquivo existir (nunca é recriado/gerado).
+    logo: p.logo ?? (existsSync(path.join(PUBLIC, 'brand', 'logo.png')) ? 'brand/logo.png' : ''),
     clipes: clipes.map(({arquivo, duracao, zoom}) => ({
       arquivo,
       duracao,
@@ -57,7 +60,7 @@ export const montar = (slug) => {
     narracaoInicio,
     trilha: p.trilha ?? '',
     volumeTrilha: p.volumeTrilha ?? 0.35,
-    volumeAmbiente: p.volumeAmbiente ?? (narr.arquivo ? 0.3 : 0.9),
+    volumeAmbiente: p.volumeAmbiente ?? (narr.arquivo ? 0.3 : 1),
     legendas: narr.legendas,
     credito,
     assinatura: p.assinatura ?? '',
