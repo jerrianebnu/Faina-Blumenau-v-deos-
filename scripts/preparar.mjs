@@ -1,0 +1,140 @@
+#!/usr/bin/env node
+/**
+ * Cortes automáticos + estabilização + tratamento de cor + reenquadramento 9:16.
+ *
+ * Lê projetos/<projeto>/analise.json, escolhe as melhores janelas (sem sobreposição)
+ * até cobrir a duração necessária, e gera public/work/<projeto>/clipe-NN.mp4
+ * (1080×1920, 30 fps, H.264), prontos para a montagem no Remotion.
+ *
+ * Uso: node scripts/preparar.mjs <projeto> [--duracao 30]
+ */
+import {existsSync, rmSync, writeFileSync} from 'node:fs';
+import path from 'node:path';
+import {argumentos, caminhoProjeto, ensureDir, ffmpeg, lerJSON, log, PUBLIC, RAIZ} from './lib/util.mjs';
+
+const W = 1080;
+const H = 1920;
+const FPS = 30;
+const TONEMAP = 'zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,';
+
+/** Tratamento de cor "documentário": contraste suave, verdes ricos, leve calor. */
+const GRADE =
+  'eq=contrast=1.06:saturation=1.12:gamma=0.98,' +
+  "curves=master='0/0.02 0.25/0.22 0.75/0.79 1/0.98'," +
+  'colorbalance=rs=0.02:bs=-0.03:rh=0.03:bh=-0.02';
+
+const reenquadrar = (modo) =>
+  modo === 'desfocado'
+    ? // Plano inteiro ao centro sobre o próprio vídeo ampliado e desfocado.
+      `split[a][b];[a]scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},gblur=sigma=40,eq=brightness=-0.08[fundo];` +
+      `[b]scale=${W}:-2[frente];[fundo][frente]overlay=(W-w)/2:(H-h)/2`
+    : // Corte central em 9:16 (preenche a tela).
+      `scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H}`;
+
+/** Escolhe trechos com maior nota, sem sobreposição, até atingir a duração-alvo. */
+export const escolherTrechos = (analise, duracaoAlvo, {max = 12, ordem = 'cronologica', maxPorTrecho = 6} = {}) => {
+  const escolhidos = [];
+  let total = 0;
+  for (const c of analise.candidatos) {
+    if (total >= duracaoAlvo || escolhidos.length >= max) break;
+    const sobrepoe = escolhidos.some((e) => e.arquivo === c.arquivo && c.inicio < e.fim && c.fim > e.inicio);
+    if (sobrepoe) continue;
+    const dur = Math.min(c.duracao, maxPorTrecho);
+    // Centraliza o trecho dentro da janela candidata.
+    const inicio = c.inicio + (c.duracao - dur) / 2;
+    escolhidos.push({...c, inicio: +inicio.toFixed(2), fim: +(inicio + dur).toFixed(2), duracao: +dur.toFixed(2)});
+    total += dur;
+  }
+  if (ordem === 'cronologica') {
+    escolhidos.sort((a, b) => a.arquivo.localeCompare(b.arquivo) || a.inicio - b.inicio);
+  }
+  return escolhidos;
+};
+
+const prepararTrecho = async ({origem, trecho, destino, modo, estabilizar, hdr, tmp}) => {
+  const base = `${hdr ? TONEMAP : ''}fps=${FPS},${reenquadrar(modo)},setsar=1`;
+  // Passo 1 — corte preciso + reenquadramento em arquivo intermediário.
+  const inter = path.join(tmp, path.basename(destino, '.mp4') + '-inter.mp4');
+  await ffmpeg([
+    '-ss', String(trecho.inicio), '-t', String(trecho.duracao), '-i', origem,
+    '-filter_complex', `[0:v]${base}[v]`, '-map', '[v]', '-map', '0:a?',
+    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p',
+    '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', inter,
+  ]);
+
+  // Passo 2 — estabilização em duas passadas (vid.stab).
+  let estab = '';
+  if (estabilizar) {
+    const trf = path.join(tmp, path.basename(destino, '.mp4') + '.trf');
+    await ffmpeg(['-i', inter, '-vf', `vidstabdetect=shakiness=6:accuracy=12:result=${trf}`, '-f', 'null', '-']);
+    estab = `vidstabtransform=input=${trf}:smoothing=18:optzoom=1:zoomspeed=0.2:interpol=bicubic,`;
+  }
+
+  // Passo 3 — tratamento de cor, nitidez, fades curtos de áudio e codificação final.
+  await ffmpeg([
+    '-i', inter,
+    '-vf', `${estab}${GRADE},unsharp=5:5:0.6:5:5:0.0,format=yuv420p`,
+    '-af', `afade=t=in:d=0.25,afade=t=out:st=${Math.max(0, trecho.duracao - 0.35)}:d=0.35,loudnorm=I=-23:TP=-2`,
+    '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-maxrate', '24M', '-bufsize', '48M',
+    '-g', '30', '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-movflags', '+faststart', destino,
+  ]);
+  rmSync(inter, {force: true});
+};
+
+export const preparar = async (slug, {duracao} = {}) => {
+  const dirProjeto = caminhoProjeto(slug);
+  const projeto = lerJSON(path.join(dirProjeto, 'projeto.json'));
+  const analise = lerJSON(path.join(dirProjeto, 'analise.json'));
+  const narr = existsSync(path.join(dirProjeto, 'narracao.json'))
+    ? lerJSON(path.join(dirProjeto, 'narracao.json'))
+    : null;
+
+  // Duração-alvo: cobre a narração (+ respiro) somando a sobreposição das transições.
+  const transicao = 0.6;
+  const necessario =
+    Number(duracao ?? projeto.duracaoAlvo ?? 0) ||
+    (narr ? narr.duracao + (projeto.narracaoInicio ?? 0.8) + 1.8 : 20);
+  const trechos = escolherTrechos(analise, necessario + 3 * transicao, projeto.selecao ?? {});
+  // Recalcula com o nº real de transições.
+  const alvoFinal = necessario + trechos.length * transicao;
+  const trechosFinais = escolherTrechos(analise, alvoFinal, projeto.selecao ?? {});
+
+  const dirSaida = ensureDir(path.join(PUBLIC, 'work', slug));
+  const tmp = ensureDir(path.join(RAIZ, '.cache', slug));
+  const info = Object.fromEntries(analise.fontes.map((f) => [f.arquivo, f]));
+  const clipes = [];
+  for (const [i, t] of trechosFinais.entries()) {
+    const nome = `clipe-${String(i + 1).padStart(2, '0')}.mp4`;
+    log(`cortando ${t.arquivo} ${t.inicio}s→${t.fim}s (nota ${t.nota}) → ${nome}`);
+    await prepararTrecho({
+      origem: path.join(RAIZ, 'input', slug, t.arquivo),
+      trecho: t,
+      destino: path.join(dirSaida, nome),
+      modo: projeto.enquadramento ?? 'cortar',
+      estabilizar: projeto.estabilizar !== false,
+      hdr: info[t.arquivo]?.hdr,
+      tmp,
+    });
+    clipes.push({
+      arquivo: `work/${slug}/${nome}`,
+      duracao: t.duracao,
+      zoom: i % 2 === 0 ? 'entrar' : 'sair',
+      origem: {arquivo: t.arquivo, inicio: t.inicio, fim: t.fim, nota: t.nota},
+    });
+  }
+  const total = clipes.reduce((s, c) => s + c.duracao, 0);
+  if (total < alvoFinal - 0.5) {
+    log(`atenção: material insuficiente (${total.toFixed(1)}s de ${alvoFinal.toFixed(1)}s). O último plano será estendido em câmera lenta.`);
+  }
+  writeFileSync(path.join(dirProjeto, 'clipes.json'), JSON.stringify({alvo: alvoFinal, total, clipes}, null, 2));
+  log(`${clipes.length} clipes (${total.toFixed(1)}s) → public/work/${slug}/`);
+  return clipes;
+};
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  const a = argumentos();
+  preparar(a._[0] ?? 'demo', {duracao: a.duracao}).catch((e) => {
+    console.error(e.message);
+    process.exit(1);
+  });
+}

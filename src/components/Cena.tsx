@@ -1,0 +1,36 @@
+import React from 'react';
+import {Video} from '@remotion/media';
+import {AbsoluteFill, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+
+/** Um plano de vídeo em tela cheia com zoom lento (Ken Burns). */
+export const Cena: React.FC<{
+  arquivo: string;
+  zoom: 'entrar' | 'sair' | 'nenhum';
+  velocidade: number;
+  volume: number;
+}> = ({arquivo, zoom, velocidade, volume}) => {
+  const frame = useCurrentFrame();
+  const {durationInFrames} = useVideoConfig();
+  const [de, para] = zoom === 'entrar' ? [1, 1.08] : zoom === 'sair' ? [1.08, 1] : [1, 1];
+
+  return (
+    <AbsoluteFill style={{backgroundColor: 'black', overflow: 'hidden'}}>
+      <AbsoluteFill
+        style={{
+          scale: interpolate(frame, [0, durationInFrames], [de, para], {
+            extrapolateLeft: 'clamp',
+            extrapolateRight: 'clamp',
+          }),
+        }}
+      >
+        <Video
+          src={staticFile(arquivo)}
+          volume={volume}
+          playbackRate={velocidade}
+          objectFit="cover"
+          style={{width: '100%', height: '100%'}}
+        />
+      </AbsoluteFill>
+    </AbsoluteFill>
+  );
+};

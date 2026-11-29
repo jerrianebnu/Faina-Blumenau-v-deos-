@@ -1,0 +1,54 @@
+import {z} from 'zod';
+
+/** Um trecho de legenda (tempo em ms relativo ao início da narração). */
+export const legendaSchema = z.object({
+  text: z.string(),
+  startMs: z.number(),
+  endMs: z.number(),
+  timestampMs: z.number().nullable(),
+  confidence: z.number().nullable(),
+});
+
+export const clipeSchema = z.object({
+  /** Caminho relativo a public/ (ex.: "work/tucano/clipe-01.mp4") */
+  arquivo: z.string(),
+  /** Duração útil do clipe em segundos (já cortado e estabilizado). */
+  duracao: z.number().positive(),
+  /** Pequeno zoom lento (efeito Ken Burns) para dar vida ao plano. */
+  zoom: z.enum(['entrar', 'sair', 'nenhum']),
+  /** Velocidade de reprodução (1 = normal; <1 = câmera lenta). */
+  velocidade: z.number().min(0.25).max(4),
+});
+
+export const creditoSchema = z.object({
+  funcao: z.string(),
+  nomes: z.array(z.string()),
+});
+
+export const faunaDocSchema = z.object({
+  episodio: z.string(),
+  titulo: z.string(),
+  subtitulo: z.string(),
+  especie: z.object({
+    nomePopular: z.string(),
+    nomeCientifico: z.string(),
+    detalhe: z.string(),
+  }),
+  local: z.string(),
+  clipes: z.array(clipeSchema),
+  /** Arquivo de narração em public/ (ou vazio para sem narração). */
+  narracao: z.string(),
+  /** Atraso da narração após o fim da abertura (s). */
+  narracaoInicio: z.number(),
+  /** Trilha de fundo em public/ (ou vazio). */
+  trilha: z.string(),
+  volumeTrilha: z.number().min(0).max(1),
+  /** Volume do som ambiente original dos clipes (natureza). */
+  volumeAmbiente: z.number().min(0).max(1),
+  legendas: z.array(legendaSchema),
+  creditos: z.array(creditoSchema),
+  assinatura: z.string(),
+});
+
+export type FaunaDocProps = z.infer<typeof faunaDocSchema>;
+export type Clipe = z.infer<typeof clipeSchema>;

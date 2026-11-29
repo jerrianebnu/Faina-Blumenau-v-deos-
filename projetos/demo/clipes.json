@@ -1,0 +1,50 @@
+{
+  "alvo": 17.98,
+  "total": 22.1,
+  "clipes": [
+    {
+      "arquivo": "work/demo/clipe-01.mp4",
+      "duracao": 5.9,
+      "zoom": "entrar",
+      "origem": {
+        "arquivo": "IMG_0001.mp4",
+        "inicio": 0,
+        "fim": 5.9,
+        "nota": 81.7
+      }
+    },
+    {
+      "arquivo": "work/demo/clipe-02.mp4",
+      "duracao": 5.65,
+      "zoom": "sair",
+      "origem": {
+        "arquivo": "IMG_0001.mp4",
+        "inicio": 6.25,
+        "fim": 11.9,
+        "nota": 45.2
+      }
+    },
+    {
+      "arquivo": "work/demo/clipe-03.mp4",
+      "duracao": 5.9,
+      "zoom": "entrar",
+      "origem": {
+        "arquivo": "IMG_0002.mov",
+        "inicio": 0,
+        "fim": 5.9,
+        "nota": 62.2
+      }
+    },
+    {
+      "arquivo": "work/demo/clipe-04.mp4",
+      "duracao": 4.65,
+      "zoom": "sair",
+      "origem": {
+        "arquivo": "IMG_0002.mov",
+        "inicio": 6.25,
+        "fim": 10.9,
+        "nota": 77.7
+      }
+    }
+  ]
+}

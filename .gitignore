@@ -1,0 +1,11 @@
+node_modules/
+# Material bruto e saídas pesadas (não versionar vídeos)
+input/*
+!input/.gitkeep
+!input/LEIA-ME.md
+output/*
+!output/.gitkeep
+public/work/
+.cache/
+*.trf
+.DS_Store

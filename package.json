@@ -1,0 +1,45 @@
+{
+  "name": "fauna-blumenau-videos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Edição automatizada de vídeos verticais (1080x1920) para o Fauna de Blumenau com Remotion + FFmpeg",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "demo:amostras": "node scripts/gerar-amostras.mjs",
+    "trilha": "node scripts/gerar-trilha.mjs",
+    "narrar": "node scripts/narrar.mjs",
+    "analisar": "node scripts/analisar.mjs",
+    "preparar": "node scripts/preparar.mjs",
+    "montar": "node scripts/montar.mjs",
+    "renderizar": "node scripts/renderizar.mjs",
+    "video": "node scripts/pipeline.mjs",
+    "demo": "node scripts/gerar-amostras.mjs && node scripts/pipeline.mjs demo",
+    "verificar": "node scripts/verificar-ambiente.mjs",
+    "tipos": "tsc -p ."
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.547",
+    "@remotion/captions": "^4.0.547",
+    "@remotion/cli": "^4.0.547",
+    "@remotion/fonts": "^4.0.547",
+    "@remotion/media": "^4.0.547",
+    "@remotion/media-parser": "^4.0.547",
+    "@remotion/media-utils": "^4.0.547",
+    "@remotion/renderer": "^4.0.547",
+    "@remotion/transitions": "^4.0.547",
+    "@remotion/zod-types": "^4.0.547",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "remotion": "^4.0.547",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "^4.0.547",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.1",
+    "typescript": "^5.9.3"
+  }
+}
