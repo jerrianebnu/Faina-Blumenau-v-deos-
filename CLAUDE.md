@@ -8,3 +8,6 @@
 - Neste ambiente de nuvem o Remotion usa o Chromium em `/opt/pw-browsers/chromium_headless_shell`
   (o download do Chrome do Remotion é bloqueado pela rede). Variável `REMOTION_BROWSER` sobrescreve.
 - Animações só com `useCurrentFrame()`/`interpolate()` (nada de CSS transitions). Textos em PT-BR.
+- Pedido com link(s) + instruções → use a skill `fauna-editar` (`npm run editar -- pedido.txt`).
+- INTEGRIDADE: nunca gerar/alterar a aparência real dos animais (sem IA generativa, interpolação,
+  mudança de cor ou velocidade sem pedido explícito). Detalhes em `.claude/skills/fauna-editar/SKILL.md`.

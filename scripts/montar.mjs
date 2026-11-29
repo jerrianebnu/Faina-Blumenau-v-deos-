@@ -19,11 +19,19 @@ export const montar = (slug) => {
     : {arquivo: '', duracao: 0, legendas: []};
   const narracaoInicio = p.narracaoInicio ?? 0.8;
 
-  // Se as imagens não cobrem a narração, desacelera levemente os planos (mín. 0,6×).
+  // Velocidade real preservada por padrão. Câmera lenta só se "permitirCameraLenta": true.
   const imagens = clipes.reduce((s, c) => s + c.duracao, 0) - clipes.length * TRANSICAO;
   const necessario = narr.duracao + narracaoInicio + 1.5;
-  const fator = imagens < necessario ? Math.max(0.6, imagens / necessario) : 1;
-  if (fator < 1) log(`planos desacelerados para ${(fator * 100).toFixed(0)}% para cobrir a narração`);
+  let fator = 1;
+  if (imagens < necessario) {
+    if (p.permitirCameraLenta) {
+      fator = Math.max(0.6, imagens / necessario);
+      log(`planos desacelerados para ${(fator * 100).toFixed(0)}% para cobrir a narração`);
+    } else {
+      log(`atenção: imagens (${imagens.toFixed(1)}s) mais curtas que a narração (${necessario.toFixed(1)}s). ` +
+        'Envie mais vídeos ou encurte o texto — a velocidade real dos animais foi mantida.');
+    }
+  }
 
   const plano = {
     episodio: p.episodio,
@@ -31,7 +39,16 @@ export const montar = (slug) => {
     subtitulo: p.subtitulo ?? '',
     especie: p.especie,
     local: p.local,
-    clipes: clipes.map(({arquivo, duracao, zoom}) => ({arquivo, duracao, zoom, velocidade: +fator.toFixed(3)})),
+    clipes: clipes.map(({arquivo, duracao, zoom}) => ({
+      arquivo,
+      duracao,
+      // "movimento": "suave" ativa um zoom lento de 4% (digital); padrão: plano parado como filmado.
+      zoom: p.movimento === 'suave' ? zoom : 'nenhum',
+      velocidade: +fator.toFixed(3),
+    })),
+    // Maioria dos planos com quadro inteiro (horizontal) → textos nas faixas livres.
+    layout:
+      clipes.filter((c) => c.enquadramento === 'inteiro').length * 2 > clipes.length ? 'faixa' : 'cheio',
     narracao: narr.arquivo,
     narracaoInicio,
     trilha: p.trilha ?? '',

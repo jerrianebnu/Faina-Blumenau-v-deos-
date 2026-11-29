@@ -38,6 +38,7 @@ export const RemotionRoot: React.FC = () => {
             {arquivo: 'work/demo/clipe-02.mp4', duracao: 5, zoom: 'sair', velocidade: 1},
             {arquivo: 'work/demo/clipe-03.mp4', duracao: 5, zoom: 'entrar', velocidade: 1},
           ],
+          layout: 'cheio',
           narracao: '',
           narracaoInicio: 0.8,
           trilha: '',

@@ -76,7 +76,7 @@ if (!existsSync(projeto)) {
             'Nas encostas da Serra do Itajaí, a Mata Atlântica guarda segredos. Entre as copas, o tucano-de-bico-verde anuncia o amanhecer. Ele espalha sementes e ajuda a floresta a se renovar. Conhecer é o primeiro passo para preservar.',
         },
         trilha: 'brand/trilha-ambiente.m4a',
-        enquadramento: 'cortar',
+        enquadramento: 'auto',
         estabilizar: true,
         creditos: [
           {funcao: 'Imagens', nomes: ['Fauna de Blumenau']},

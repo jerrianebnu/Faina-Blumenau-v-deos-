@@ -11,7 +11,7 @@ export const Cena: React.FC<{
 }> = ({arquivo, zoom, velocidade, volume}) => {
   const frame = useCurrentFrame();
   const {durationInFrames} = useVideoConfig();
-  const [de, para] = zoom === 'entrar' ? [1, 1.08] : zoom === 'sair' ? [1.08, 1] : [1, 1];
+  const [de, para] = zoom === 'entrar' ? [1, 1.04] : zoom === 'sair' ? [1.04, 1] : [1, 1];
 
   return (
     <AbsoluteFill style={{backgroundColor: 'black', overflow: 'hidden'}}>

@@ -95,16 +95,17 @@ export const FaunaDoc: React.FC<FaunaDocProps> = (props) => {
 
       {/* Camadas sobre as imagens */}
       <Sequence name="Vinheta cinematográfica" from={lt.inicioClipes} durationInFrames={duracaoImagens}>
-        <VinhetaCinematica />
+        {/* Sobre o animal: sem granulação nem alteração de cor. */}
+        <VinhetaCinematica intensidade={0.4} granulacao={0} tomQuente={false} />
       </Sequence>
       <Sequence name="Marca d'água" from={lt.inicioClipes} durationInFrames={duracaoImagens}>
         <MarcaDagua local={props.local} />
       </Sequence>
       <Sequence name="Título" from={lt.inicioClipes} durationInFrames={duracaoTitulo}>
-        <TituloEpisodio titulo={props.titulo} subtitulo={props.subtitulo} />
+        <TituloEpisodio titulo={props.titulo} subtitulo={props.subtitulo} noTopo={props.layout === 'faixa'} />
       </Sequence>
       <Sequence name="Ficha da espécie" from={inicioFicha} durationInFrames={duracaoFicha}>
-        <FichaEspecie {...props.especie} />
+        <FichaEspecie {...props.especie} noTopo={props.layout === 'faixa'} />
       </Sequence>
       {props.legendas.length > 0 ? (
         <Sequence name="Legendas" from={inicioNarracao} durationInFrames={Math.max(1, lt.inicioCreditos - inicioNarracao)}>

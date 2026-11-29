@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Cortes automáticos + estabilização + tratamento de cor + reenquadramento 9:16.
+ * Cortes automáticos + estabilização + reenquadramento 9:16 (cores originais preservadas).
  *
  * Lê projetos/<projeto>/analise.json, escolhe as melhores janelas (sem sobreposição)
  * até cobrir a duração necessária, e gera public/work/<projeto>/clipe-NN.mp4
@@ -17,19 +17,44 @@ const H = 1920;
 const FPS = 30;
 const TONEMAP = 'zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,';
 
-/** Tratamento de cor "documentário": contraste suave, verdes ricos, leve calor. */
-const GRADE =
-  'eq=contrast=1.06:saturation=1.12:gamma=0.98,' +
-  "curves=master='0/0.02 0.25/0.22 0.75/0.79 1/0.98'," +
-  'colorbalance=rs=0.02:bs=-0.03:rh=0.03:bh=-0.02';
+/**
+ * INTEGRIDADE DAS IMAGENS
+ * Por padrão ("cor": "natural") nenhuma cor, textura ou forma do animal é alterada:
+ * sem ajuste de saturação/matiz, sem nitidez artificial, sem IA generativa,
+ * sem interpolação de quadros e sem preenchimento inventado.
+ * Únicas transformações: corte de tempo, enquadramento (corte/redimensionamento),
+ * estabilização (deslocamento/zoom geométrico do próprio quadro) e conversão
+ * técnica HDR→SDR (necessária para exibir corretamente em telas comuns).
+ *
+ * "cor": "documentario" é opcional e aplica um tratamento leve no quadro inteiro.
+ */
+const GRADE_DOCUMENTARIO =
+  'eq=contrast=1.04:saturation=1.05,' +
+  "curves=master='0/0.01 0.25/0.235 0.75/0.765 1/0.99'";
 
-const reenquadrar = (modo) =>
-  modo === 'desfocado'
-    ? // Plano inteiro ao centro sobre o próprio vídeo ampliado e desfocado.
+const FUNDO = '0x0A0D0B';
+
+/** Escolhe o enquadramento: vertical preenche a tela; horizontal mantém o quadro inteiro. */
+export const resolverEnquadramento = (modo, info) => {
+  if (modo && modo !== 'auto') return modo;
+  return info && info.largura > info.altura ? 'inteiro' : 'cortar';
+};
+
+const reenquadrar = (modo) => {
+  if (modo === 'desfocado') {
+    // Plano inteiro ao centro sobre o próprio vídeo ampliado e desfocado (fundo estilizado).
+    return (
       `split[a][b];[a]scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},gblur=sigma=40,eq=brightness=-0.08[fundo];` +
       `[b]scale=${W}:-2[frente];[fundo][frente]overlay=(W-w)/2:(H-h)/2`
-    : // Corte central em 9:16 (preenche a tela).
-      `scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H}`;
+    );
+  }
+  if (modo === 'inteiro') {
+    // Quadro original completo, sem cortar o animal, sobre fundo sólido da marca.
+    return `scale=${W}:${H}:force_original_aspect_ratio=decrease,pad=${W}:${H}:(ow-iw)/2:(oh-ih)/2:color=${FUNDO}`;
+  }
+  // "cortar": recorte central em 9:16 (preenche a tela; pode cortar as laterais).
+  return `scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H}`;
+};
 
 /** Escolhe trechos com maior nota, sem sobreposição, até atingir a duração-alvo. */
 export const escolherTrechos = (analise, duracaoAlvo, {max = 12, ordem = 'cronologica', maxPorTrecho = 6} = {}) => {
@@ -51,18 +76,20 @@ export const escolherTrechos = (analise, duracaoAlvo, {max = 12, ordem = 'cronol
   return escolhidos;
 };
 
-const prepararTrecho = async ({origem, trecho, destino, modo, estabilizar, hdr, tmp}) => {
-  const base = `${hdr ? TONEMAP : ''}fps=${FPS},${reenquadrar(modo)},setsar=1`;
-  // Passo 1 — corte preciso + reenquadramento em arquivo intermediário.
+const prepararTrecho = async ({origem, trecho, destino, modo, estabilizar, cor, hdr, tmp}) => {
+  // Passo 1 — corte preciso, conversão HDR→SDR e 30 fps, no quadro ORIGINAL
+  // (lado maior limitado a 2160 px para acelerar; vídeos menores não são ampliados).
   const inter = path.join(tmp, path.basename(destino, '.mp4') + '-inter.mp4');
   await ffmpeg([
     '-ss', String(trecho.inicio), '-t', String(trecho.duracao), '-i', origem,
-    '-filter_complex', `[0:v]${base}[v]`, '-map', '[v]', '-map', '0:a?',
-    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p',
+    '-vf', `${hdr ? TONEMAP : ''}fps=${FPS},scale='if(gt(iw,ih),min(2160,iw),-2)':'if(gt(iw,ih),-2,min(2160,ih))',setsar=1,format=yuv420p`,
+    '-map', '0:v:0', '-map', '0:a?',
+    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14',
     '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', inter,
   ]);
 
-  // Passo 2 — estabilização em duas passadas (vid.stab).
+  // Passo 2 — estabilização em duas passadas (vid.stab), antes do enquadramento:
+  // apenas desloca/gira/amplia o próprio quadro; nada é inventado.
   let estab = '';
   if (estabilizar) {
     const trf = path.join(tmp, path.basename(destino, '.mp4') + '.trf');
@@ -70,13 +97,16 @@ const prepararTrecho = async ({origem, trecho, destino, modo, estabilizar, hdr, 
     estab = `vidstabtransform=input=${trf}:smoothing=18:optzoom=1:zoomspeed=0.2:interpol=bicubic,`;
   }
 
-  // Passo 3 — tratamento de cor, nitidez, fades curtos de áudio e codificação final.
+  // Passo 3 — enquadramento 9:16, (opcional) tratamento leve, fades de áudio e codificação final.
+  const grade = cor === 'documentario' ? GRADE_DOCUMENTARIO + ',' : '';
   await ffmpeg([
     '-i', inter,
-    '-vf', `${estab}${GRADE},unsharp=5:5:0.6:5:5:0.0,format=yuv420p`,
+    '-filter_complex', `[0:v]${estab}${grade}${reenquadrar(modo)},setsar=1,format=yuv420p[v]`,
+    '-map', '[v]', '-map', '0:a?',
     '-af', `afade=t=in:d=0.25,afade=t=out:st=${Math.max(0, trecho.duracao - 0.35)}:d=0.35,loudnorm=I=-23:TP=-2`,
-    '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-maxrate', '24M', '-bufsize', '48M',
-    '-g', '30', '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-movflags', '+faststart', destino,
+    '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-profile:v', 'high', '-pix_fmt', 'yuv420p',
+    '-maxrate', '24M', '-bufsize', '48M', '-g', '30',
+    '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-movflags', '+faststart', destino,
   ]);
   rmSync(inter, {force: true});
 };
@@ -110,8 +140,9 @@ export const preparar = async (slug, {duracao} = {}) => {
       origem: path.join(RAIZ, 'input', slug, t.arquivo),
       trecho: t,
       destino: path.join(dirSaida, nome),
-      modo: projeto.enquadramento ?? 'cortar',
+      modo: resolverEnquadramento(projeto.enquadramento, info[t.arquivo]),
       estabilizar: projeto.estabilizar !== false,
+      cor: projeto.cor ?? 'natural',
       hdr: info[t.arquivo]?.hdr,
       tmp,
     });
@@ -119,6 +150,7 @@ export const preparar = async (slug, {duracao} = {}) => {
       arquivo: `work/${slug}/${nome}`,
       duracao: t.duracao,
       zoom: i % 2 === 0 ? 'entrar' : 'sair',
+      enquadramento: resolverEnquadramento(projeto.enquadramento, info[t.arquivo]),
       origem: {arquivo: t.arquivo, inicio: t.inicio, fim: t.fim, nota: t.nota},
     });
   }

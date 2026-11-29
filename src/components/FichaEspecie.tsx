@@ -10,7 +10,8 @@ export const FichaEspecie: React.FC<{
   nomePopular: string;
   nomeCientifico: string;
   detalhe: string;
-}> = ({nomePopular, nomeCientifico, detalhe}) => {
+  noTopo?: boolean;
+}> = ({nomePopular, nomeCientifico, detalhe, noTopo = false}) => {
   const frame = useCurrentFrame();
   const {fps, durationInFrames} = useVideoConfig();
   const entrada = (atraso: number) => ({
@@ -26,7 +27,7 @@ export const FichaEspecie: React.FC<{
       style={{
         justifyContent: 'flex-start',
         paddingLeft: zonaSegura.esquerda,
-        paddingTop: 1080,
+        paddingTop: noTopo ? 300 : 1080,
         opacity: interpolate(frame, [durationInFrames - 0.6 * fps, durationInFrames], [1, 0], clamp),
       }}
     >

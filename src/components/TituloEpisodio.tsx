@@ -6,7 +6,11 @@ const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const suave = Easing.bezier(0.16, 1, 0.3, 1);
 
 /** Título animado do episódio, sobre o primeiro plano. */
-export const TituloEpisodio: React.FC<{titulo: string; subtitulo: string}> = ({titulo, subtitulo}) => {
+export const TituloEpisodio: React.FC<{titulo: string; subtitulo: string; noTopo?: boolean}> = ({
+  titulo,
+  subtitulo,
+  noTopo = false,
+}) => {
   const frame = useCurrentFrame();
   const {fps, durationInFrames} = useVideoConfig();
   const saida = interpolate(frame, [durationInFrames - 0.7 * fps, durationInFrames], [1, 0], clamp);
@@ -15,14 +19,16 @@ export const TituloEpisodio: React.FC<{titulo: string; subtitulo: string}> = ({t
   return (
     <AbsoluteFill
       style={{
-        justifyContent: 'center',
+        // Com vídeo horizontal (faixa), o título fica na área livre acima da imagem.
+        justifyContent: noTopo ? 'flex-start' : 'center',
+        paddingTop: noTopo ? 270 : 0,
         alignItems: 'center',
         paddingLeft: zonaSegura.esquerda,
         paddingRight: zonaSegura.esquerda,
         opacity: saida,
       }}
     >
-      <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', translate: '0px -120px'}}>
+      <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', translate: noTopo ? '0px 0px' : '0px -120px'}}>
         <div
           style={{
             height: 2,
@@ -35,7 +41,7 @@ export const TituloEpisodio: React.FC<{titulo: string; subtitulo: string}> = ({t
           style={{
             fontFamily: fontes.titulo,
             fontWeight: 600,
-            fontSize: 128,
+            fontSize: noTopo ? 104 : 128,
             lineHeight: 1.02,
             color: cores.creme,
             textAlign: 'center',

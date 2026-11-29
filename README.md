@@ -23,6 +23,21 @@ npm run verificar        # confere FFmpeg, filtros, TTS, navegador e skills
 npm run whisper:instalar # compila whisper.cpp e baixa o modelo "small" (≈490 MB) para .whisper/
 ```
 
+## Jeito mais simples: link + instruções → MP4
+
+1. No iPhone, envie o(s) vídeo(s) ao **Google Drive** e compartilhe como *“Qualquer pessoa com o link”*.
+2. Preencha o pedido (modelo em [`PEDIDO-MODELO.md`](PEDIDO-MODELO.md)) e mande numa sessão do Claude —
+   a skill `fauna-editar` cuida do resto e devolve o MP4 na conversa.
+3. Ou rode você mesmo: `npm run editar -- pedido.txt`.
+
+## Integridade das imagens
+
+As características reais dos animais são preservadas: **cores originais** (sem saturação/matiz/nitidez
+artificial), **velocidade real** (câmera lenta só se pedida), **nenhuma IA generativa**, interpolação de
+quadros ou preenchimento inventado, e **sem filtros sobre o animal** (granulação e tom dourado só nas
+cartelas da marca). Vídeos horizontais aparecem **inteiros** por padrão, para não cortar o animal.
+Transformações aplicadas: corte de tempo, enquadramento, estabilização geométrica e conversão técnica HDR→SDR.
+
 ## Uso rápido
 
 ```bash
@@ -45,7 +60,7 @@ O resultado fica em `output/<projeto>.mp4` e `output/<projeto>-capa.jpg`.
 | 0. Importar (opcional) | `npm run importar -- <p> <link>` | Baixa originais de links do Google Drive (“Qualquer pessoa com o link”) ou links diretos para `input/<p>/` |
 | 1. Narração e legendas | `npm run narrar -- <p>` | TTS em PT-BR (espeak-ng/MBROLA) ou sua gravação transcrita pelo **Whisper local**; legendas palavra a palavra + `legendas-geradas.srt` para revisão |
 | 2. Melhores cenas | `npm run analisar -- <p>` | Detecta cortes de cena e dá nota (nitidez, exposição, cor, estabilidade) a cada trecho |
-| 3. Cortes e tratamento | `npm run preparar -- <p>` | Corta os melhores trechos, estabiliza (vid.stab, 2 passadas), converte HDR→SDR, tratamento de cor "documentário", reenquadra 9:16 |
+| 3. Cortes e enquadramento | `npm run preparar -- <p>` | Corta os melhores trechos, estabiliza (vid.stab, 2 passadas), converte HDR→SDR, enquadra em 9:16 — cores originais |
 | 4. Plano de edição | `npm run montar -- <p>` | Gera `plano.json` (editável à mão) com clipes, textos, legendas e créditos |
 | 5. Renderização | `npm run renderizar -- <p>` | Remotion → MP4 H.264 High/AAC, 30 fps, `faststart` (compatível com iPhone, Reels, Shorts, TikTok) |
 
@@ -67,8 +82,11 @@ O resultado fica em `output/<projeto>.mp4` e `output/<projeto>-capa.jpg`.
     // ("modeloWhisper": "small" | "base" | "medium"…) ou "legendas": "legendas.srt" (revisadas)
   },
   "trilha": "brand/trilha-ambiente.m4a", // ou sua música licenciada em public/
-  "enquadramento": "cortar",     // "cortar" (preenche 9:16) | "desfocado" (plano inteiro sobre fundo desfocado)
+  "enquadramento": "auto",       // auto | "inteiro" (quadro completo) | "cortar" (preenche 9:16) | "desfocado"
   "estabilizar": true,
+  "cor": "natural",              // "natural" (cores originais) | "documentario" (contraste leve)
+  "movimento": "nenhum",         // "suave" = zoom digital lento de 4%
+  "permitirCameraLenta": false,  // true = desacelera planos se faltar imagem para a narração
   "selecao": {"limiarCena": 0.3, "janela": 4, "maxPorTrecho": 6, "ordem": "cronologica"},
   "duracaoAlvo": 0,              // 0 = automático (cobre a narração)
   "creditos": [{"funcao": "Imagens", "nomes": ["…"]}],

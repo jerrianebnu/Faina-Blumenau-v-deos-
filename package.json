@@ -5,6 +5,7 @@
   "description": "Edição automatizada de vídeos verticais (1080x1920) para o Fauna de Blumenau com Remotion + FFmpeg",
   "type": "module",
   "scripts": {
+    "editar": "node scripts/editar.mjs",
     "studio": "remotion studio",
     "demo:amostras": "node scripts/gerar-amostras.mjs",
     "trilha": "node scripts/gerar-trilha.mjs",

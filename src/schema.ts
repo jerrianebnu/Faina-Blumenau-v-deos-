@@ -36,6 +36,8 @@ export const faunaDocSchema = z.object({
   }),
   local: z.string(),
   clipes: z.array(clipeSchema),
+  /** "faixa": vídeo horizontal inteiro no centro → textos vão para as áreas livres. */
+  layout: z.enum(['cheio', 'faixa']),
   /** Arquivo de narração em public/ (ou vazio para sem narração). */
   narracao: z.string(),
   /** Atraso da narração após o fim da abertura (s). */

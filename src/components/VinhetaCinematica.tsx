@@ -2,13 +2,16 @@ import React from 'react';
 import {AbsoluteFill, random, useCurrentFrame} from 'remotion';
 
 /**
- * Acabamento cinematográfico aplicado sobre as imagens:
- * vinheta radial, gradientes de leitura (topo/base) e granulação de película.
+ * Acabamento cinematográfico: vinheta radial, gradientes de leitura (topo/base) e,
+ * nas cartelas da marca, granulação e tom quente. Sobre as filmagens usamos apenas
+ * escurecimento suave das bordas/topo/base para a leitura dos textos.
  */
 export const VinhetaCinematica: React.FC<{
   intensidade?: number;
   granulacao?: number;
-}> = ({intensidade = 0.65, granulacao = 0.07}) => {
+  /** Leve tom dourado — usar só em cartelas da marca, nunca sobre o animal. */
+  tomQuente?: boolean;
+}> = ({intensidade = 0.65, granulacao = 0.07, tomQuente = true}) => {
   const frame = useCurrentFrame();
   // A granulação muda a cada 2 frames (cadência de película a ~15 fps de grão).
   const semente = Math.floor(random(`grao-${Math.floor(frame / 2)}`) * 1000);
@@ -29,7 +32,9 @@ export const VinhetaCinematica: React.FC<{
         }}
       />
       {/* Leve tom quente (grade de "golden hour") */}
-      <AbsoluteFill style={{backgroundColor: 'rgba(217,164,65,0.05)', mixBlendMode: 'soft-light'}} />
+      {tomQuente ? (
+        <AbsoluteFill style={{backgroundColor: 'rgba(217,164,65,0.05)', mixBlendMode: 'soft-light'}} />
+      ) : null}
       {/* Granulação */}
       {granulacao > 0 ? (
         <svg
