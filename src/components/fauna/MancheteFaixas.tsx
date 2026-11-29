@@ -1,77 +1,141 @@
-import React from 'react';
-import {AbsoluteFill, Easing, interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
-import {estiloFauna} from '../../brand/theme';
+import React from "react";
+import {
+  AbsoluteFill,
+  Easing,
+  Img,
+  interpolate,
+  staticFile,
+  useCurrentFrame,
+  useVideoConfig,
+} from "remotion";
+import { estiloFauna } from "../../brand/theme";
 
-const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
+const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const suave = Easing.bezier(0.16, 1, 0.3, 1);
 
 /** "*texto*" → itálico sem caixa alta (ex.: nome científico). */
 const partes = (texto: string) =>
-  texto.split(/(\*[^*]+\*)/g).filter(Boolean).map((t) =>
-    t.startsWith('*') && t.endsWith('*') ? {t: t.slice(1, -1), italico: true} : {t, italico: false},
-  );
+  texto
+    .split(/(\*[^*]+\*)/g)
+    .filter(Boolean)
+    .map((t) =>
+      t.startsWith("*") && t.endsWith("*")
+        ? { t: t.slice(1, -1), italico: true }
+        : { t, italico: false },
+    );
 
 /**
  * Manchete no estilo Fauna de Blumenau: CAIXA ALTA preta sobre faixas brancas
  * (uma por linha) e bloco verde à esquerda, no terço inferior.
  */
-export const MancheteFaixas: React.FC<{texto: string}> = ({texto}) => {
+export const MancheteFaixas: React.FC<{ texto: string; logo?: string }> = ({
+  texto,
+  logo = "",
+}) => {
   const frame = useCurrentFrame();
-  const {fps, durationInFrames} = useVideoConfig();
-  const saida = interpolate(frame, [durationInFrames - 0.3 * fps, durationInFrames], [1, 0], clamp);
-  const revelar = interpolate(frame, [0.15 * fps, 0.75 * fps], [100, 0], {...clamp, easing: suave});
+  const { fps, durationInFrames } = useVideoConfig();
+  const saida = interpolate(
+    frame,
+    [durationInFrames - 0.3 * fps, durationInFrames],
+    [1, 0],
+    clamp,
+  );
+  const revelar = interpolate(frame, [0.15 * fps, 0.75 * fps], [100, 0], {
+    ...clamp,
+    easing: suave,
+  });
 
   return (
-    <AbsoluteFill style={{opacity: saida}}>
-      <div style={{position: 'absolute', left: 36, top: 1385, right: 60}}>
-        {/* Bloco verde */}
+    <AbsoluteFill style={{ opacity: saida }}>
+      {/* Bloco ancorado embaixo (acima da zona dos botões do app): cresce para cima. */}
+      <div
+        style={{
+          position: "absolute",
+          left: 0,
+          right: 0,
+          bottom: 300,
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          gap: 56,
+        }}
+      >
+        {logo ? (
+          <Img
+            src={staticFile(logo)}
+            style={{
+              height: 180,
+              objectFit: "contain",
+              opacity: 0.92 * interpolate(frame, [0, 0.4 * fps], [0, 1], clamp),
+            }}
+          />
+        ) : null}
         <div
           style={{
-            position: 'absolute',
-            left: 0,
-            top: -22,
-            bottom: -18,
-            width: 120,
-            backgroundColor: estiloFauna.verdeBloco,
-            scale: `1 ${interpolate(frame, [0, 0.4 * fps], [0, 1], {...clamp, easing: suave})}`,
-            transformOrigin: 'top',
-          }}
-        />
-        {/* Faixas brancas com o texto */}
-        <div
-          style={{
-            position: 'relative',
-            marginLeft: 34,
-            clipPath: `inset(0 ${revelar}% 0 0)`,
-            fontFamily: estiloFauna.fonteManchete,
-            fontWeight: 800,
-            fontSize: 46,
-            lineHeight: '86px',
-            letterSpacing: 0.5,
-            color: estiloFauna.textoManchete,
+            position: "relative",
+            alignSelf: "stretch",
+            marginLeft: 36,
+            marginRight: 60,
           }}
         >
-          <span
+          {/* Bloco verde */}
+          <div
             style={{
-              backgroundColor: estiloFauna.faixa,
-              padding: '10px 26px 12px',
-              boxDecorationBreak: 'clone',
-              WebkitBoxDecorationBreak: 'clone',
+              position: "absolute",
+              left: 0,
+              top: -22,
+              bottom: -18,
+              width: 120,
+              backgroundColor: estiloFauna.verdeBloco,
+              scale: `1 ${interpolate(frame, [0, 0.4 * fps], [0, 1], { ...clamp, easing: suave })}`,
+              transformOrigin: "top",
+            }}
+          />
+          {/* Faixas brancas com o texto */}
+          <div
+            style={{
+              position: "relative",
+              marginLeft: 34,
+              clipPath: `inset(0 ${revelar}% 0 0)`,
+              fontFamily: estiloFauna.fonteManchete,
+              fontWeight: 800,
+              fontSize: 46,
+              lineHeight: "86px",
+              letterSpacing: 0.5,
+              color: estiloFauna.textoManchete,
             }}
           >
-            {partes(texto).map((p, i) => (
-              <span
-                key={i}
-                style={
-                  p.italico
-                    ? {fontStyle: 'italic', fontWeight: 700}
-                    : {textTransform: 'uppercase'}
-                }
-              >
-                {p.t}
-              </span>
-            ))}
-          </span>
+            <span
+              style={{
+                backgroundColor: estiloFauna.faixa,
+                padding: "10px 26px 12px",
+                boxDecorationBreak: "clone",
+                WebkitBoxDecorationBreak: "clone",
+              }}
+            >
+              {partes(texto).map((p, i) => (
+                <span
+                  key={i}
+                  style={
+                    p.italico
+                      ? { fontStyle: "italic", fontWeight: 700 }
+                      : { textTransform: "uppercase" }
+                  }
+                >
+                  {/* Palavras compostas (gambá-de-orelha-branca) nunca quebram no hífen. */}
+                  {p.t.split(/(\S+-\S+)/g).map((pedaco, j) =>
+                    pedaco.includes("-") ? (
+                      <span key={j} style={{ whiteSpace: "nowrap" }}>
+                        {pedaco}
+                      </span>
+                    ) : (
+                      pedaco
+                    ),
+                  )}
+                </span>
+              ))}
+            </span>
+          </div>
         </div>
       </div>
     </AbsoluteFill>

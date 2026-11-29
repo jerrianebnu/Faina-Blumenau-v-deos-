@@ -25,8 +25,8 @@ Referência: vídeo do jacu enviado pelo Fauna de Blumenau.
 - Vinheta de abertura SOBRE o 1º plano: caixa de cantos arredondados (contorno branco),
   sol amarelo na borda superior e "Fauna de Blumenau" sendo digitado (~2 s).
 - Manchete em CAIXA ALTA, texto preto em faixas brancas (uma por linha) com bloco verde
-  à esquerda, no terço inferior, durante todo o miolo do vídeo. Logo oficial acima dela,
-  só se existir `public/brand/logo.png` (nunca recriar o logo).
+  à esquerda, no terço inferior, durante todo o miolo do vídeo. Logo oficial (creme #F8E7BC,
+  `public/brand/logo.png`) logo acima dela. Originais em `public/brand/originais/`. Nunca recriar o logo.
 - Vinheta de encerramento igual à abertura sobre o último plano + 0,5 s de preto.
 - Som original do vídeo; trilha só se pedida. Sem legendas/ficha/local, salvo pedido.
 - Vídeo curto (≤ ~20 s): usado inteiro, sem picotar.
@@ -34,12 +34,14 @@ Referência: vídeo do jacu enviado pelo Fauna de Blumenau.
 
 ## Regra da manchete
 
-- Começa SEMPRE pelo local: **nome do bairro** se for em Blumenau; **nome da cidade** se for fora.
-  Ex.: "Indaial: gambá-de-orelha-branca (*Didelphis albiventris*) entra em uma casa no bairro Warnow";
-  "Itoupava Central: …".
-- Frase direta no presente, fiel à informação recebida (texto/foto do usuário). Não inventar fatos.
-- Nome científico entre parênteses e entre asteriscos (`*Didelphis albiventris*`) → itálico, sem caixa alta.
-- Se o usuário mandar uma foto/print com a descrição, use-a só para redigir a manchete.
+- Formato: **LOCAL — frase**. LOCAL = **bairro** se for em Blumenau; **cidade** se for fora.
+  Ex. aprovado pelo usuário: "Indaial — Gambá-de-orelha-branca: um aliado da natureza que merece respeito e proteção".
+- Tom de **educação ambiental**, não sensacionalista: valorize o animal, convide ao respeito/proteção.
+  Evite narrar o "incidente" (ex.: "entrou em uma casa", "invadiu", "assustou").
+- **Sem nome científico** na manchete.
+- Concisa (até ~15 palavras) e criativa. Não inventar fatos.
+- Proponha 3–4 opções e deixe o usuário escolher quando não houver manchete definida.
+- Foto/print enviado junto serve só para entender o caso e redigir a manchete.
 
 ## Passo a passo
 

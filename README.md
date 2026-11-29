@@ -41,8 +41,8 @@ Baseado no vídeo de referência do Fauna de Blumenau (jacu):
 
 - **Abertura sobre a 1ª cena:** caixa arredondada com contorno branco, sol amarelo e “Fauna de Blumenau” digitado (Quicksand).
 - **Manchete:** CAIXA ALTA preta em faixas brancas + bloco verde (Rubik), no terço inferior, durante o vídeo.
-  Começa pelo **bairro** (Blumenau) ou pela **cidade** (fora). `*Nome científico*` sai em itálico.
-- **Logo oficial** acima da manchete — coloque o PNG transparente em `public/brand/logo.png`.
+  Formato `LOCAL — frase`: **bairro** (Blumenau) ou **cidade** (fora); tom educativo, sem nome científico.
+- **Logo oficial** (creme `#F8E7BC`) logo acima da manchete: `public/brand/logo.png`; originais em `public/brand/originais/`.
 - **Encerramento** igual à abertura sobre a última cena + 0,5 s de preto. Som original; trilha só se pedida.
 - Estilo alternativo `documentario` (vinhetas em tela verde, manchete serifada) continua disponível.
 - Cores e tempos em `src/brand/theme.ts` (`estiloFauna`); componentes em `src/components/fauna/`.

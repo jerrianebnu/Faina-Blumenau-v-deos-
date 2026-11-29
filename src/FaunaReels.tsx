@@ -6,7 +6,6 @@ import {AbsoluteFill, interpolate, Sequence, staticFile, type CalculateMetadataF
 import {carregarFontes} from './brand/fonts';
 import {estiloFauna, tempos} from './brand/theme';
 import {Cena} from './components/Cena';
-import {Logo} from './components/fauna/Logo';
 import {MancheteFaixas} from './components/fauna/MancheteFaixas';
 import {VinhetaCaixa} from './components/fauna/VinhetaCaixa';
 import type {FaunaDocProps} from './schema';
@@ -64,14 +63,9 @@ export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
       <Sequence name="Vinheta de abertura" durationInFrames={t.abertura}>
         <VinhetaCaixa />
       </Sequence>
-      {props.logo ? (
-        <Sequence name="Logo" from={inicioMeio} durationInFrames={Math.max(1, fimMeio - inicioMeio)}>
-          <Logo arquivo={props.logo} />
-        </Sequence>
-      ) : null}
-      {props.manchete ? (
-        <Sequence name="Manchete" from={inicioMeio} durationInFrames={Math.max(1, fimMeio - inicioMeio)}>
-          <MancheteFaixas texto={props.manchete} />
+      {props.manchete || props.logo ? (
+        <Sequence name="Logo + manchete" from={inicioMeio} durationInFrames={Math.max(1, fimMeio - inicioMeio)}>
+          <MancheteFaixas texto={props.manchete} logo={props.logo} />
         </Sequence>
       ) : null}
       <Sequence name="Vinheta de encerramento" from={fimMeio} durationInFrames={t.encerramento}>

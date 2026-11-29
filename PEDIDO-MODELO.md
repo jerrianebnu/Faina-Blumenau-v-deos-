@@ -6,15 +6,15 @@ Só o **Link** é obrigatório.
 ```
 Link: https://drive.google.com/file/d/XXXXXXXX/view?usp=sharing
 Link: https://drive.google.com/file/d/YYYYYYYY/view?usp=sharing
-Manchete: Indaial: gambá-de-orelha-branca (*Didelphis albiventris*) entra em uma casa no bairro Warnow
+Manchete: Indaial — Gambá-de-orelha-branca: um aliado da natureza que merece respeito e proteção
 ```
 
 O vídeo sai no estilo oficial: **vinheta com sol sobre a 1ª cena → manchete em faixas brancas com bloco verde
 (+ logo) → vinheta sobre a última cena → preto**. Vídeos curtos são usados inteiros, com o som original.
 
-**Regra da manchete:** comece pelo **bairro** (se for em Blumenau) ou pela **cidade** (se for fora).
-Nome científico entre `*asteriscos*` sai em itálico. Se preferir, mande só a descrição (ou um print)
-e o Claude redige a manchete.
+**Regra da manchete:** `LOCAL — frase`, começando pelo **bairro** (Blumenau) ou pela **cidade** (fora).
+Tom de educação ambiental, conciso, sem sensacionalismo e sem nome científico.
+Se preferir, mande só a descrição (ou um print) e o Claude propõe opções.
 
 ## Campos opcionais
 
