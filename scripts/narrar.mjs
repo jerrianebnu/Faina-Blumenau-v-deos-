@@ -6,8 +6,9 @@
  *  - "tts":     sintetiza o texto com espeak-ng (voz PT-BR; usa MBROLA se instalada).
  *               Cada frase é gerada separadamente → as legendas ficam sincronizadas.
  *  - "arquivo": usa uma gravação sua (ex.: Gravador do iPhone, .m4a) em input/<projeto>/.
- *               Legendas: arquivo .srt (campo "legendas") ou, se houver "texto",
- *               alinhamento automático das frases pelas pausas da fala (silencedetect).
+ *               Legendas, em ordem de preferência: arquivo .srt (campo "legendas");
+ *               transcrição automática com Whisper local (padrão, "transcrever": true);
+ *               ou alinhamento do "texto" pelas pausas da fala (silencedetect).
  *  - "nenhuma": sem narração.
  *
  * Saída: public/work/<projeto>/narracao.m4a e projetos/<projeto>/narracao.json
@@ -15,7 +16,8 @@
 import {execFileSync} from 'node:child_process';
 import {readFileSync, rmSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
-import {parseSrt} from '@remotion/captions';
+import {parseSrt, serializeSrt} from '@remotion/captions';
+import {transcrever} from './lib/whisper.mjs';
 import {argumentos, caminhoProjeto, ensureDir, ffmpeg, lerJSON, log, probe, PUBLIC, RAIZ, run} from './lib/util.mjs';
 
 const PAUSA = 0.38; // s entre frases
@@ -137,6 +139,15 @@ const narrarArquivo = async (cfg, slug, dirSaida, dirProjeto) => {
   if (cfg.legendas) {
     const srt = readFileSync(path.join(dirProjeto, cfg.legendas), 'utf8');
     legendas = parseSrt({input: srt}).captions;
+  } else if (cfg.transcrever !== false) {
+    // Whisper local: legendas com tempo real de cada palavra.
+    try {
+      legendas = await transcrever(destino, {modelo: cfg.modeloWhisper ?? 'small', idioma: 'pt', tmpDir: path.join(RAIZ, '.cache')});
+      log(`Whisper transcreveu ${legendas.length} palavras`);
+    } catch (e) {
+      log(`aviso: Whisper indisponível (${e.message.split('\n')[0]})`);
+      if (cfg.texto) legendas = await alinharPorPausas(destino, cfg.texto, duracao);
+    }
   } else if (cfg.texto) {
     legendas = await alinharPorPausas(destino, cfg.texto, duracao);
   }
@@ -161,6 +172,20 @@ export const narrar = async (slug) => {
     legendas: r.legendas,
   };
   writeFileSync(path.join(dirProjeto, 'narracao.json'), JSON.stringify(saida, null, 2));
+  if (saida.legendas.length && !(cfg.modo === 'arquivo' && cfg.legendas)) {
+    // SRT para revisão: corrija e aponte "legendas": "legendas-geradas.srt" no projeto.json.
+    const linhas = [];
+    let atual = [];
+    for (const c of saida.legendas) {
+      atual.push(c);
+      if (/[.!?…,]$/.test(c.text) || atual.length >= 7) {
+        linhas.push(atual);
+        atual = [];
+      }
+    }
+    if (atual.length) linhas.push(atual);
+    writeFileSync(path.join(dirProjeto, 'legendas-geradas.srt'), serializeSrt({lines: linhas.map((l) => l.map((c, i) => (i === 0 ? {...c, text: c.text.trimStart()} : c)))}));
+  }
   log(`narração ${saida.duracao}s, ${saida.legendas.length} palavras legendadas → projetos/${slug}/narracao.json`);
   return saida;
 };

@@ -20,6 +20,7 @@ scripts/                etapas automatizadas (Node + FFmpeg)
 npm install
 sudo apt-get install -y ffmpeg espeak-ng mbrola mbrola-br4   # macOS: brew install ffmpeg espeak-ng
 npm run verificar        # confere FFmpeg, filtros, TTS, navegador e skills
+npm run whisper:instalar # compila whisper.cpp e baixa o modelo "small" (≈490 MB) para .whisper/
 ```
 
 ## Uso rápido
@@ -41,7 +42,8 @@ O resultado fica em `output/<projeto>.mp4` e `output/<projeto>-capa.jpg`.
 
 | Etapa | Script | O que faz |
 |---|---|---|
-| 1. Narração e legendas | `npm run narrar -- <p>` | TTS em PT-BR (espeak-ng/MBROLA) ou sua gravação; legendas palavra a palavra sincronizadas |
+| 0. Importar (opcional) | `npm run importar -- <p> <link>` | Baixa originais de links do Google Drive (“Qualquer pessoa com o link”) ou links diretos para `input/<p>/` |
+| 1. Narração e legendas | `npm run narrar -- <p>` | TTS em PT-BR (espeak-ng/MBROLA) ou sua gravação transcrita pelo **Whisper local**; legendas palavra a palavra + `legendas-geradas.srt` para revisão |
 | 2. Melhores cenas | `npm run analisar -- <p>` | Detecta cortes de cena e dá nota (nitidez, exposição, cor, estabilidade) a cada trecho |
 | 3. Cortes e tratamento | `npm run preparar -- <p>` | Corta os melhores trechos, estabiliza (vid.stab, 2 passadas), converte HDR→SDR, tratamento de cor "documentário", reenquadra 9:16 |
 | 4. Plano de edição | `npm run montar -- <p>` | Gera `plano.json` (editável à mão) com clipes, textos, legendas e créditos |
@@ -61,7 +63,8 @@ O resultado fica em `output/<projeto>.mp4` e `output/<projeto>-capa.jpg`.
     "texto": "Frases da narração. Uma legenda por frase.",
     "voz": "auto",               // auto = mb-br4 (MBROLA) se instalada, senão pt-br
     "velocidade": 150
-    // modo "arquivo": "arquivo": "narracao.m4a" (em input/<projeto>/) e opcionalmente "legendas": "legendas.srt"
+    // modo "arquivo": "arquivo": "narracao.m4a" (em input/<projeto>/); legendas pelo Whisper
+    // ("modeloWhisper": "small" | "base" | "medium"…) ou "legendas": "legendas.srt" (revisadas)
   },
   "trilha": "brand/trilha-ambiente.m4a", // ou sua música licenciada em public/
   "enquadramento": "cortar",     // "cortar" (preenche 9:16) | "desfocado" (plano inteiro sobre fundo desfocado)
@@ -103,7 +106,8 @@ Caminhos testados/possíveis para levar e trazer arquivos:
 | **App Claude (sessão na nuvem)** | ⚠️ anexos do chat são pensados para imagens/texto | ✔ o vídeo é enviado como arquivo na conversa → abrir → Compartilhar → **Salvar Vídeo** | o ambiente de nuvem é temporário: baixe logo após o render |
 | **GitHub pelo Safari** (`Add file → Upload files`) | ✔ até **25 MB por arquivo** (≈ 20–30 s em 1080p HEVC) | ✔ arquivos até 100 MB via “View raw/Download” | vídeos não são versionados por padrão (`.gitignore`); suba numa branch de trabalho |
 | **App Working Copy (git no iOS) + Git LFS** | ✔ arquivos grandes (até 2 GB com LFS) | ✔ | exige configurar LFS no repositório |
-| **Link do iCloud/Google Drive/Dropbox** | ⚠️ bloqueado pela política de rede do ambiente de nuvem atual; liberar o domínio nas configurações do ambiente | — | funciona normalmente se rodar o fluxo num Mac/PC |
+| **Google Drive** (app Drive no iPhone → enviar → compartilhar “Qualquer pessoa com o link”) | ✔ `npm run importar -- <p> <link>` — sem limite prático de tamanho | ✔ envie o MP4 de volta ao Drive manualmente | domínios do Drive liberados no ambiente de nuvem; links de pasta não (compartilhe arquivo a arquivo) |
+| **iCloud/Dropbox** | ⚠️ domínios não liberados no ambiente de nuvem | — | prefira o Drive |
 | **Mac/PC com AirDrop** | ✔ AirDrop/cabo para `input/<projeto>/` | ✔ AirDrop do `output/*.mp4` | melhor opção para 4K e sessões longas |
 
 Dicas: no iPhone, *Ajustes › Câmera › Formatos › Mais Compatível* grava em H.264 (arquivos maiores, porém

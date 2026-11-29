@@ -16,13 +16,16 @@
     "video": "node scripts/pipeline.mjs",
     "demo": "node scripts/gerar-amostras.mjs && node scripts/pipeline.mjs demo",
     "verificar": "node scripts/verificar-ambiente.mjs",
-    "tipos": "tsc -p ."
+    "tipos": "tsc -p .",
+    "importar": "node scripts/importar.mjs",
+    "whisper:instalar": "node -e \"import('./scripts/lib/whisper.mjs').then(m=>m.prepararWhisper(process.argv[1]||'small'))\""
   },
   "dependencies": {
     "@remotion/bundler": "^4.0.547",
     "@remotion/captions": "^4.0.547",
     "@remotion/cli": "^4.0.547",
     "@remotion/fonts": "^4.0.547",
+    "@remotion/install-whisper-cpp": "^4.0.547",
     "@remotion/media": "^4.0.547",
     "@remotion/media-parser": "^4.0.547",
     "@remotion/media-utils": "^4.0.547",
