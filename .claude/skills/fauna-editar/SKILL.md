@@ -34,8 +34,9 @@ Referência: vídeo do jacu enviado pelo Fauna de Blumenau.
 
 ## Regra da manchete
 
-- Formato: **LOCAL — frase**. LOCAL = **bairro** se for em Blumenau; **cidade** se for fora.
-  Ex. aprovado pelo usuário: "Indaial — Gambá-de-orelha-branca: um aliado da natureza que merece respeito e proteção".
+- Formato: **LOCAL: frase**. LOCAL = **bairro** se for em Blumenau; **cidade** se for fora.
+  Os dois-pontos aparecem SÓ depois do local; no resto da frase, nada de travessão nem outros dois-pontos.
+  Ex. aprovado: "Indaial: Gambá-de-orelha-branca, um aliado da natureza que merece respeito e proteção".
 - Tom de **educação ambiental**, não sensacionalista: valorize o animal, convide ao respeito/proteção.
   Evite narrar o "incidente" (ex.: "entrou em uma casa", "invadiu", "assustou").
 - **Sem nome científico** na manchete.
