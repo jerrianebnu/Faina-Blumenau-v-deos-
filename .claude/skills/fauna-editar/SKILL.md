@@ -19,10 +19,18 @@ As características reais dos animais devem ser preservadas integralmente:
 - Não inventar dados científicos: se o nome científico não foi informado e você não tiver certeza,
   deixe vazio e avise o usuário.
 
+## Padrão visual (não alterar sem pedido)
+
+- Vinheta inicial → melhores cenas → vinheta final com o crédito.
+- Único texto sobre as imagens: a manchete (branca, barra verde). Sem legendas, espécie, local
+  ou textos inferiores, a menos que o usuário peça explicitamente (campos `Legendas: sim`,
+  `Mostrar espécie: sim`, `Mostrar local: sim`).
+- Se o usuário não der manchete, pergunte ou proponha uma curta (até ~5 palavras).
+
 ## Passo a passo
 
 1. Converta a mensagem do usuário num pedido no formato de `PEDIDO-MODELO.md`
-   (campos `Link:`, `Título:`, `Espécie:`, `Nome científico:`, `Local:`, `Narração:`…).
+   (campos `Link:`, `Manchete:`, `Crédito final:` e, só se pedidos, `Narração:`, `Legendas:`, `Mostrar espécie:`…).
    Salve em `projetos/<slug>/pedido.txt` ou passe com `--texto`.
 2. Rode (em segundo plano, leva alguns minutos):
    ```bash
@@ -34,7 +42,7 @@ As características reais dos animais devem ser preservadas integralmente:
 4. Confira o resultado:
    - `ffprobe output/<slug>.mp4` → 1080×1920, h264, aac.
    - Extraia 4–6 quadros (`ffmpeg -ss T -i output/<slug>.mp4 -frames:v 1 ...`) e olhe-os:
-     o animal está visível e não cortado? textos legíveis? legendas corretas?
+     o animal está visível e não cortado? a manchete está legível e não cobre o animal?
    - Revise `projetos/<slug>/legendas-geradas.srt` se a narração veio de gravação (Whisper).
 5. Entregue com a ferramenta de envio de arquivos (SendUserFile): `output/<slug>.mp4` e
    `output/<slug>-capa.jpg`. Diga ao usuário: no iPhone, abrir → Compartilhar → Salvar Vídeo.

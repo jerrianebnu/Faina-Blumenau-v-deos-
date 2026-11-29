@@ -23,12 +23,26 @@ npm run verificar        # confere FFmpeg, filtros, TTS, navegador e skills
 npm run whisper:instalar # compila whisper.cpp e baixa o modelo "small" (≈490 MB) para .whisper/
 ```
 
-## Jeito mais simples: link + instruções → MP4
+## Jeito mais simples: link + manchete → MP4
 
 1. No iPhone, envie o(s) vídeo(s) ao **Google Drive** e compartilhe como *“Qualquer pessoa com o link”*.
-2. Preencha o pedido (modelo em [`PEDIDO-MODELO.md`](PEDIDO-MODELO.md)) e mande numa sessão do Claude —
-   a skill `fauna-editar` cuida do resto e devolve o MP4 na conversa.
-3. Ou rode você mesmo: `npm run editar -- pedido.txt`.
+2. Numa sessão do Claude (ambiente **Faina-Blumenau-v-deos-**), mande:
+   ```
+   Link: https://drive.google.com/file/d/…/view
+   Manchete: Guardiões da Mata Atlântica
+   Crédito final: Imagens: Seu Nome
+   ```
+   A skill `fauna-editar` faz o resto e devolve o MP4 na conversa.
+3. Ou, no terminal: `npm run editar -- pedido.txt` (modelo em [`PEDIDO-MODELO.md`](PEDIDO-MODELO.md)).
+
+## Padrão visual
+
+**Vinheta inicial (2,6 s) → melhores cenas → vinheta final (2,6 s).**
+
+- Único texto sobre as imagens: a **manchete** — branca, com barra vertical verde ao lado, por ~4,5 s no primeiro plano.
+- Sem legendas, nome de espécie, local ou textos inferiores — a não ser que o pedido ligue (`Legendas: sim`, `Mostrar espécie: sim`, `Mostrar local: sim`).
+- Vinhetas: fundo verde-mata, barra verde + “FAUNA / DE BLUMENAU”; a final tem o crédito. Exporte-as soltas com `npm run vinhetas`.
+- Identidade centralizada em `src/brand/theme.ts` (cor `verde` da barra, fontes, tempos).
 
 ## Integridade das imagens
 
@@ -93,19 +107,6 @@ O resultado fica em `output/<projeto>.mp4` e `output/<projeto>-capa.jpg`.
   "assinatura": "Conhecer para preservar."
 }
 ```
-
-## Identidade visual
-
-Definida em `src/brand/theme.ts` (cores, fontes, zonas seguras, tempos) — mude ali e todos os vídeos acompanham.
-
-- **Paleta**: verde-mata `#0E2A1F`, musgo `#3F6B4E`, âmbar `#D9A441`, creme `#F4EEE1`, carvão `#0A0D0B`.
-- **Tipografia**: Cormorant Garamond (títulos, serifada clássica) + Montserrat espaçada (rótulos). Fontes locais OFL em `public/fonts`.
-- **Elementos**: emblema (folha + beija-flor, desenhado em traço), vinheta de abertura com feixe de luz,
-  título com revelação palavra a palavra, ficha da espécie (lower third), assinatura + marcador de local,
-  legendas com destaque âmbar, vinheta/granulação de película, cartela de créditos, capa vertical.
-- **Zonas seguras** para Reels/TikTok/Shorts respeitadas (topo 230 px, base 360 px, direita 150 px).
-
-Composições no Studio: `FaunaDoc` (vídeo completo), `Vinheta-Abertura`, `Capa` (still).
 
 ## Material do iPhone
 

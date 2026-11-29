@@ -19,7 +19,8 @@
     "verificar": "node scripts/verificar-ambiente.mjs",
     "tipos": "tsc -p .",
     "importar": "node scripts/importar.mjs",
-    "whisper:instalar": "node -e \"import('./scripts/lib/whisper.mjs').then(m=>m.prepararWhisper(process.argv[1]||'small'))\""
+    "whisper:instalar": "node -e \"import('./scripts/lib/whisper.mjs').then(m=>m.prepararWhisper(process.argv[1]||'small'))\"",
+    "vinhetas": "node scripts/vinhetas.mjs"
   },
   "dependencies": {
     "@remotion/bundler": "^4.0.547",

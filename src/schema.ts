@@ -20,24 +20,24 @@ export const clipeSchema = z.object({
   velocidade: z.number().min(0.25).max(4),
 });
 
-export const creditoSchema = z.object({
-  funcao: z.string(),
-  nomes: z.array(z.string()),
-});
-
 export const faunaDocSchema = z.object({
-  episodio: z.string(),
-  titulo: z.string(),
-  subtitulo: z.string(),
+  /** Manchete principal (único texto sobre as imagens no padrão). */
+  manchete: z.string(),
+  clipes: z.array(clipeSchema),
+  /** "faixa": vídeo horizontal inteiro no centro → manchete na área livre acima. */
+  layout: z.enum(['cheio', 'faixa']),
+  /** Textos extras — desligados no padrão; ligue só quando pedido. */
+  extras: z.object({
+    especie: z.boolean(),
+    legendas: z.boolean(),
+    local: z.boolean(),
+  }),
   especie: z.object({
     nomePopular: z.string(),
     nomeCientifico: z.string(),
     detalhe: z.string(),
   }),
   local: z.string(),
-  clipes: z.array(clipeSchema),
-  /** "faixa": vídeo horizontal inteiro no centro → textos vão para as áreas livres. */
-  layout: z.enum(['cheio', 'faixa']),
   /** Arquivo de narração em public/ (ou vazio para sem narração). */
   narracao: z.string(),
   /** Atraso da narração após o fim da abertura (s). */
@@ -48,7 +48,9 @@ export const faunaDocSchema = z.object({
   /** Volume do som ambiente original dos clipes (natureza). */
   volumeAmbiente: z.number().min(0).max(1),
   legendas: z.array(legendaSchema),
-  creditos: z.array(creditoSchema),
+  /** Linha de crédito na vinheta final (ex.: "Imagens: Ana Souza"). */
+  credito: z.string(),
+  /** Assinatura opcional na vinheta final (ex.: "@faunadeblumenau"). */
   assinatura: z.string(),
 });
 

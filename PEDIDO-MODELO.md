@@ -1,37 +1,36 @@
-# Modelo de pedido de edição
+# Modelo de pedido de edição — padrão Fauna de Blumenau
 
 Copie, preencha no iPhone (Notas) e envie junto com o(s) link(s) do Google Drive.
-Só o **Link** é obrigatório; o resto tem valores padrão.
+Só o **Link** é obrigatório.
 
 ```
 Link: https://drive.google.com/file/d/XXXXXXXX/view?usp=sharing
 Link: https://drive.google.com/file/d/YYYYYYYY/view?usp=sharing
-Título: Guardiões da Mata
-Subtítulo: A vida secreta da Mata Atlântica
-Episódio: 02
-Espécie: Tucano-de-bico-verde
-Nome científico: Ramphastos dicolorus
-Detalhe: Ramphastidae · Mata Atlântica
-Local: Parque Nacional da Serra do Itajaí · Blumenau/SC
-Narração: Nas encostas da Serra do Itajaí, a Mata Atlântica guarda segredos.
-  Entre as copas, o tucano-de-bico-verde anuncia o amanhecer.
-Enquadramento: automático
-Duração: 30
-Estabilizar: sim
-Trilha: sim
-Créditos: Imagens: Seu Nome; Narração: Seu Nome
-Assinatura: Conhecer para preservar.
+Manchete: Guardiões da Mata Atlântica
+Crédito final: Imagens: Seu Nome
 ```
 
-## Opções
+O vídeo sai assim: **vinheta inicial (2,6 s) → melhores cenas, com a manchete no primeiro plano → vinheta final com o crédito**.
+Nenhum outro texto aparece sobre as imagens.
 
-| Campo | Valores |
+## Campos opcionais
+
+| Campo | Para quê | Padrão |
+|---|---|---|
+| Duração | segundos de imagens do animal | 20 |
+| Assinatura | linha extra na vinheta final (ex.: `@faunadeblumenau`) | vazio |
+| Enquadramento | `automático` (horizontal aparece inteiro) · `cortar` (preenche a tela) | automático |
+| Estabilizar | `sim` / `não` | sim |
+| Trilha | `sim` / `não` (trilha ambiente suave; o som original é mantido) | sim |
+
+### Só quando você pedir (desligados no padrão)
+
+| Campo | Efeito |
 |---|---|
-| Narração | o **texto** a ser lido (voz sintética) · `gravação` (envie um .m4a do Gravador junto aos links; legendas pelo Whisper) · `sem narração` |
-| Enquadramento | `automático` (vertical preenche; horizontal mostra o quadro inteiro) · `inteiro` · `cortar` (preenche, corta laterais) · `desfocado` |
-| Duração | segundos; vazio = o necessário para a narração |
-| Estabilizar / Trilha | `sim` / `não` |
-| Cor | `natural` (padrão, cores originais) · `documentário` (contraste leve) |
+| `Narração: <texto>` · `Narração: gravação` | voz sintética lendo o texto · sua gravação (.m4a enviado nos links) |
+| `Legendas: sim` | legendas da narração |
+| `Espécie: …` + `Nome científico: …` + `Mostrar espécie: sim` | ficha da espécie |
+| `Local: …` + `Mostrar local: sim` | local no topo |
 
 ## Google Drive (no iPhone)
 

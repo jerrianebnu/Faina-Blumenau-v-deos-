@@ -5,19 +5,20 @@ import {fade} from '@remotion/transitions/fade';
 import {AbsoluteFill, interpolate, Sequence, staticFile, type CalculateMetadataFunction} from 'remotion';
 import {carregarFontes} from './brand/fonts';
 import {tempos} from './brand/theme';
-import {Abertura} from './components/Abertura';
 import {Cena} from './components/Cena';
-import {Creditos} from './components/Creditos';
 import {FichaEspecie} from './components/FichaEspecie';
 import {Legendas} from './components/Legendas';
+import {Manchete} from './components/Manchete';
 import {MarcaDagua} from './components/MarcaDagua';
-import {TituloEpisodio} from './components/TituloEpisodio';
-import {VinhetaCinematica} from './components/VinhetaCinematica';
+import {VinhetaAbertura} from './components/VinhetaAbertura';
+import {VinhetaFinal} from './components/VinhetaFinal';
 import type {FaunaDocProps} from './schema';
 
 carregarFontes();
 
-/** Calcula o início (em frames) de cada bloco considerando as transições sobrepostas. */
+const FPS = 30;
+
+/** Calcula o início (em frames) de cada bloco considerando as fusões sobrepostas. */
 export const linhaDoTempo = (props: FaunaDocProps, fps: number) => {
   const T = Math.round(tempos.transicao * fps);
   const abertura = Math.round(tempos.abertura * fps);
@@ -30,42 +31,48 @@ export const linhaDoTempo = (props: FaunaDocProps, fps: number) => {
     inicios.push(cursor);
     cursor += d - (i < blocos.length - 1 ? T : 0);
   });
-  const total = cursor;
-  const inicioClipes = inicios[1];
-  const inicioCreditos = inicios[inicios.length - 1];
-  return {T, abertura, creditos, clipes, inicios, total, inicioClipes, inicioCreditos};
+  return {
+    T,
+    abertura,
+    creditos,
+    clipes,
+    inicios,
+    total: cursor,
+    inicioClipes: inicios[1],
+    inicioCreditos: inicios[inicios.length - 1],
+  };
 };
 
-export const calcularMetadados: CalculateMetadataFunction<FaunaDocProps> = ({props}) => {
-  const fps = 30;
-  return {durationInFrames: linhaDoTempo(props, fps).total, fps};
-};
+export const calcularMetadados: CalculateMetadataFunction<FaunaDocProps> = ({props}) => ({
+  durationInFrames: linhaDoTempo(props, FPS).total,
+  fps: FPS,
+});
 
+/**
+ * Padrão Fauna de Blumenau:
+ * vinheta inicial → melhores cenas (com a manchete no 1º plano) → vinheta final.
+ * Sem legendas, nome de espécie ou textos inferiores, a não ser que `extras` peça.
+ */
 export const FaunaDoc: React.FC<FaunaDocProps> = (props) => {
-  const fps = 30;
+  const fps = FPS;
   const lt = linhaDoTempo(props, fps);
-  const inicioNarracao = lt.inicioClipes + Math.round(props.narracaoInicio * fps);
   const duracaoImagens = lt.inicioCreditos - lt.inicioClipes;
-  const fimNarracaoMs =
-    props.legendas.length > 0 ? props.legendas[props.legendas.length - 1].endMs : duracaoImagens * (1000 / fps);
+  const inicioNarracao = lt.inicioClipes + Math.round(props.narracaoInicio * fps);
+  const fimNarracaoMs = props.legendas.length > 0 ? props.legendas[props.legendas.length - 1].endMs : 0;
   const fimNarracao = inicioNarracao + Math.round((fimNarracaoMs / 1000) * fps);
 
-  // Título sobre o 1º plano; ficha da espécie logo depois.
-  const duracaoTitulo = Math.min(Math.round(4.2 * fps), duracaoImagens);
-  const inicioFicha = lt.inicioClipes + duracaoTitulo + Math.round(0.4 * fps);
-  const duracaoFicha = Math.max(1, Math.min(Math.round(5 * fps), lt.inicioCreditos - inicioFicha - lt.T));
+  // A manchete entra logo após a vinheta e sai após ~4,5 s.
+  const inicioManchete = lt.inicioClipes + lt.T;
+  const duracaoManchete = Math.max(1, Math.min(Math.round(tempos.manchete * fps), lt.inicioCreditos - inicioManchete));
+  const inicioFicha = inicioManchete + duracaoManchete + Math.round(0.4 * fps);
+  const duracaoFicha = Math.max(1, Math.min(Math.round(4.5 * fps), lt.inicioCreditos - inicioFicha - lt.T));
+  const faixa = props.layout === 'faixa';
 
-  // Trilha: entra suave, abaixa (ducking) sob a narração e sai no fim.
-  const pontos: Array<[number, number]> = [
-    [0, 0],
-    [fps, 1],
-    [inicioNarracao - 10, 1],
-    [inicioNarracao + 10, 0.35],
-    [fimNarracao, 0.35],
-    [fimNarracao + 20, 1],
-    [lt.total - 2 * fps, 1],
-    [lt.total, 0],
-  ];
+  // Trilha: entra suave, abaixa sob a narração (se houver) e sai no fim.
+  const temNarracao = Boolean(props.narracao) && fimNarracao > inicioNarracao;
+  const pontos: Array<[number, number]> = temNarracao
+    ? [[0, 0], [fps, 1], [inicioNarracao - 10, 1], [inicioNarracao + 10, 0.35], [fimNarracao, 0.35], [fimNarracao + 20, 1], [lt.total - 1.5 * fps, 1], [lt.total, 0]]
+    : [[0, 0], [fps, 1], [lt.total - 1.5 * fps, 1], [lt.total, 0]];
   const entrada: number[] = [];
   pontos.forEach(([x], i) => entrada.push(i === 0 ? x : Math.max(x, entrada[i - 1] + 1)));
   const envelope = (f: number) =>
@@ -74,8 +81,8 @@ export const FaunaDoc: React.FC<FaunaDocProps> = (props) => {
   return (
     <AbsoluteFill style={{backgroundColor: 'black'}}>
       <TransitionSeries name="Montagem">
-        <TransitionSeries.Sequence name="Abertura" durationInFrames={lt.abertura}>
-          <Abertura episodio={props.episodio} />
+        <TransitionSeries.Sequence name="Vinheta inicial" durationInFrames={lt.abertura}>
+          <VinhetaAbertura />
         </TransitionSeries.Sequence>
         {props.clipes.flatMap((c, i) => [
           <TransitionSeries.Transition
@@ -88,26 +95,29 @@ export const FaunaDoc: React.FC<FaunaDocProps> = (props) => {
           </TransitionSeries.Sequence>,
         ])}
         <TransitionSeries.Transition presentation={fade()} timing={linearTiming({durationInFrames: lt.T})} />
-        <TransitionSeries.Sequence name="Créditos" durationInFrames={lt.creditos}>
-          <Creditos creditos={props.creditos} assinatura={props.assinatura} />
+        <TransitionSeries.Sequence name="Vinheta final" durationInFrames={lt.creditos}>
+          <VinhetaFinal credito={props.credito} assinatura={props.assinatura} />
         </TransitionSeries.Sequence>
       </TransitionSeries>
 
-      {/* Camadas sobre as imagens */}
-      <Sequence name="Vinheta cinematográfica" from={lt.inicioClipes} durationInFrames={duracaoImagens}>
-        {/* Sobre o animal: sem granulação nem alteração de cor. */}
-        <VinhetaCinematica intensidade={0.4} granulacao={0} tomQuente={false} />
-      </Sequence>
-      <Sequence name="Marca d'água" from={lt.inicioClipes} durationInFrames={duracaoImagens}>
-        <MarcaDagua local={props.local} />
-      </Sequence>
-      <Sequence name="Título" from={lt.inicioClipes} durationInFrames={duracaoTitulo}>
-        <TituloEpisodio titulo={props.titulo} subtitulo={props.subtitulo} noTopo={props.layout === 'faixa'} />
-      </Sequence>
-      <Sequence name="Ficha da espécie" from={inicioFicha} durationInFrames={duracaoFicha}>
-        <FichaEspecie {...props.especie} noTopo={props.layout === 'faixa'} />
-      </Sequence>
-      {props.legendas.length > 0 ? (
+      {props.manchete ? (
+        <Sequence name="Manchete" from={inicioManchete} durationInFrames={duracaoManchete}>
+          <Manchete texto={props.manchete} noTopo={faixa} />
+        </Sequence>
+      ) : null}
+
+      {/* Extras opcionais — só quando pedidos explicitamente */}
+      {props.extras.especie && props.especie.nomePopular ? (
+        <Sequence name="Ficha da espécie" from={inicioFicha} durationInFrames={duracaoFicha}>
+          <FichaEspecie {...props.especie} noTopo={faixa} />
+        </Sequence>
+      ) : null}
+      {props.extras.local && props.local ? (
+        <Sequence name="Local" from={lt.inicioClipes} durationInFrames={duracaoImagens}>
+          <MarcaDagua local={props.local} />
+        </Sequence>
+      ) : null}
+      {props.extras.legendas && props.legendas.length > 0 ? (
         <Sequence name="Legendas" from={inicioNarracao} durationInFrames={Math.max(1, lt.inicioCreditos - inicioNarracao)}>
           <Legendas legendas={props.legendas} />
         </Sequence>
@@ -120,12 +130,7 @@ export const FaunaDoc: React.FC<FaunaDocProps> = (props) => {
         </Sequence>
       ) : null}
       {props.trilha ? (
-        <Audio
-          name="Trilha"
-          src={staticFile(props.trilha)}
-          loop
-          volume={(f) => props.volumeTrilha * envelope(f)}
-        />
+        <Audio name="Trilha" src={staticFile(props.trilha)} loop volume={(f) => props.volumeTrilha * envelope(f)} />
       ) : null}
     </AbsoluteFill>
   );

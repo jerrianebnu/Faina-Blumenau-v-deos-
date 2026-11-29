@@ -8,7 +8,7 @@ import {existsSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
 import {argumentos, caminhoProjeto, lerJSON, log} from './lib/util.mjs';
 
-const TRANSICAO = 0.6;
+const TRANSICAO = 0.5;
 
 export const montar = (slug) => {
   const dir = caminhoProjeto(slug);
@@ -33,12 +33,13 @@ export const montar = (slug) => {
     }
   }
 
+  const extras = p.extras ?? {};
+  // Crédito final: campo "credito" ou o 1º item de "creditos" (compatibilidade).
+  const credito =
+    p.credito ?? (p.creditos?.[0] ? `${p.creditos[0].funcao}: ${p.creditos[0].nomes.join(', ')}` : '');
+
   const plano = {
-    episodio: p.episodio,
-    titulo: p.titulo,
-    subtitulo: p.subtitulo ?? '',
-    especie: p.especie,
-    local: p.local,
+    manchete: p.manchete ?? p.titulo ?? '',
     clipes: clipes.map(({arquivo, duracao, zoom}) => ({
       arquivo,
       duracao,
@@ -46,16 +47,19 @@ export const montar = (slug) => {
       zoom: p.movimento === 'suave' ? zoom : 'nenhum',
       velocidade: +fator.toFixed(3),
     })),
-    // Maioria dos planos com quadro inteiro (horizontal) → textos nas faixas livres.
-    layout:
-      clipes.filter((c) => c.enquadramento === 'inteiro').length * 2 > clipes.length ? 'faixa' : 'cheio',
+    // Maioria dos planos com quadro inteiro (horizontal) → manchete na faixa livre.
+    layout: clipes.filter((c) => c.enquadramento === 'inteiro').length * 2 > clipes.length ? 'faixa' : 'cheio',
+    // Padrão limpo: nenhum texto extra, a não ser que o projeto peça.
+    extras: {especie: extras.especie === true, legendas: extras.legendas === true, local: extras.local === true},
+    especie: {nomePopular: '', nomeCientifico: '', detalhe: '', ...(p.especie ?? {})},
+    local: p.local ?? '',
     narracao: narr.arquivo,
     narracaoInicio,
     trilha: p.trilha ?? '',
-    volumeTrilha: p.volumeTrilha ?? 0.45,
-    volumeAmbiente: p.volumeAmbiente ?? (narr.arquivo ? 0.3 : 0.8),
-    legendas: p.legendasAtivas === false ? [] : narr.legendas,
-    creditos: p.creditos ?? [],
+    volumeTrilha: p.volumeTrilha ?? 0.35,
+    volumeAmbiente: p.volumeAmbiente ?? (narr.arquivo ? 0.3 : 0.9),
+    legendas: narr.legendas,
+    credito,
     assinatura: p.assinatura ?? '',
   };
   writeFileSync(path.join(dir, 'plano.json'), JSON.stringify(plano, null, 2));

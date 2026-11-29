@@ -120,7 +120,7 @@ export const preparar = async (slug, {duracao} = {}) => {
     : null;
 
   // Duração-alvo: cobre a narração (+ respiro) somando a sobreposição das transições.
-  const transicao = 0.6;
+  const transicao = 0.5;
   const necessario =
     Number(duracao ?? projeto.duracaoAlvo ?? 0) ||
     (narr ? narr.duracao + (projeto.narracaoInicio ?? 0.8) + 1.8 : 20);

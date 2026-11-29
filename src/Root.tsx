@@ -1,15 +1,16 @@
 import React from 'react';
 import {Composition, Folder, Still} from 'remotion';
-import {formato} from './brand/theme';
+import {formato, tempos} from './brand/theme';
 import {Capa} from './Capa';
-import {Abertura} from './components/Abertura';
+import {VinhetaAbertura} from './components/VinhetaAbertura';
+import {VinhetaFinal} from './components/VinhetaFinal';
 import {calcularMetadados, FaunaDoc} from './FaunaDoc';
 import {faunaDocSchema} from './schema';
 
 /**
- * Os scripts em scripts/ geram um "plano de edição" (JSON) e renderizam a
- * composição FaunaDoc com ele (inputProps). Os defaultProps abaixo apontam
- * para a demonstração gerada por `npm run demo:preparar`.
+ * Template do Fauna de Blumenau.
+ * Os scripts (npm run editar / npm run video) geram o plano de cada vídeo e
+ * renderizam FaunaDoc com ele. Os defaultProps abaixo usam a demonstração.
  */
 export const RemotionRoot: React.FC = () => {
   return (
@@ -24,54 +25,50 @@ export const RemotionRoot: React.FC = () => {
         width={formato.largura}
         height={formato.altura}
         defaultProps={{
-          episodio: 'Episódio 01',
-          titulo: 'Guardiões da Mata',
-          subtitulo: 'A vida secreta da Mata Atlântica',
-          especie: {
-            nomePopular: 'Tucano-de-bico-verde',
-            nomeCientifico: 'Ramphastos dicolorus',
-            detalhe: 'Ramphastidae · Mata Atlântica',
-          },
-          local: 'Parque Nacional da Serra do Itajaí · Blumenau/SC',
+          manchete: 'Guardiões da Mata Atlântica',
           clipes: [
-            {arquivo: 'work/demo/clipe-01.mp4', duracao: 5, zoom: 'entrar', velocidade: 1},
-            {arquivo: 'work/demo/clipe-02.mp4', duracao: 5, zoom: 'sair', velocidade: 1},
-            {arquivo: 'work/demo/clipe-03.mp4', duracao: 5, zoom: 'entrar', velocidade: 1},
+            {arquivo: 'work/demo/clipe-01.mp4', duracao: 5, zoom: 'nenhum', velocidade: 1},
+            {arquivo: 'work/demo/clipe-02.mp4', duracao: 5, zoom: 'nenhum', velocidade: 1},
+            {arquivo: 'work/demo/clipe-03.mp4', duracao: 5, zoom: 'nenhum', velocidade: 1},
           ],
           layout: 'cheio',
+          extras: {especie: false, legendas: false, local: false},
+          especie: {nomePopular: '', nomeCientifico: '', detalhe: ''},
+          local: '',
           narracao: '',
           narracaoInicio: 0.8,
-          trilha: '',
-          volumeTrilha: 0.5,
-          volumeAmbiente: 0.35,
+          trilha: 'brand/trilha-ambiente.m4a',
+          volumeTrilha: 0.35,
+          volumeAmbiente: 0.9,
           legendas: [],
-          creditos: [
-            {funcao: 'Imagens', nomes: ['Fauna de Blumenau']},
-            {funcao: 'Edição', nomes: ['Fluxo automatizado · Remotion']},
-          ],
-          assinatura: 'Conhecer para preservar.',
+          credito: 'Imagens: Fauna de Blumenau',
+          assinatura: '',
         }}
       />
+      {/* Vinhetas reutilizáveis — exporte com `npm run vinhetas` */}
       <Composition
-        id="Vinheta-Abertura"
-        component={Abertura}
-        durationInFrames={96}
+        id="Vinheta-Inicial"
+        component={VinhetaAbertura}
+        durationInFrames={Math.round(tempos.abertura * formato.fps)}
         fps={formato.fps}
         width={formato.largura}
         height={formato.altura}
-        defaultProps={{episodio: 'Episódio 01'}}
+      />
+      <Composition
+        id="Vinheta-Final"
+        component={VinhetaFinal}
+        durationInFrames={Math.round(tempos.creditos * formato.fps)}
+        fps={formato.fps}
+        width={formato.largura}
+        height={formato.altura}
+        defaultProps={{credito: 'Imagens: Fauna de Blumenau', assinatura: ''}}
       />
       <Still
         id="Capa"
         component={Capa}
         width={formato.largura}
         height={formato.altura}
-        defaultProps={{
-          imagem: '',
-          titulo: 'Guardiões da Mata',
-          nomeCientifico: 'Ramphastos dicolorus',
-          episodio: 'Episódio 01',
-        }}
+        defaultProps={{imagem: '', manchete: 'Guardiões da Mata Atlântica'}}
       />
     </Folder>
   );

@@ -8,20 +8,15 @@
  * Formato do pedido (uma informação por linha; só "Link" é obrigatório — veja PEDIDO-MODELO.md):
  *
  *   Link: https://drive.google.com/file/d/AAA/view       (pode repetir / vários links)
- *   Título: Guardiões da Mata
- *   Subtítulo: A vida secreta da Mata Atlântica
- *   Episódio: 02
- *   Espécie: Tucano-de-bico-verde
- *   Nome científico: Ramphastos dicolorus
- *   Detalhe: Ramphastidae · Mata Atlântica
- *   Local: Parque Nacional da Serra do Itajaí · Blumenau/SC
- *   Narração: texto a ser lido…  |  gravação  |  sem narração
- *   Enquadramento: automático | inteiro | cortar | desfocado
- *   Duração: 30
- *   Estabilizar: sim | não
- *   Trilha: sim | não
- *   Créditos: Imagens: Fulano; Narração: Beltrana
- *   Assinatura: Conhecer para preservar.
+ *   Manchete: Guardiões da Mata Atlântica                (único texto sobre as imagens)
+ *   Crédito final: Imagens: Ana Souza                    (aparece na vinheta final)
+ *   Assinatura: @faunadeblumenau                          (opcional, vinheta final)
+ *   Duração: 25 · Enquadramento: automático | inteiro | cortar · Estabilizar: sim | não · Trilha: sim | não
+ *
+ *   Só quando quiser (padrão = não aparecem):
+ *   Narração: texto… | gravação     Legendas: sim
+ *   Espécie: … / Nome científico: … / Mostrar espécie: sim
+ *   Local: … / Mostrar local: sim
  */
 import {existsSync, readFileSync, readdirSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
@@ -63,40 +58,39 @@ const campo = (c, ...nomes) => {
   return undefined;
 };
 
-export const projetoDoPedido = (campos, base = {}) => {
+const ehSim = (v) => v !== undefined && /^(s|sim|yes|mostrar|ligad|true|1)/i.test(v.trim());
+
+export const projetoDoPedido = (campos) => {
   const c = campos;
-  const titulo = campo(c, 'titulo') ?? base.titulo ?? 'Fauna de Blumenau';
-  const especie = campo(c, 'especie', 'nome popular', 'animal') ?? base.especie?.nomePopular ?? '';
-  const ep = campo(c, 'episodio');
+  const manchete = campo(c, 'manchete', 'titulo', 'chamada') ?? '';
   const narr = campo(c, 'narracao', 'texto', 'roteiro');
   let narracao = {modo: 'nenhuma'};
   if (narr && /^(grava[cç][aã]o|minha voz|arquivo|audio|áudio)/i.test(narr)) narracao = {modo: 'arquivo'};
   else if (narr && !ehNao(narr)) narracao = {modo: 'tts', voz: 'auto', texto: narr};
 
-  const creditos = [];
-  for (const parte of (campo(c, 'creditos') ?? '').split(';')) {
-    const [funcao, nomes] = parte.split(':').map((x) => x?.trim());
-    if (funcao && nomes) creditos.push({funcao, nomes: nomes.split(/,| e /).map((n) => n.trim()).filter(Boolean)});
-  }
   const enq = semAcento(campo(c, 'enquadramento', 'formato') ?? 'auto');
   return {
-    episodio: ep ? (/^\d+$/.test(ep) ? `Episódio ${ep.padStart(2, '0')}` : ep) : (base.episodio ?? 'Fauna de Blumenau'),
-    titulo,
-    subtitulo: campo(c, 'subtitulo') ?? '',
-    especie: {
-      nomePopular: especie,
-      nomeCientifico: campo(c, 'nome cientifico', 'cientifico') ?? '',
-      detalhe: campo(c, 'detalhe', 'familia', 'familia ambiente') ?? '',
+    manchete,
+    // Extras desligados por padrão — só aparecem se pedidos.
+    extras: {
+      especie: ehSim(campo(c, 'mostrar especie', 'exibir especie', 'ficha da especie')),
+      legendas: ehSim(campo(c, 'legendas', 'legenda')),
+      local: ehSim(campo(c, 'mostrar local', 'exibir local')),
     },
-    local: campo(c, 'local', 'lugar') ?? 'Blumenau/SC',
+    especie: {
+      nomePopular: campo(c, 'especie', 'nome popular', 'animal') ?? '',
+      nomeCientifico: campo(c, 'nome cientifico', 'cientifico') ?? '',
+      detalhe: campo(c, 'detalhe', 'familia') ?? '',
+    },
+    local: campo(c, 'local', 'lugar') ?? '',
     narracao,
     trilha: ehNao(campo(c, 'trilha', 'musica') ?? 'sim') ? '' : 'brand/trilha-ambiente.m4a',
     enquadramento: enq.startsWith('inteir') ? 'inteiro' : enq.startsWith('cort') ? 'cortar' : enq.startsWith('desf') ? 'desfocado' : 'auto',
     estabilizar: !ehNao(campo(c, 'estabilizar', 'estabilizacao') ?? 'sim'),
     cor: semAcento(campo(c, 'cor') ?? 'natural').startsWith('doc') ? 'documentario' : 'natural',
     duracaoAlvo: Number((campo(c, 'duracao') ?? '0').replace(/\D/g, '')) || 0,
-    creditos: creditos.length ? creditos : [{funcao: 'Imagens', nomes: ['Fauna de Blumenau']}],
-    assinatura: campo(c, 'assinatura') ?? 'Conhecer para preservar.',
+    credito: campo(c, 'credito final', 'credito', 'creditos') ?? 'Imagens: Fauna de Blumenau',
+    assinatura: campo(c, 'assinatura', 'perfil') ?? '',
   };
 };
 
@@ -111,7 +105,7 @@ try {
   const {links, campos} = lerPedido(texto);
   if (!links.length) throw new Error('Nenhum link encontrado no pedido.');
   const projeto = projetoDoPedido(campos);
-  const slug = a.projeto ?? slugDe(campo(campos, 'projeto') ?? `${projeto.especie.nomePopular || projeto.titulo}`);
+  const slug = a.projeto ?? slugDe(campo(campos, 'projeto') ?? (projeto.especie.nomePopular || projeto.manchete || 'video'));
   const dir = ensureDir(path.join(RAIZ, 'projetos', slug));
   writeFileSync(path.join(dir, 'pedido.txt'), texto);
   log(`projeto "${slug}" — ${links.length} link(s)`);

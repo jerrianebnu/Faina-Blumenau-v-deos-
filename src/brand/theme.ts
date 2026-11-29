@@ -18,6 +18,10 @@ export const cores = {
   creme: '#F4EEE1',
   /** Carvão — sombras, barras cinematográficas */
   carvao: '#0A0D0B',
+  /** Verde-folha — barra vertical da manchete e detalhes das vinhetas */
+  verde: '#5FA86F',
+  /** Branco suave — texto da manchete */
+  branco: '#FFFFFF',
   /** Terra — detalhes quentes */
   terra: '#8A5A33',
 } as const;
@@ -47,10 +51,18 @@ export const zonaSegura = {
 
 /** Durações padrão (segundos). */
 export const tempos = {
-  abertura: 3.2,
-  creditos: 5.5,
-  transicao: 0.6,
+  /** Vinheta inicial */
+  abertura: 2.6,
+  /** Vinheta final */
+  creditos: 2.6,
+  /** Fusão entre planos */
+  transicao: 0.5,
+  /** Tempo em tela da manchete (sobre o 1º plano) */
+  manchete: 4.5,
 } as const;
+
+/** Sombra discreta para texto branco sobre imagem. */
+export const sombraSuave = '0 1px 3px rgba(0,0,0,0.45), 0 4px 18px rgba(0,0,0,0.35)';
 
 export const sombraTexto =
   '0 2px 6px rgba(0,0,0,0.55), 0 8px 30px rgba(0,0,0,0.45)';

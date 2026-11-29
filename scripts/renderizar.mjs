@@ -72,7 +72,7 @@ export const renderizar = async (slug, {rascunho = false, frames} = {}) => {
     '-maxrate', '16M', '-bufsize', '32M', '-profile:v', 'high', '-level:v', '4.1',
     '-color_range', 'tv', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
     '-r', '30', '-g', '60', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000',
-    '-movflags', '+faststart', '-metadata', `title=${plano.titulo}`, destino,
+    '-movflags', '+faststart', '-metadata', `title=${plano.manchete}`, destino,
   ]);
   rmSync(tmp, {force: true});
   const info = await probe(destino);
@@ -85,9 +85,7 @@ export const renderizar = async (slug, {rascunho = false, frames} = {}) => {
       id: 'Capa',
       inputProps: {
         imagem: `work/${slug}/capa-fundo.jpg`,
-        titulo: plano.titulo,
-        nomeCientifico: plano.especie.nomeCientifico,
-        episodio: plano.episodio,
+        manchete: plano.manchete,
       },
       browserExecutable,
     });

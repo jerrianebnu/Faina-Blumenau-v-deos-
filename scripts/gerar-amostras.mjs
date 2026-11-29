@@ -60,30 +60,16 @@ if (!existsSync(projeto)) {
     projeto,
     JSON.stringify(
       {
-        episodio: 'Episódio 01',
-        titulo: 'Guardiões da Mata',
-        subtitulo: 'A vida secreta da Mata Atlântica',
-        especie: {
-          nomePopular: 'Tucano-de-bico-verde',
-          nomeCientifico: 'Ramphastos dicolorus',
-          detalhe: 'Ramphastidae · Mata Atlântica',
-        },
-        local: 'Parque Nacional da Serra do Itajaí · Blumenau/SC',
-        narracao: {
-          modo: 'tts',
-          voz: 'auto',
-          texto:
-            'Nas encostas da Serra do Itajaí, a Mata Atlântica guarda segredos. Entre as copas, o tucano-de-bico-verde anuncia o amanhecer. Ele espalha sementes e ajuda a floresta a se renovar. Conhecer é o primeiro passo para preservar.',
-        },
+        manchete: 'Guardiões da Mata Atlântica',
+        extras: {especie: false, legendas: false, local: false},
+        narracao: {modo: 'nenhuma'},
         trilha: 'brand/trilha-ambiente.m4a',
         enquadramento: 'auto',
         estabilizar: true,
-        creditos: [
-          {funcao: 'Imagens', nomes: ['Fauna de Blumenau']},
-          {funcao: 'Narração', nomes: ['Voz sintética (espeak-ng)']},
-          {funcao: 'Edição', nomes: ['Fluxo automatizado · Remotion + FFmpeg']},
-        ],
-        assinatura: 'Conhecer para preservar.',
+        cor: 'natural',
+        duracaoAlvo: 20,
+        credito: 'Imagens: Fauna de Blumenau',
+        assinatura: '',
       },
       null,
       2,
