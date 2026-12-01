@@ -1,6 +1,6 @@
 {
   "estilo": "fauna",
-  "manchete": "Itoupava Central: três aracuãs e um jacu de volta à natureza após tratamento",
+  "manchete": "Sítio Geral do Sul: aracuãs e jacu recuperados ganham a liberdade",
   "extras": {
     "especie": false,
     "legendas": false,
@@ -8,13 +8,21 @@
   },
   "local": "Sítio Jaó do Sul",
   "narracao": {
-    "modo": "nenhuma"
+    "modo": "arquivo",
+    "arquivo": "IMG_0959.mov",
+    "fim": 20.9
   },
   "trilha": "",
   "enquadramento": "auto",
   "estabilizar": true,
   "cor": "natural",
   "cenas": [
+    {
+      "arquivo": "IMG_0959.mov",
+      "inicio": 0.0,
+      "fim": 10.8,
+      "volume": 0
+    },
     {
       "arquivo": "IMG_0961.mov",
       "inicio": 6.0,
@@ -31,5 +39,12 @@
       "fim": 10.0
     }
   ],
-  "mancheteInicio": 9.0
+  "mancheteJanelas": [
+    [
+      2.2,
+      10.3
+    ]
+  ],
+  "narracaoInicio": 0,
+  "volumeSobVoz": 0.25
 }

@@ -18,6 +18,8 @@ export const clipeSchema = z.object({
   zoom: z.enum(['entrar', 'sair', 'nenhum']),
   /** Velocidade de reprodução (1 = normal; <1 = câmera lenta). */
   velocidade: z.number().min(0.25).max(4),
+  /** Volume do som original deste plano (0 = mudo, ex.: quando a fala vira narração). */
+  volume: z.number().min(0).max(1).optional(),
 });
 
 export const faunaDocSchema = z.object({
@@ -27,6 +29,10 @@ export const faunaDocSchema = z.object({
   manchete: z.string(),
   /** Segundo em que a manchete (e o logo) entram; 0 = logo após a vinheta. Útil para não cobrir a ação. */
   mancheteInicio: z.number().min(0),
+  /** Janelas [inicio, fim] (s) em que a manchete + logo aparecem; vazio = padrão. */
+  mancheteJanelas: z.array(z.tuple([z.number(), z.number()])).optional(),
+  /** Volume do som ambiente enquanto a narração/voz toca. */
+  volumeSobVoz: z.number().min(0).max(1).optional(),
   /** Logo oficial em public/ (PNG transparente) ou vazio. */
   logo: z.string(),
   clipes: z.array(clipeSchema),

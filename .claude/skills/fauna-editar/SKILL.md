@@ -78,6 +78,16 @@ os momentos com o animal, gravando em `projeto.json`:
 - Metadados do iPhone trazem GPS (`com.apple.quicktime.location.ISO6709`) — ajudam a achar o local,
   mas confirme o bairro com o usuário.
 
+## Selfie + voz sobre as cenas (padrão para vídeos de soltura)
+
+Quando o usuário pedir para começar pela selfie e manter a voz:
+- 1ª cena = selfie (`"volume": 0` na cena, pois a fala vira narração), cortada no fim de uma frase.
+- `"narracao": {"modo": "arquivo", "arquivo": "<selfie>.mov", "fim": <s>}` com `"narracaoInicio": 0`:
+  a voz continua sobre as cenas seguintes; corte antes de "vamos acompanhar?" e afins.
+- `"mancheteJanelas": [[2.2, <fim da selfie>]]` → manchete + logo só sobre a selfie; solturas limpas.
+- O som ambiente das cenas abaixa sob a voz (`"volumeSobVoz": 0.25`) e volta depois.
+- Use o Whisper para achar os tempos das frases e confira o áudio final transcrevendo o MP4.
+
 ## Ajustes finos
 
 Edite `projetos/<slug>/projeto.json` e rode só as etapas necessárias:

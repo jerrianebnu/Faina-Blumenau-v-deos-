@@ -38,6 +38,30 @@ export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
   const t = tempoReels(props, fps);
   const inicioMeio = Math.min(Math.max(t.abertura, Math.round(props.mancheteInicio * fps)), t.imagens - t.encerramento - fps);
   const fimMeio = t.imagens - t.encerramento;
+  // Janelas da manchete: as pedidas no projeto (s) ou o miolo inteiro do vídeo.
+  const janelas: Array<[number, number]> = props.mancheteJanelas?.length
+    ? props.mancheteJanelas.map(([a, b]) => [
+        Math.max(t.abertura, Math.round(a * fps)),
+        Math.min(fimMeio, Math.round(b * fps)),
+      ])
+    : [[inicioMeio, fimMeio]];
+
+  // Voz/narração sobre as cenas: o som ambiente abaixa enquanto ela toca.
+  const inicioVoz = Math.round(props.narracaoInicio * fps);
+  const fimVoz =
+    props.narracao && props.legendas.length
+      ? inicioVoz + Math.round((props.legendas[props.legendas.length - 1].endMs / 1000) * fps)
+      : inicioVoz;
+  const sobVoz = props.volumeSobVoz ?? 0.25;
+  const duck = (abs: number) =>
+    props.narracao && fimVoz > inicioVoz
+      ? interpolate(abs, [inicioVoz, inicioVoz + 8, fimVoz, fimVoz + 20], [1, sobVoz, sobVoz, 1], {
+          extrapolateLeft: 'clamp',
+          extrapolateRight: 'clamp',
+        })
+      : 1;
+  const inicios: number[] = [];
+  t.clipes.forEach((d, i) => inicios.push(i === 0 ? 0 : inicios[i - 1] + t.clipes[i - 1] - t.T));
 
   return (
     <AbsoluteFill style={{backgroundColor: 'black'}}>
@@ -54,7 +78,12 @@ export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
                 ]
               : []),
             <TransitionSeries.Sequence key={`c-${i}`} name={`Cena ${i + 1}`} durationInFrames={t.clipes[i]}>
-              <Cena arquivo={c.arquivo} zoom={c.zoom} velocidade={c.velocidade} volume={props.volumeAmbiente} />
+              <Cena
+                arquivo={c.arquivo}
+                zoom={c.zoom}
+                velocidade={c.velocidade}
+                volume={(f) => (c.volume ?? 1) * props.volumeAmbiente * duck(inicios[i] + f)}
+              />
             </TransitionSeries.Sequence>,
           ])}
         </TransitionSeries>
@@ -63,15 +92,22 @@ export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
       <Sequence name="Vinheta de abertura" durationInFrames={t.abertura}>
         <VinhetaCaixa />
       </Sequence>
-      {props.manchete || props.logo ? (
-        <Sequence name="Logo + manchete" from={inicioMeio} durationInFrames={Math.max(1, fimMeio - inicioMeio)}>
-          <MancheteFaixas texto={props.manchete} logo={props.logo} />
-        </Sequence>
-      ) : null}
+      {props.manchete || props.logo
+        ? janelas.map(([a, b], i) => (
+            <Sequence key={i} name={`Logo + manchete ${i + 1}`} from={a} durationInFrames={Math.max(1, b - a)}>
+              <MancheteFaixas texto={props.manchete} logo={props.logo} />
+            </Sequence>
+          ))
+        : null}
       <Sequence name="Vinheta de encerramento" from={fimMeio} durationInFrames={t.encerramento}>
         <VinhetaCaixa />
       </Sequence>
 
+      {props.narracao ? (
+        <Sequence name="Voz" from={inicioVoz} layout="none">
+          <Audio src={staticFile(props.narracao)} volume={1} />
+        </Sequence>
+      ) : null}
       {props.trilha ? (
         <Audio
           name="Trilha"

@@ -7,7 +7,7 @@ export const Cena: React.FC<{
   arquivo: string;
   zoom: 'entrar' | 'sair' | 'nenhum';
   velocidade: number;
-  volume: number;
+  volume: number | ((frame: number) => number);
 }> = ({arquivo, zoom, velocidade, volume}) => {
   const frame = useCurrentFrame();
   const {durationInFrames} = useVideoConfig();

@@ -133,7 +133,16 @@ const alinharPorPausas = async (arquivo, texto, duracao) => {
 const narrarArquivo = async (cfg, slug, dirSaida, dirProjeto) => {
   const origem = path.join(RAIZ, 'input', slug, cfg.arquivo);
   const destino = path.join(dirSaida, 'narracao.m4a');
-  await ffmpeg(['-i', origem, '-vn', '-af', tratarVoz.replace(/aecho=[^,]+,/, ''), '-ar', '48000', '-ac', '2', '-c:a', 'aac', '-b:a', '160k', destino]);
+  // "inicio"/"fim" (s) recortam a gravação — ex.: usar só parte da fala de uma selfie.
+  const recorte = [];
+  let fadeOut = '';
+  if (cfg.inicio) recorte.push('-ss', String(cfg.inicio));
+  if (cfg.fim) {
+    const dur = cfg.fim - (cfg.inicio ?? 0);
+    recorte.push('-t', String(dur));
+    fadeOut = `,afade=t=out:st=${Math.max(0, dur - 0.4)}:d=0.4`;
+  }
+  await ffmpeg([...recorte, '-i', origem, '-vn', '-af', tratarVoz.replace(/aecho=[^,]+,/, '') + fadeOut, '-ar', '48000', '-ac', '2', '-c:a', 'aac', '-b:a', '160k', destino]);
   const {duracao} = await probe(destino);
   let legendas = [];
   if (cfg.legendas) {
