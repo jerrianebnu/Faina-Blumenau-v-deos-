@@ -36,7 +36,7 @@ export const calcularMetadadosReels: CalculateMetadataFunction<FaunaDocProps> = 
 export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
   const fps = FPS;
   const t = tempoReels(props, fps);
-  const inicioMeio = t.abertura;
+  const inicioMeio = Math.min(Math.max(t.abertura, Math.round(props.mancheteInicio * fps)), t.imagens - t.encerramento - fps);
   const fimMeio = t.imagens - t.encerramento;
 
   return (

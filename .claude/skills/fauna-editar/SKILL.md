@@ -66,6 +66,18 @@ Referência: vídeo do jacu enviado pelo Fauna de Blumenau.
 6. Relate em português: trechos escolhidos (`projetos/<slug>/clipes.json`, com nota e origem),
    avisos do log (material insuficiente, legendas aproximadas) e o que pode ser ajustado.
 
+## Escolha das cenas (olhe os vídeos!)
+
+A nota automática não reconhece animais. Sempre extraia quadros de cada vídeo e escolha à mão
+os momentos com o animal, gravando em `projeto.json`:
+`"cenas": [{"arquivo": "IMG_0961.mov", "inicio": 6.0, "fim": 12.75}, …]` (na ordem desejada).
+- Descarte trechos sem animal (selfies, falas para a câmera, chão, mão) — use a fala só como contexto
+  (transcreva com Whisper para descobrir local, espécie, motivo).
+- Se a ação acontece no terço inferior (ex.: animal saindo da caixa), use `"mancheteInicio": <s>`
+  para a manchete e o logo entrarem só numa cena calma, sem cobrir o animal.
+- Metadados do iPhone trazem GPS (`com.apple.quicktime.location.ISO6709`) — ajudam a achar o local,
+  mas confirme o bairro com o usuário.
+
 ## Ajustes finos
 
 Edite `projetos/<slug>/projeto.json` e rode só as etapas necessárias:

@@ -1,0 +1,42 @@
+{
+  "alvo": 22.5,
+  "total": 18.75,
+  "clipes": [
+    {
+      "arquivo": "work/soltura-aracuas-jacu/clipe-01.mp4",
+      "duracao": 6.75,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_0961.mov",
+        "inicio": 6,
+        "fim": 12.75,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/soltura-aracuas-jacu/clipe-02.mp4",
+      "duracao": 3,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_0960.mov",
+        "inicio": 0,
+        "fim": 3,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/soltura-aracuas-jacu/clipe-03.mp4",
+      "duracao": 9,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_0962.mov",
+        "inicio": 1,
+        "fim": 10,
+        "nota": null
+      }
+    }
+  ]
+}

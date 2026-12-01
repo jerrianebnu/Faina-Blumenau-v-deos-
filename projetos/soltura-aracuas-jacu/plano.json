@@ -1,0 +1,46 @@
+{
+  "estilo": "fauna",
+  "manchete": "Itoupava Central: três aracuãs e um jacu de volta à natureza após tratamento",
+  "mancheteInicio": 9,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "arquivo": "work/soltura-aracuas-jacu/clipe-01.mp4",
+      "duracao": 6.75,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/soltura-aracuas-jacu/clipe-02.mp4",
+      "duracao": 3,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/soltura-aracuas-jacu/clipe-03.mp4",
+      "duracao": 9,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Sítio Jaó do Sul",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

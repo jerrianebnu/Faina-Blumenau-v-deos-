@@ -30,6 +30,7 @@ export const RemotionRoot: React.FC = () => {
           estilo: 'fauna',
           manchete: 'Indaial: gambá-de-orelha-branca (*Didelphis albiventris*) entra em uma casa no bairro Warnow',
           logo: '',
+          mancheteInicio: 0,
           clipes: [{arquivo: 'work/demo/clipe-01.mp4', duracao: 10, zoom: 'nenhum', velocidade: 1}],
           layout: 'cheio',
           extras: {especie: false, legendas: false, local: false},
@@ -58,6 +59,7 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={{
           estilo: 'documentario',
           manchete: 'Guardiões da Mata Atlântica',
+          mancheteInicio: 0,
           logo: '',
           clipes: [
             {arquivo: 'work/demo/clipe-01.mp4', duracao: 5, zoom: 'nenhum', velocidade: 1},

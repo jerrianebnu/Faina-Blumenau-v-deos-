@@ -145,6 +145,18 @@ export const preparar = async (slug, {duracao} = {}) => {
     log(`material curto (${totalFontes.toFixed(1)}s): usando ${trechosFinais.length} vídeo(s) inteiro(s)`);
   }
 
+  // Seleção manual (projeto.json → "cenas": [{arquivo, inicio, fim}]) tem prioridade, na ordem dada.
+  if (Array.isArray(projeto.cenas) && projeto.cenas.length) {
+    trechosFinais = projeto.cenas.map((c) => ({
+      arquivo: c.arquivo,
+      inicio: c.inicio,
+      fim: c.fim,
+      duracao: +(c.fim - c.inicio).toFixed(2),
+      nota: null,
+    }));
+    log(`seleção manual: ${trechosFinais.length} cena(s)`);
+  }
+
   const dirSaida = ensureDir(path.join(PUBLIC, 'work', slug));
   const tmp = ensureDir(path.join(RAIZ, '.cache', slug));
   const info = Object.fromEntries(analise.fontes.map((f) => [f.arquivo, f]));

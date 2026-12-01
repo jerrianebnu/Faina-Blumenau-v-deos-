@@ -25,6 +25,8 @@ export const faunaDocSchema = z.object({
   estilo: z.enum(['fauna', 'documentario']),
   /** Manchete principal. "*texto*" = itálico (ex.: nome científico). */
   manchete: z.string(),
+  /** Segundo em que a manchete (e o logo) entram; 0 = logo após a vinheta. Útil para não cobrir a ação. */
+  mancheteInicio: z.number().min(0),
   /** Logo oficial em public/ (PNG transparente) ou vazio. */
   logo: z.string(),
   clipes: z.array(clipeSchema),

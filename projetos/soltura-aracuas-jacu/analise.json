@@ -1,0 +1,299 @@
+{
+  "projeto": "soltura-aracuas-jacu",
+  "geradoEm": "2026-12-01T00:50:51.440Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "IMG_0959.mov",
+      "duracao": 22.5,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 29.99777794237464,
+      "temAudio": true,
+      "codec": "hevc",
+      "transferencia": "arib-std-b67",
+      "hdr": true,
+      "bits": 10,
+      "cortes": []
+    },
+    {
+      "arquivo": "IMG_0960.mov",
+      "duracao": 4.6,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 29.98913437160449,
+      "temAudio": true,
+      "codec": "hevc",
+      "transferencia": "arib-std-b67",
+      "hdr": true,
+      "bits": 10,
+      "cortes": []
+    },
+    {
+      "arquivo": "IMG_0961.mov",
+      "duracao": 12.805,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 29.988285825849278,
+      "temAudio": true,
+      "codec": "hevc",
+      "transferencia": "arib-std-b67",
+      "hdr": true,
+      "bits": 10,
+      "cortes": []
+    },
+    {
+      "arquivo": "IMG_0962.mov",
+      "duracao": 17.801667,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 29.99438307433065,
+      "temAudio": true,
+      "codec": "hevc",
+      "transferencia": "arib-std-b67",
+      "hdr": true,
+      "bits": 10,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "IMG_0959.mov",
+      "cena": 1,
+      "inicio": 13.44,
+      "fim": 17.92,
+      "duracao": 4.48,
+      "nota": 52.4,
+      "metricas": {
+        "nitidez": 0.67,
+        "exposicao": 0.74,
+        "cor": 0.25,
+        "estabilidade": 0.37,
+        "blur": 4.34,
+        "luma": 144,
+        "saturacao": 13.9,
+        "variacao": 13.87
+      }
+    },
+    {
+      "arquivo": "IMG_0959.mov",
+      "cena": 1,
+      "inicio": 8.96,
+      "fim": 13.44,
+      "duracao": 4.48,
+      "nota": 51.1,
+      "metricas": {
+        "nitidez": 0.66,
+        "exposicao": 0.74,
+        "cor": 0.26,
+        "estabilidade": 0.32,
+        "blur": 4.36,
+        "luma": 143.8,
+        "saturacao": 14,
+        "variacao": 15.01
+      }
+    },
+    {
+      "arquivo": "IMG_0959.mov",
+      "cena": 1,
+      "inicio": 4.48,
+      "fim": 8.96,
+      "duracao": 4.48,
+      "nota": 50.3,
+      "metricas": {
+        "nitidez": 0.67,
+        "exposicao": 0.74,
+        "cor": 0.25,
+        "estabilidade": 0.29,
+        "blur": 4.34,
+        "luma": 144.4,
+        "saturacao": 14,
+        "variacao": 15.68
+      }
+    },
+    {
+      "arquivo": "IMG_0962.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.43,
+      "duracao": 4.43,
+      "nota": 49.9,
+      "metricas": {
+        "nitidez": 0.75,
+        "exposicao": 0.98,
+        "cor": 0.21,
+        "estabilidade": 0,
+        "blur": 3.76,
+        "luma": 120.1,
+        "saturacao": 11.3,
+        "variacao": 41.08
+      }
+    },
+    {
+      "arquivo": "IMG_0962.mov",
+      "cena": 1,
+      "inicio": 4.43,
+      "fim": 8.85,
+      "duracao": 4.43,
+      "nota": 49.9,
+      "metricas": {
+        "nitidez": 0.76,
+        "exposicao": 0.98,
+        "cor": 0.19,
+        "estabilidade": 0,
+        "blur": 3.7,
+        "luma": 120.2,
+        "saturacao": 10.7,
+        "variacao": 39.46
+      }
+    },
+    {
+      "arquivo": "IMG_0961.mov",
+      "cena": 1,
+      "inicio": 8.47,
+      "fim": 12.71,
+      "duracao": 4.24,
+      "nota": 49.8,
+      "metricas": {
+        "nitidez": 0.7,
+        "exposicao": 0.82,
+        "cor": 0.44,
+        "estabilidade": 0,
+        "blur": 4.1,
+        "luma": 135.7,
+        "saturacao": 24.4,
+        "variacao": 44.82
+      }
+    },
+    {
+      "arquivo": "IMG_0962.mov",
+      "cena": 1,
+      "inicio": 8.85,
+      "fim": 13.28,
+      "duracao": 4.43,
+      "nota": 49.8,
+      "metricas": {
+        "nitidez": 0.75,
+        "exposicao": 0.98,
+        "cor": 0.19,
+        "estabilidade": 0,
+        "blur": 3.72,
+        "luma": 120.2,
+        "saturacao": 10.5,
+        "variacao": 40.5
+      }
+    },
+    {
+      "arquivo": "IMG_0962.mov",
+      "cena": 1,
+      "inicio": 13.28,
+      "fim": 17.7,
+      "duracao": 4.43,
+      "nota": 49.5,
+      "metricas": {
+        "nitidez": 0.75,
+        "exposicao": 0.99,
+        "cor": 0.18,
+        "estabilidade": 0,
+        "blur": 3.78,
+        "luma": 116.8,
+        "saturacao": 10,
+        "variacao": 40.26
+      }
+    },
+    {
+      "arquivo": "IMG_0960.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.5,
+      "duracao": 4.5,
+      "nota": 48,
+      "metricas": {
+        "nitidez": 0.73,
+        "exposicao": 0.75,
+        "cor": 0.38,
+        "estabilidade": 0,
+        "blur": 3.91,
+        "luma": 142.8,
+        "saturacao": 20.8,
+        "variacao": 39.5
+      }
+    },
+    {
+      "arquivo": "IMG_0961.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.24,
+      "duracao": 4.24,
+      "nota": 47.7,
+      "metricas": {
+        "nitidez": 0.7,
+        "exposicao": 0.68,
+        "cor": 0.48,
+        "estabilidade": 0,
+        "blur": 4.1,
+        "luma": 149.8,
+        "saturacao": 26.3,
+        "variacao": 41.03
+      }
+    },
+    {
+      "arquivo": "IMG_0961.mov",
+      "cena": 1,
+      "inicio": 4.24,
+      "fim": 8.47,
+      "duracao": 4.24,
+      "nota": 47.6,
+      "metricas": {
+        "nitidez": 0.74,
+        "exposicao": 0.68,
+        "cor": 0.41,
+        "estabilidade": 0,
+        "blur": 3.85,
+        "luma": 149.6,
+        "saturacao": 22.3,
+        "variacao": 34.27
+      }
+    },
+    {
+      "arquivo": "IMG_0959.mov",
+      "cena": 1,
+      "inicio": 17.92,
+      "fim": 22.4,
+      "duracao": 4.48,
+      "nota": 46.9,
+      "metricas": {
+        "nitidez": 0.65,
+        "exposicao": 0.73,
+        "cor": 0.25,
+        "estabilidade": 0.18,
+        "blur": 4.44,
+        "luma": 145.2,
+        "saturacao": 13.6,
+        "variacao": 17.99
+      }
+    },
+    {
+      "arquivo": "IMG_0959.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.48,
+      "duracao": 4.48,
+      "nota": 44.1,
+      "metricas": {
+        "nitidez": 0.67,
+        "exposicao": 0.75,
+        "cor": 0.25,
+        "estabilidade": 0.03,
+        "blur": 4.33,
+        "luma": 142.9,
+        "saturacao": 13.6,
+        "variacao": 21.36
+      }
+    }
+  ]
+}

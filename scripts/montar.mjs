@@ -41,6 +41,7 @@ export const montar = (slug) => {
   const plano = {
     estilo: p.estilo ?? 'fauna',
     manchete: p.manchete ?? p.titulo ?? '',
+    mancheteInicio: p.mancheteInicio ?? 0,
     // Logo oficial: só se o arquivo existir (nunca é recriado/gerado).
     logo: p.logo ?? (existsSync(path.join(PUBLIC, 'brand', 'logo.png')) ? 'brand/logo.png' : ''),
     clipes: clipes.map(({arquivo, duracao, zoom}) => ({
