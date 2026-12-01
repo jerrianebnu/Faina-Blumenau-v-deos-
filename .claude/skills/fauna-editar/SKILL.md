@@ -27,7 +27,7 @@ Referência: vídeo do jacu enviado pelo Fauna de Blumenau.
 - Manchete em CAIXA ALTA, texto preto em faixas brancas (uma por linha) com bloco verde
   à esquerda, no terço inferior, durante todo o miolo do vídeo. Logo oficial (creme #F8E7BC,
   `public/brand/logo.png`) logo acima dela. Originais em `public/brand/originais/`. Nunca recriar o logo.
-- Vinheta de encerramento igual à abertura sobre o último plano + 0,5 s de preto.
+- Vinheta de encerramento igual à abertura sobre o último plano, mantida até o último quadro. SEM tela preta no final.
 - Som original do vídeo; trilha só se pedida. Sem legendas/ficha/local, salvo pedido.
 - Vídeo curto (≤ ~20 s): usado inteiro, sem picotar.
 - Estilo alternativo: `Estilo: documentário` (vinhetas em tela verde e manchete serifada).
@@ -84,6 +84,8 @@ Quando o usuário pedir para começar pela selfie e manter a voz:
 - 1ª cena = selfie (`"volume": 0` na cena, pois a fala vira narração), cortada no fim de uma frase.
 - `"narracao": {"modo": "arquivo", "arquivo": "<selfie>.mov", "fim": <s>}` com `"narracaoInicio": 0`:
   a voz continua sobre as cenas seguintes; corte antes de "vamos acompanhar?" e afins.
+  O "fim" deve cair DENTRO da pausa (ache-a com silencedetect + Whisper em trechos curtos);
+  fade de saída curto (0,15 s) para não engolir a última sílaba nem deixar o início da próxima palavra.
 - `"mancheteJanelas": [[2.2, <fim da selfie>]]` → manchete + logo só sobre a selfie; solturas limpas.
 - O som ambiente das cenas abaixa sob a voz (`"volumeSobVoz": 0.25`) e volta depois.
 - Use o Whisper para achar os tempos das frases e confira o áudio final transcrevendo o MP4.

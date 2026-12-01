@@ -35,11 +35,12 @@ const Sol: React.FC<{progresso: number}> = ({progresso}) => {
  * caixa de cantos arredondados com contorno branco, sol amarelo e
  * "Fauna de Blumenau" sendo digitado.
  */
-export const VinhetaCaixa: React.FC = () => {
+export const VinhetaCaixa: React.FC<{manterAteOFim?: boolean}> = ({manterAteOFim = false}) => {
   const frame = useCurrentFrame();
   const {fps, durationInFrames} = useVideoConfig();
   const entrada = interpolate(frame, [0, 0.25 * fps], [0, 1], {...clamp, easing: Easing.out(Easing.quad)});
-  const saida = interpolate(frame, [durationInFrames - 0.3 * fps, durationInFrames], [1, 0], clamp);
+  // No encerramento a caixa fica até o último quadro (sem tela preta, sem sumir antes do fim).
+  const saida = manterAteOFim ? 1 : interpolate(frame, [durationInFrames - 0.3 * fps, durationInFrames], [1, 0], clamp);
   // Digitação: todas as letras em ~1 s.
   const letras = Math.floor(interpolate(frame, [0.1 * fps, 1.1 * fps], [0, TOTAL], clamp));
   let restante = letras;

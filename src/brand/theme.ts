@@ -41,8 +41,8 @@ export const estiloFauna = {
   abertura: 2.2,
   /** Duração da vinheta de encerramento sobre o último plano (s) */
   encerramento: 2.6,
-  /** Tela preta ao final (s) */
-  pretoFinal: 0.5,
+  /** Tela preta ao final (s) — 0: o vídeo termina na última cena, com a vinheta. */
+  pretoFinal: 0,
 } as const;
 
 export const fontes = {

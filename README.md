@@ -43,7 +43,7 @@ Baseado no vídeo de referência do Fauna de Blumenau (jacu):
 - **Manchete:** CAIXA ALTA preta em faixas brancas + bloco verde (Rubik), no terço inferior, durante o vídeo.
   Formato `LOCAL: frase` (dois-pontos só após o local): **bairro** (Blumenau) ou **cidade** (fora); tom educativo, sem nome científico.
 - **Logo oficial** (creme `#F8E7BC`) logo acima da manchete: `public/brand/logo.png`; originais em `public/brand/originais/`.
-- **Encerramento** igual à abertura sobre a última cena + 0,5 s de preto. Som original; trilha só se pedida.
+- **Encerramento** igual à abertura sobre a última cena, até o último quadro (sem tela preta). Som original; trilha só se pedida.
 - Estilo alternativo `documentario` (vinhetas em tela verde, manchete serifada) continua disponível.
 - Cores e tempos em `src/brand/theme.ts` (`estiloFauna`); componentes em `src/components/fauna/`.
 

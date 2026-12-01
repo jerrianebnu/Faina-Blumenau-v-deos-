@@ -140,7 +140,9 @@ const narrarArquivo = async (cfg, slug, dirSaida, dirProjeto) => {
   if (cfg.fim) {
     const dur = cfg.fim - (cfg.inicio ?? 0);
     recorte.push('-t', String(dur));
-    fadeOut = `,afade=t=out:st=${Math.max(0, dur - 0.4)}:d=0.4`;
+    // Fade curto: corte o "fim" numa pausa da fala (confira com silencedetect/Whisper).
+    const fade = cfg.fadeSaida ?? 0.15;
+    fadeOut = `,afade=t=out:st=${Math.max(0, dur - fade)}:d=${fade}`;
   }
   await ffmpeg([...recorte, '-i', origem, '-vn', '-af', tratarVoz.replace(/aecho=[^,]+,/, '') + fadeOut, '-ar', '48000', '-ac', '2', '-c:a', 'aac', '-b:a', '160k', destino]);
   const {duracao} = await probe(destino);

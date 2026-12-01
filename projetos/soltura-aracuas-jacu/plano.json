@@ -60,336 +60,329 @@
       "startMs": 0,
       "endMs": 420,
       "timestampMs": 210,
-      "confidence": 0.617049
+      "confidence": 0.691562
     },
     {
       "text": " pessoal,",
       "startMs": 420,
       "endMs": 1370,
       "timestampMs": 895,
-      "confidence": 0.58252
+      "confidence": 0.597389
     },
     {
       "text": " estamos",
       "startMs": 1370,
       "endMs": 2110,
       "timestampMs": 1740,
-      "confidence": 0.983361
+      "confidence": 0.985569
     },
     {
       "text": " aqui",
       "startMs": 2110,
       "endMs": 2530,
       "timestampMs": 2320,
-      "confidence": 0.967019
+      "confidence": 0.97133
     },
     {
       "text": " mais",
       "startMs": 2530,
       "endMs": 2950,
       "timestampMs": 2740,
-      "confidence": 0.863392
+      "confidence": 0.871208
     },
     {
       "text": " uma",
       "startMs": 2950,
       "endMs": 3270,
       "timestampMs": 3110,
-      "confidence": 0.985603
+      "confidence": 0.986579
     },
     {
       "text": " vez",
       "startMs": 3270,
       "endMs": 3630,
       "timestampMs": 3450,
-      "confidence": 0.99783
+      "confidence": 0.997881
     },
     {
       "text": " no",
       "startMs": 3630,
       "endMs": 3850,
       "timestampMs": 3740,
-      "confidence": 0.846452
+      "confidence": 0.847996
     },
     {
       "text": " sítio",
       "startMs": 3850,
       "endMs": 4390,
       "timestampMs": 4120,
-      "confidence": 0.567257
+      "confidence": 0.58187
     },
     {
       "text": " Jaó",
       "startMs": 4390,
       "endMs": 4770,
       "timestampMs": 4580,
-      "confidence": 0.463804
+      "confidence": 0.456929
     },
     {
       "text": " do",
       "startMs": 4770,
       "endMs": 4960,
       "timestampMs": 4865,
-      "confidence": 0.972466
+      "confidence": 0.973049
     },
     {
       "text": " Sul,",
       "startMs": 4960,
       "endMs": 5580,
       "timestampMs": 5270,
-      "confidence": 0.265977
+      "confidence": 0.265722
     },
     {
       "text": " para",
       "startMs": 5580,
       "endMs": 5840,
       "timestampMs": 5710,
-      "confidence": 0.705847
+      "confidence": 0.686752
     },
     {
       "text": " realizar",
       "startMs": 5840,
       "endMs": 6360,
       "timestampMs": 6100,
-      "confidence": 0.986169
+      "confidence": 0.986617
     },
     {
       "text": " a",
       "startMs": 6360,
       "endMs": 6490,
       "timestampMs": 6425,
-      "confidence": 0.753784
+      "confidence": 0.758283
     },
     {
       "text": " soltura",
       "startMs": 6490,
       "endMs": 7440,
       "timestampMs": 6965,
-      "confidence": 0.936829
+      "confidence": 0.935379
     },
     {
       "text": " agora",
       "startMs": 7440,
-      "endMs": 7890,
-      "timestampMs": 7665,
-      "confidence": 0.978945
+      "endMs": 7900,
+      "timestampMs": 7670,
+      "confidence": 0.982111
     },
     {
       "text": " de",
-      "startMs": 7890,
-      "endMs": 8070,
-      "timestampMs": 7980,
-      "confidence": 0.915114
+      "startMs": 7900,
+      "endMs": 8080,
+      "timestampMs": 7990,
+      "confidence": 0.927189
     },
     {
       "text": " três",
-      "startMs": 8070,
+      "startMs": 8080,
       "endMs": 8660,
-      "timestampMs": 8365,
-      "confidence": 0.815509
+      "timestampMs": 8370,
+      "confidence": 0.830875
     },
     {
-      "text": " aracuães",
+      "text": " aracuãs",
       "startMs": 8660,
-      "endMs": 9330,
-      "timestampMs": 8995,
-      "confidence": 0.482886
+      "endMs": 9260,
+      "timestampMs": 8960,
+      "confidence": 0.495898
     },
     {
       "text": " e",
-      "startMs": 9330,
-      "endMs": 9420,
-      "timestampMs": 9375,
-      "confidence": 0.962707
+      "startMs": 9260,
+      "endMs": 9350,
+      "timestampMs": 9305,
+      "confidence": 0.964676
     },
     {
       "text": " uma",
-      "startMs": 9420,
+      "startMs": 9350,
       "endMs": 9720,
-      "timestampMs": 9570,
-      "confidence": 0.375182
+      "timestampMs": 9535,
+      "confidence": 0.396086
     },
     {
       "text": " um",
       "startMs": 9720,
-      "endMs": 9900,
-      "timestampMs": 9810,
-      "confidence": 0.519462
+      "endMs": 9800,
+      "timestampMs": 9760,
+      "confidence": 0.541822
     },
     {
       "text": " jacô,",
-      "startMs": 9900,
-      "endMs": 10500,
-      "timestampMs": 10200,
-      "confidence": 0.594849
+      "startMs": 9800,
+      "endMs": 10430,
+      "timestampMs": 10115,
+      "confidence": 0.599611
     },
     {
       "text": " que",
-      "startMs": 10500,
-      "endMs": 10770,
-      "timestampMs": 10635,
-      "confidence": 0.974684
+      "startMs": 10430,
+      "endMs": 10700,
+      "timestampMs": 10565,
+      "confidence": 0.976602
     },
     {
       "text": " foram",
-      "startMs": 10770,
-      "endMs": 11220,
-      "timestampMs": 10995,
-      "confidence": 0.839679
+      "startMs": 10700,
+      "endMs": 11160,
+      "timestampMs": 10930,
+      "confidence": 0.840352
     },
     {
       "text": " ficaram",
-      "startMs": 11220,
-      "endMs": 11850,
-      "timestampMs": 11535,
-      "confidence": 0.544223
+      "startMs": 11160,
+      "endMs": 11800,
+      "timestampMs": 11480,
+      "confidence": 0.57141
     },
     {
       "text": " tempo",
-      "startMs": 11850,
-      "endMs": 12300,
-      "timestampMs": 12075,
-      "confidence": 0.787852
+      "startMs": 11800,
+      "endMs": 12260,
+      "timestampMs": 12030,
+      "confidence": 0.804547
     },
     {
       "text": " internados",
-      "startMs": 12300,
+      "startMs": 12260,
       "endMs": 13200,
-      "timestampMs": 12750,
-      "confidence": 0.98731
+      "timestampMs": 12730,
+      "confidence": 0.988987
     },
     {
       "text": " lá",
       "startMs": 13200,
-      "endMs": 13470,
-      "timestampMs": 13335,
-      "confidence": 0.799612
+      "endMs": 13450,
+      "timestampMs": 13325,
+      "confidence": 0.798563
     },
     {
       "text": " no",
-      "startMs": 13470,
+      "startMs": 13450,
       "endMs": 13760,
-      "timestampMs": 13615,
-      "confidence": 0.972342
+      "timestampMs": 13605,
+      "confidence": 0.974559
     },
     {
       "text": " hospital",
       "startMs": 13760,
       "endMs": 14240,
       "timestampMs": 14000,
-      "confidence": 0.753419
+      "confidence": 0.760209
     },
     {
       "text": " a",
       "startMs": 14240,
-      "endMs": 14320,
-      "timestampMs": 14280,
-      "confidence": 0.467646
+      "endMs": 14310,
+      "timestampMs": 14275,
+      "confidence": 0.480199
     },
     {
       "text": " escola",
-      "startMs": 14320,
-      "endMs": 14820,
-      "timestampMs": 14570,
-      "confidence": 0.746608
+      "startMs": 14310,
+      "endMs": 14770,
+      "timestampMs": 14540,
+      "confidence": 0.768129
     },
     {
-      "text": " veterinário",
-      "startMs": 14820,
-      "endMs": 15780,
-      "timestampMs": 15300,
-      "confidence": 0.772478
+      "text": " veterinário,",
+      "startMs": 14770,
+      "endMs": 15840,
+      "timestampMs": 15305,
+      "confidence": 0.300131
     },
     {
       "text": " e",
-      "startMs": 15780,
-      "endMs": 15860,
-      "timestampMs": 15820,
-      "confidence": 0.531291
+      "startMs": 15840,
+      "endMs": 15900,
+      "timestampMs": 15870,
+      "confidence": 0.985481
     },
     {
       "text": " agora,",
-      "startMs": 15860,
+      "startMs": 15900,
       "endMs": 16520,
-      "timestampMs": 16190,
-      "confidence": 0.405727
+      "timestampMs": 16210,
+      "confidence": 0.4456
     },
     {
       "text": " após",
       "startMs": 16520,
-      "endMs": 16830,
-      "timestampMs": 16675,
-      "confidence": 0.995327
+      "endMs": 16810,
+      "timestampMs": 16665,
+      "confidence": 0.995972
     },
     {
       "text": " o",
-      "startMs": 16830,
-      "endMs": 16910,
-      "timestampMs": 16870,
-      "confidence": 0.955514
+      "startMs": 16810,
+      "endMs": 16880,
+      "timestampMs": 16845,
+      "confidence": 0.955041
     },
     {
       "text": " tratamento,",
-      "startMs": 16910,
-      "endMs": 17870,
-      "timestampMs": 17390,
-      "confidence": 0.927269
+      "startMs": 16880,
+      "endMs": 17790,
+      "timestampMs": 17335,
+      "confidence": 0.930216
     },
     {
       "text": " eles",
-      "startMs": 17870,
-      "endMs": 18200,
-      "timestampMs": 18035,
-      "confidence": 0.975528
+      "startMs": 17790,
+      "endMs": 18100,
+      "timestampMs": 17945,
+      "confidence": 0.980568
     },
     {
       "text": " estão",
-      "startMs": 18200,
-      "endMs": 18690,
-      "timestampMs": 18445,
-      "confidence": 0.981321
+      "startMs": 18100,
+      "endMs": 18550,
+      "timestampMs": 18325,
+      "confidence": 0.984342
     },
     {
       "text": " aptos",
-      "startMs": 18690,
-      "endMs": 19090,
-      "timestampMs": 18890,
-      "confidence": 0.792046
+      "startMs": 18550,
+      "endMs": 18960,
+      "timestampMs": 18755,
+      "confidence": 0.75351
     },
     {
       "text": " a",
-      "startMs": 19090,
-      "endMs": 19170,
-      "timestampMs": 19130,
-      "confidence": 0.943595
+      "startMs": 18960,
+      "endMs": 19000,
+      "timestampMs": 18980,
+      "confidence": 0.945202
     },
     {
       "text": " voltar",
-      "startMs": 19170,
-      "endMs": 19740,
-      "timestampMs": 19455,
-      "confidence": 0.991754
+      "startMs": 19000,
+      "endMs": 19510,
+      "timestampMs": 19255,
+      "confidence": 0.99156
     },
     {
       "text": " à",
-      "startMs": 19740,
-      "endMs": 19820,
-      "timestampMs": 19780,
-      "confidence": 0.837564
+      "startMs": 19510,
+      "endMs": 19610,
+      "timestampMs": 19560,
+      "confidence": 0.856872
     },
     {
-      "text": " natureza,",
-      "startMs": 19820,
-      "endMs": 20660,
-      "timestampMs": 20240,
-      "confidence": 0.151389
-    },
-    {
-      "text": " vamos",
-      "startMs": 20660,
-      "endMs": 20800,
-      "timestampMs": 20730,
-      "confidence": 0.942052
+      "text": " natureza.",
+      "startMs": 19610,
+      "endMs": 20360,
+      "timestampMs": 19985,
+      "confidence": 0.874583
     }
   ],
   "credito": "",

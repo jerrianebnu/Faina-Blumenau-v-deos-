@@ -60,6 +60,9 @@ export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
           extrapolateRight: 'clamp',
         })
       : 1;
+  // Som ambiente some suavemente no último segundo (o vídeo termina na imagem, sem preto).
+  const fadeFinal = (abs: number) =>
+    interpolate(abs, [t.imagens - fps, t.imagens], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const inicios: number[] = [];
   t.clipes.forEach((d, i) => inicios.push(i === 0 ? 0 : inicios[i - 1] + t.clipes[i - 1] - t.T));
 
@@ -82,7 +85,7 @@ export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
                 arquivo={c.arquivo}
                 zoom={c.zoom}
                 velocidade={c.velocidade}
-                volume={(f) => (c.volume ?? 1) * props.volumeAmbiente * duck(inicios[i] + f)}
+                volume={(f) => (c.volume ?? 1) * props.volumeAmbiente * duck(inicios[i] + f) * fadeFinal(inicios[i] + f)}
               />
             </TransitionSeries.Sequence>,
           ])}
@@ -100,7 +103,7 @@ export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
           ))
         : null}
       <Sequence name="Vinheta de encerramento" from={fimMeio} durationInFrames={t.encerramento}>
-        <VinhetaCaixa />
+        <VinhetaCaixa manterAteOFim />
       </Sequence>
 
       {props.narracao ? (
