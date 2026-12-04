@@ -1,0 +1,80 @@
+{
+  "estilo": "fauna",
+  "manchete": "Blumenau: cada soltura é uma segunda chance para a fauna silvestre",
+  "mancheteJanelas": [
+    [
+      2.2,
+      9.8
+    ]
+  ],
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "local": "Blumenau",
+  "narracao": {
+    "modo": "arquivo",
+    "arquivo": "IMG_0493.mov",
+    "fim": 4.75
+  },
+  "narracaoInicio": 0,
+  "volumeSobVoz": 0.25,
+  "trilha": "",
+  "enquadramento": "auto",
+  "estabilizar": true,
+  "cor": "natural",
+  "cenas": [
+    {
+      "arquivo": "IMG_0493.mov",
+      "inicio": 0.0,
+      "fim": 5.0,
+      "volume": 0
+    },
+    {
+      "arquivo": "IMG_9879.mov",
+      "inicio": 1.0,
+      "fim": 6.5
+    },
+    {
+      "arquivo": "IMG_0323.mov",
+      "inicio": 1.0,
+      "fim": 6.5
+    },
+    {
+      "arquivo": "IMG_0329.mov",
+      "inicio": 7.8,
+      "fim": 12.0
+    },
+    {
+      "arquivo": "IMG_0330.mov",
+      "inicio": 1.0,
+      "fim": 7.0
+    },
+    {
+      "arquivo": "IMG_0330.mov",
+      "inicio": 10.0,
+      "fim": 15.0
+    },
+    {
+      "arquivo": "IMG_0820.mov",
+      "inicio": 0.0,
+      "fim": 5.0
+    },
+    {
+      "arquivo": "IMG_0829.mov",
+      "inicio": 1.5,
+      "fim": 6.7
+    },
+    {
+      "arquivo": "IMG_0878.mov",
+      "inicio": 0.0,
+      "fim": 1.75
+    },
+    {
+      "arquivo": "IMG_0702.mov",
+      "inicio": 0.0,
+      "fim": 8.0
+    }
+  ]
+}

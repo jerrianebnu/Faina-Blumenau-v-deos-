@@ -1,0 +1,84 @@
+{
+  "arquivo": "work/solturas-blumenau/narracao.m4a",
+  "duracao": 4.8,
+  "voz": "gravação",
+  "legendas": [
+    {
+      "text": "Olá",
+      "startMs": 0,
+      "endMs": 330,
+      "timestampMs": 165,
+      "confidence": 0.478445
+    },
+    {
+      "text": " pessoal,",
+      "startMs": 330,
+      "endMs": 1070,
+      "timestampMs": 700,
+      "confidence": 0.761731
+    },
+    {
+      "text": " estamos",
+      "startMs": 1070,
+      "endMs": 1680,
+      "timestampMs": 1375,
+      "confidence": 0.936278
+    },
+    {
+      "text": " aqui",
+      "startMs": 1680,
+      "endMs": 2050,
+      "timestampMs": 1865,
+      "confidence": 0.987059
+    },
+    {
+      "text": " para",
+      "startMs": 2050,
+      "endMs": 2340,
+      "timestampMs": 2195,
+      "confidence": 0.911916
+    },
+    {
+      "text": " mais",
+      "startMs": 2340,
+      "endMs": 2660,
+      "timestampMs": 2500,
+      "confidence": 0.981961
+    },
+    {
+      "text": " um",
+      "startMs": 2660,
+      "endMs": 2820,
+      "timestampMs": 2740,
+      "confidence": 0.955038
+    },
+    {
+      "text": " resgate",
+      "startMs": 2820,
+      "endMs": 3430,
+      "timestampMs": 3125,
+      "confidence": 0.83422
+    },
+    {
+      "text": " de",
+      "startMs": 3430,
+      "endMs": 3580,
+      "timestampMs": 3505,
+      "confidence": 0.928976
+    },
+    {
+      "text": " fauna",
+      "startMs": 3580,
+      "endMs": 3930,
+      "timestampMs": 3755,
+      "confidence": 0.372925
+    },
+    {
+      "text": " silvestre.",
+      "startMs": 3930,
+      "endMs": 4660,
+      "timestampMs": 4295,
+      "confidence": 0.695776
+    }
+  ]
+}

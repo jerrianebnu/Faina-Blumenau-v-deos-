@@ -1,0 +1,126 @@
+{
+  "alvo": 8.2,
+  "total": 51.650000000000006,
+  "clipes": [
+    {
+      "arquivo": "work/solturas-blumenau/clipe-01.mp4",
+      "duracao": 5.0,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_0493.mov",
+        "inicio": 0,
+        "fim": 5.5,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/solturas-blumenau/clipe-02.mp4",
+      "duracao": 5.5,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_9879.mov",
+        "inicio": 1,
+        "fim": 6.5,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/solturas-blumenau/clipe-03.mp4",
+      "duracao": 5.5,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_0323.mov",
+        "inicio": 1,
+        "fim": 6.5,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/solturas-blumenau/clipe-04.mp4",
+      "duracao": 4.2,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_0329.mov",
+        "inicio": 7.8,
+        "fim": 12,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/solturas-blumenau/clipe-05.mp4",
+      "duracao": 6,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_0330.mov",
+        "inicio": 1,
+        "fim": 7,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/solturas-blumenau/clipe-06.mp4",
+      "duracao": 5,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_0330.mov",
+        "inicio": 10,
+        "fim": 15,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/solturas-blumenau/clipe-07.mp4",
+      "duracao": 5,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_0820.mov",
+        "inicio": 0,
+        "fim": 5,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/solturas-blumenau/clipe-08.mp4",
+      "duracao": 5.2,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_0829.mov",
+        "inicio": 1.5,
+        "fim": 6.7,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/solturas-blumenau/clipe-09.mp4",
+      "duracao": 1.75,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_0878.mov",
+        "inicio": 0,
+        "fim": 1.75,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/solturas-blumenau/clipe-10.mp4",
+      "duracao": 8,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_0702.mov",
+        "inicio": 0,
+        "fim": 8,
+        "nota": null
+      }
+    }
+  ]
+}
