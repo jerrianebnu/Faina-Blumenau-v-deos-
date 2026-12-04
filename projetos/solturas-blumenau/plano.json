@@ -61,13 +61,20 @@
       "velocidade": 1
     },
     {
+      "volume": 0,
       "arquivo": "work/solturas-blumenau/clipe-09.mp4",
-      "duracao": 1.75,
+      "duracao": 4,
       "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "arquivo": "work/solturas-blumenau/clipe-10.mp4",
+      "duracao": 1.75,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/solturas-blumenau/clipe-11.mp4",
       "duracao": 8,
       "zoom": "nenhum",
       "velocidade": 1
