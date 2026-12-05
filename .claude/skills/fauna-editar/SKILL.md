@@ -75,6 +75,9 @@ os momentos com o animal, gravando em `projeto.json`:
   (transcreva com Whisper para descobrir local, espécie, motivo).
 - Se a ação acontece no terço inferior (ex.: animal saindo da caixa), use `"mancheteInicio": <s>`
   para a manchete e o logo entrarem só numa cena calma, sem cobrir o animal.
+- Se o animal passa na faixa logo acima da manchete (ex.: filmado de dentro do carro, animal no meio da tela),
+  mapeie a posição dele quadro a quadro e use `"logoAltura": 120` (logo menor, bloco mais compacto) e
+  `"vinhetaDeslocamento": 60–120` (desce a caixa com o sol) para nada cobrir o animal.
 - Metadados do iPhone trazem GPS (`com.apple.quicktime.location.ISO6709`) — ajudam a achar o local,
   mas confirme o bairro com o usuário.
 

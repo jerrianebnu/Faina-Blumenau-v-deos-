@@ -93,17 +93,17 @@ export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
       </Sequence>
 
       <Sequence name="Vinheta de abertura" durationInFrames={t.abertura}>
-        <VinhetaCaixa />
+        <VinhetaCaixa deslocamento={props.vinhetaDeslocamento ?? 0} />
       </Sequence>
       {props.manchete || props.logo
         ? janelas.map(([a, b], i) => (
             <Sequence key={i} name={`Logo + manchete ${i + 1}`} from={a} durationInFrames={Math.max(1, b - a)}>
-              <MancheteFaixas texto={props.manchete} logo={props.logo} />
+              <MancheteFaixas texto={props.manchete} logo={props.logo} logoAltura={props.logoAltura} />
             </Sequence>
           ))
         : null}
       <Sequence name="Vinheta de encerramento" from={fimMeio} durationInFrames={t.encerramento}>
-        <VinhetaCaixa manterAteOFim />
+        <VinhetaCaixa manterAteOFim deslocamento={props.vinhetaDeslocamento ?? 0} />
       </Sequence>
 
       {props.narracao ? (

@@ -42,6 +42,8 @@ export const montar = (slug) => {
     estilo: p.estilo ?? 'fauna',
     manchete: p.manchete ?? p.titulo ?? '',
     mancheteInicio: p.mancheteInicio ?? 0,
+    ...(p.logoAltura ? {logoAltura: p.logoAltura} : {}),
+    ...(p.vinhetaDeslocamento ? {vinhetaDeslocamento: p.vinhetaDeslocamento} : {}),
     ...(p.mancheteJanelas ? {mancheteJanelas: p.mancheteJanelas} : {}),
     ...(p.volumeSobVoz !== undefined ? {volumeSobVoz: p.volumeSobVoz} : {}),
     // Logo oficial: só se o arquivo existir (nunca é recriado/gerado).

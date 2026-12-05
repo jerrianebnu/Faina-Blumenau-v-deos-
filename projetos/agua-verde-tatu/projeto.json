@@ -1,0 +1,19 @@
+{
+  "estilo": "fauna",
+  "manchete": "Água Verde: o tatu também é nosso vizinho, respeite e deixe seguir seu caminho",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "local": "Água Verde · Blumenau",
+  "narracao": {
+    "modo": "nenhuma"
+  },
+  "trilha": "",
+  "enquadramento": "auto",
+  "estabilizar": true,
+  "cor": "natural",
+  "logoAltura": 120,
+  "vinhetaDeslocamento": 90
+}

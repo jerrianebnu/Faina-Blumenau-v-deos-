@@ -1,0 +1,18 @@
+{
+  "alvo": 21.5,
+  "total": 13.95,
+  "clipes": [
+    {
+      "arquivo": "work/agua-verde-tatu/clipe-01.mp4",
+      "duracao": 13.95,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_6170.mp4",
+        "inicio": 0,
+        "fim": 13.95,
+        "nota": 51.7
+      }
+    }
+  ]
+}

@@ -29,6 +29,10 @@ export const faunaDocSchema = z.object({
   manchete: z.string(),
   /** Segundo em que a manchete (e o logo) entram; 0 = logo após a vinheta. Útil para não cobrir a ação. */
   mancheteInicio: z.number().min(0),
+  /** Altura do logo (px). Menor quando o animal passa logo acima da manchete. Padrão 180. */
+  logoAltura: z.number().min(60).max(300).optional(),
+  /** Desloca a caixa das vinhetas para baixo (px), sem cobrir o animal. */
+  vinhetaDeslocamento: z.number().min(0).max(250).optional(),
   /** Janelas [inicio, fim] (s) em que a manchete + logo aparecem; vazio = padrão. */
   mancheteJanelas: z.array(z.tuple([z.number(), z.number()])).optional(),
   /** Volume do som ambiente enquanto a narração/voz toca. */

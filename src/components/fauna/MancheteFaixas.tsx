@@ -28,9 +28,10 @@ const partes = (texto: string) =>
  * Manchete no estilo Fauna de Blumenau: CAIXA ALTA preta sobre faixas brancas
  * (uma por linha) e bloco verde à esquerda, no terço inferior.
  */
-export const MancheteFaixas: React.FC<{ texto: string; logo?: string }> = ({
+export const MancheteFaixas: React.FC<{texto: string; logo?: string; logoAltura?: number}> = ({
   texto,
-  logo = "",
+  logo = '',
+  logoAltura = 180,
 }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
@@ -57,14 +58,15 @@ export const MancheteFaixas: React.FC<{ texto: string; logo?: string }> = ({
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
-          gap: 56,
+          // Logo menor → espaçamento proporcional (mantém o bloco compacto).
+          gap: Math.round(logoAltura * 0.31),
         }}
       >
         {logo ? (
           <Img
             src={staticFile(logo)}
             style={{
-              height: 180,
+              height: logoAltura,
               objectFit: "contain",
               opacity: 0.92 * interpolate(frame, [0, 0.4 * fps], [0, 1], clamp),
             }}

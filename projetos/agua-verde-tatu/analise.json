@@ -1,0 +1,80 @@
+{
+  "projeto": "agua-verde-tatu",
+  "geradoEm": "2026-12-05T16:42:04.172Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "IMG_6170.mp4",
+      "duracao": 13.999567,
+      "largura": 478,
+      "altura": 850,
+      "fps": 29.715205470645518,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "smpte170m",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "IMG_6170.mp4",
+      "cena": 1,
+      "inicio": 9.27,
+      "fim": 13.9,
+      "duracao": 4.63,
+      "nota": 51.7,
+      "metricas": {
+        "nitidez": 0.58,
+        "exposicao": 0.75,
+        "cor": 0.08,
+        "estabilidade": 0.59,
+        "blur": 4.94,
+        "luma": 93.5,
+        "saturacao": 4.4,
+        "variacao": 9.03
+      }
+    },
+    {
+      "arquivo": "IMG_6170.mp4",
+      "cena": 1,
+      "inicio": 4.63,
+      "fim": 9.27,
+      "duracao": 4.63,
+      "nota": 47.6,
+      "metricas": {
+        "nitidez": 0.58,
+        "exposicao": 0.73,
+        "cor": 0.08,
+        "estabilidade": 0.44,
+        "blur": 4.91,
+        "luma": 91,
+        "saturacao": 4.2,
+        "variacao": 12.31
+      }
+    },
+    {
+      "arquivo": "IMG_6170.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.63,
+      "duracao": 4.63,
+      "nota": 47.1,
+      "metricas": {
+        "nitidez": 0.59,
+        "exposicao": 0.75,
+        "cor": 0.08,
+        "estabilidade": 0.4,
+        "blur": 4.9,
+        "luma": 92.8,
+        "saturacao": 4.2,
+        "variacao": 13.14
+      }
+    }
+  ]
+}
