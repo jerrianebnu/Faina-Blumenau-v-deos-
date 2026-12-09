@@ -1,0 +1,30 @@
+{
+  "alvo": 21,
+  "total": 12.45,
+  "clipes": [
+    {
+      "arquivo": "work/blumenau-cobra-de-vidro/clipe-01.mp4",
+      "duracao": 6,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto-cobra-de-vidro.mp4",
+        "inicio": 0,
+        "fim": 6,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/blumenau-cobra-de-vidro/clipe-02.mp4",
+      "duracao": 6.45,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video-cobra-de-vidro.mov",
+        "inicio": 0,
+        "fim": 6.45,
+        "nota": null
+      }
+    }
+  ]
+}

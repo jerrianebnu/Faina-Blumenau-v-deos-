@@ -68,6 +68,8 @@ export const MancheteFaixas: React.FC<{texto: string; logo?: string; logoAltura?
             style={{
               height: logoAltura,
               objectFit: "contain",
+              // Sombra leve: mantém o logo creme legível sobre fundos claros (só no gráfico).
+              filter: "drop-shadow(0 2px 6px rgba(0,0,0,0.55))",
               opacity: 0.92 * interpolate(frame, [0, 0.4 * fps], [0, 1], clamp),
             }}
           />

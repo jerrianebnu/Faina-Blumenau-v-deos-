@@ -1,0 +1,42 @@
+{
+  "estilo": "fauna",
+  "manchete": "Blumenau: parece cobra, mas é lagarto, a cobra-de-vidro é inofensiva e não tem veneno",
+  "mancheteInicio": 0,
+  "logoAltura": 130,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/blumenau-cobra-de-vidro/clipe-01.mp4",
+      "duracao": 6,
+      "zoom": "entrar",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/blumenau-cobra-de-vidro/clipe-02.mp4",
+      "duracao": 6.45,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

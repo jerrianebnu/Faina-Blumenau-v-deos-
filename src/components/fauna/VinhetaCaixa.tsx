@@ -65,7 +65,7 @@ export const VinhetaCaixa: React.FC<{manterAteOFim?: boolean; deslocamento?: num
           height: 410,
           border: '8px solid white',
           borderRadius: 44,
-          boxShadow: '0 2px 10px rgba(0,0,0,0.25)',
+          boxShadow: '0 2px 10px rgba(0,0,0,0.35), inset 0 0 10px rgba(0,0,0,0.2)',
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
@@ -82,7 +82,7 @@ export const VinhetaCaixa: React.FC<{manterAteOFim?: boolean; deslocamento?: num
               fontSize: 150,
               lineHeight: 1.12,
               color: 'white',
-              textShadow: '0 2px 8px rgba(0,0,0,0.25)',
+              textShadow: '0 2px 8px rgba(0,0,0,0.45), 0 0 2px rgba(0,0,0,0.3)',
               // Reserva a largura da linha inteira para o texto não "andar" ao digitar.
               minHeight: 168,
               whiteSpace: 'pre',

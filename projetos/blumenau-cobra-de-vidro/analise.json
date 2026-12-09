@@ -1,0 +1,75 @@
+{
+  "projeto": "blumenau-cobra-de-vidro",
+  "geradoEm": "2026-12-09T12:47:03.198Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "foto-cobra-de-vidro.mp4",
+      "duracao": 6,
+      "largura": 608,
+      "altura": 1080,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "video-cobra-de-vidro.mov",
+      "duracao": 6.501995,
+      "largura": 360,
+      "altura": 640,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "foto-cobra-de-vidro.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 5.9,
+      "duracao": 5.9,
+      "nota": 70.5,
+      "metricas": {
+        "nitidez": 0.76,
+        "exposicao": 0.81,
+        "cor": 0.14,
+        "estabilidade": 1,
+        "blur": 3.68,
+        "luma": 137,
+        "saturacao": 7.5,
+        "variacao": 0
+      }
+    },
+    {
+      "arquivo": "video-cobra-de-vidro.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 6.4,
+      "duracao": 6.4,
+      "nota": 46.7,
+      "metricas": {
+        "nitidez": 0.8,
+        "exposicao": 0.67,
+        "cor": 0.03,
+        "estabilidade": 0.18,
+        "blur": 3.4,
+        "luma": 150.7,
+        "saturacao": 1.8,
+        "variacao": 18.01
+      }
+    }
+  ]
+}

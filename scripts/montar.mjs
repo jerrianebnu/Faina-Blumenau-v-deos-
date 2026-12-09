@@ -53,7 +53,8 @@ export const montar = (slug) => {
       arquivo,
       duracao,
       // "movimento": "suave" ativa um zoom lento de 4% (digital); padrão: plano parado como filmado.
-      zoom: p.movimento === 'suave' ? zoom : 'nenhum',
+      // Zoom por cena (ex.: foto parada com aproximação lenta) ou global com "movimento": "suave".
+      zoom: p.cenas?.[i]?.zoom ?? (p.movimento === 'suave' ? zoom : 'nenhum'),
       velocidade: +fator.toFixed(3),
     })),
     // Maioria dos planos com quadro inteiro (horizontal) → manchete na faixa livre.
