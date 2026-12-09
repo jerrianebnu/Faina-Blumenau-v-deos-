@@ -78,6 +78,11 @@ os momentos com o animal, gravando em `projeto.json`:
 - Se o animal passa na faixa logo acima da manchete (ex.: filmado de dentro do carro, animal no meio da tela),
   mapeie a posição dele quadro a quadro e use `"logoAltura": 120` (logo menor, bloco mais compacto) e
   `"vinhetaDeslocamento": 60–120` (desce a caixa com o sol) para nada cobrir o animal.
+- Imagem clara atrás dos textos (parede branca, concreto, céu branco): `"fundoClaro": true` → logo verde
+  oficial (`public/brand/originais/fauna-de-blumenau-verde.png`) e véu escuro leve dentro da caixa da vinheta.
+- Conversa de fundo sem relação com o animal: cena com `"volume": 0` e trilha ambiente suave
+  (`"trilha": "brand/trilha-ambiente.m4a"`, `"volumeTrilha": 0.5`). Pergunte antes, ou avise o que foi feito.
+- Crédito de quem filmou/flagrou pode ir na manchete (ex.: "Fortaleza: Evandro flagrou um esquilo, …").
 - Metadados do iPhone trazem GPS (`com.apple.quicktime.location.ISO6709`) — ajudam a achar o local,
   mas confirme o bairro com o usuário.
 

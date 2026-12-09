@@ -1,0 +1,27 @@
+{
+  "estilo": "fauna",
+  "manchete": "Fortaleza: Evandro flagrou um esquilo, observe de longe e não ofereça alimento",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "local": "Fortaleza · Blumenau",
+  "narracao": {
+    "modo": "nenhuma"
+  },
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.5,
+  "enquadramento": "auto",
+  "estabilizar": true,
+  "cor": "natural",
+  "cenas": [
+    {
+      "arquivo": "esquilo-evandro.mov",
+      "inicio": 3.0,
+      "fim": 26.0,
+      "volume": 0
+    }
+  ],
+  "fundoClaro": true
+}

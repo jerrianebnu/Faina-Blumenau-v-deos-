@@ -43,11 +43,19 @@ export const montar = (slug) => {
     manchete: p.manchete ?? p.titulo ?? '',
     mancheteInicio: p.mancheteInicio ?? 0,
     ...(p.logoAltura ? {logoAltura: p.logoAltura} : {}),
+    ...(p.fundoClaro ? {fundoClaro: true} : {}),
     ...(p.vinhetaDeslocamento ? {vinhetaDeslocamento: p.vinhetaDeslocamento} : {}),
     ...(p.mancheteJanelas ? {mancheteJanelas: p.mancheteJanelas} : {}),
     ...(p.volumeSobVoz !== undefined ? {volumeSobVoz: p.volumeSobVoz} : {}),
     // Logo oficial: só se o arquivo existir (nunca é recriado/gerado).
-    logo: p.logo ?? (existsSync(path.join(PUBLIC, 'brand', 'logo.png')) ? 'brand/logo.png' : ''),
+    // Fundo claro → versão verde oficial do logo (mais contraste); senão a creme.
+    logo:
+      p.logo ??
+      (p.fundoClaro && existsSync(path.join(PUBLIC, 'brand', 'originais', 'fauna-de-blumenau-verde.png'))
+        ? 'brand/originais/fauna-de-blumenau-verde.png'
+        : existsSync(path.join(PUBLIC, 'brand', 'logo.png'))
+          ? 'brand/logo.png'
+          : ''),
     clipes: clipes.map(({arquivo, duracao, zoom}, i) => ({
       ...(p.cenas?.[i]?.volume !== undefined ? {volume: p.cenas[i].volume} : {}),
       arquivo,

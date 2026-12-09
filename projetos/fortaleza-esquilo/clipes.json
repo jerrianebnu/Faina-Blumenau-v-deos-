@@ -1,0 +1,18 @@
+{
+  "alvo": 23,
+  "total": 23,
+  "clipes": [
+    {
+      "arquivo": "work/fortaleza-esquilo/clipe-01.mp4",
+      "duracao": 23,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "esquilo-evandro.mov",
+        "inicio": 3,
+        "fim": 26,
+        "nota": null
+      }
+    }
+  ]
+}

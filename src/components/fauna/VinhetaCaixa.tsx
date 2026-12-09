@@ -35,9 +35,10 @@ const Sol: React.FC<{progresso: number}> = ({progresso}) => {
  * caixa de cantos arredondados com contorno branco, sol amarelo e
  * "Fauna de Blumenau" sendo digitado.
  */
-export const VinhetaCaixa: React.FC<{manterAteOFim?: boolean; deslocamento?: number}> = ({
+export const VinhetaCaixa: React.FC<{manterAteOFim?: boolean; deslocamento?: number; fundoClaro?: boolean}> = ({
   manterAteOFim = false,
   deslocamento = 0,
+  fundoClaro = false,
 }) => {
   const frame = useCurrentFrame();
   const {fps, durationInFrames} = useVideoConfig();
@@ -64,6 +65,8 @@ export const VinhetaCaixa: React.FC<{manterAteOFim?: boolean; deslocamento?: num
           width: 810,
           height: 410,
           border: '8px solid white',
+          // Fundo claro (parede, concreto, céu branco): véu escuro leve dentro da caixa.
+          backgroundColor: fundoClaro ? 'rgba(0,0,0,0.24)' : 'transparent',
           borderRadius: 44,
           boxShadow: '0 2px 10px rgba(0,0,0,0.35), inset 0 0 10px rgba(0,0,0,0.2)',
           display: 'flex',

@@ -31,6 +31,8 @@ export const faunaDocSchema = z.object({
   mancheteInicio: z.number().min(0),
   /** Altura do logo (px). Menor quando o animal passa logo acima da manchete. Padrão 180. */
   logoAltura: z.number().min(60).max(300).optional(),
+  /** Imagem clara (parede branca, concreto, céu): logo verde oficial e caixa com véu escuro. */
+  fundoClaro: z.boolean().optional(),
   /** Desloca a caixa das vinhetas para baixo (px), sem cobrir o animal. */
   vinhetaDeslocamento: z.number().min(0).max(250).optional(),
   /** Janelas [inicio, fim] (s) em que a manchete + logo aparecem; vazio = padrão. */

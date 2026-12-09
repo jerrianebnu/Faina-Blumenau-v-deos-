@@ -1,0 +1,152 @@
+{
+  "projeto": "fortaleza-esquilo",
+  "geradoEm": "2026-12-09T23:09:23.515Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "esquilo-evandro.mov",
+      "duracao": 28.291542,
+      "largura": 480,
+      "altura": 854,
+      "fps": 29.98544649350711,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "esquilo-evandro.mov",
+      "cena": 1,
+      "inicio": 20.14,
+      "fim": 24.16,
+      "duracao": 4.03,
+      "nota": 45.2,
+      "metricas": {
+        "nitidez": 0.59,
+        "exposicao": 0.75,
+        "cor": 0.21,
+        "estabilidade": 0.22,
+        "blur": 4.9,
+        "luma": 143.2,
+        "saturacao": 11.3,
+        "variacao": 17.07
+      }
+    },
+    {
+      "arquivo": "esquilo-evandro.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.03,
+      "duracao": 4.03,
+      "nota": 43.8,
+      "metricas": {
+        "nitidez": 0.62,
+        "exposicao": 0.72,
+        "cor": 0.18,
+        "estabilidade": 0.16,
+        "blur": 4.64,
+        "luma": 145.9,
+        "saturacao": 9.8,
+        "variacao": 18.44
+      }
+    },
+    {
+      "arquivo": "esquilo-evandro.mov",
+      "cena": 1,
+      "inicio": 16.11,
+      "fim": 20.14,
+      "duracao": 4.03,
+      "nota": 43,
+      "metricas": {
+        "nitidez": 0.62,
+        "exposicao": 0.7,
+        "cor": 0.2,
+        "estabilidade": 0.14,
+        "blur": 4.67,
+        "luma": 148.4,
+        "saturacao": 10.9,
+        "variacao": 18.92
+      }
+    },
+    {
+      "arquivo": "esquilo-evandro.mov",
+      "cena": 1,
+      "inicio": 12.08,
+      "fim": 16.11,
+      "duracao": 4.03,
+      "nota": 42.6,
+      "metricas": {
+        "nitidez": 0.64,
+        "exposicao": 0.7,
+        "cor": 0.19,
+        "estabilidade": 0.09,
+        "blur": 4.52,
+        "luma": 147.7,
+        "saturacao": 10.5,
+        "variacao": 19.99
+      }
+    },
+    {
+      "arquivo": "esquilo-evandro.mov",
+      "cena": 1,
+      "inicio": 8.05,
+      "fim": 12.08,
+      "duracao": 4.03,
+      "nota": 41,
+      "metricas": {
+        "nitidez": 0.61,
+        "exposicao": 0.81,
+        "cor": 0.16,
+        "estabilidade": 0,
+        "blur": 4.71,
+        "luma": 136.8,
+        "saturacao": 9,
+        "variacao": 26.19
+      }
+    },
+    {
+      "arquivo": "esquilo-evandro.mov",
+      "cena": 1,
+      "inicio": 4.03,
+      "fim": 8.05,
+      "duracao": 4.03,
+      "nota": 40.5,
+      "metricas": {
+        "nitidez": 0.6,
+        "exposicao": 0.77,
+        "cor": 0.2,
+        "estabilidade": 0,
+        "blur": 4.8,
+        "luma": 140.6,
+        "saturacao": 11,
+        "variacao": 34.24
+      }
+    },
+    {
+      "arquivo": "esquilo-evandro.mov",
+      "cena": 1,
+      "inicio": 24.16,
+      "fim": 28.19,
+      "duracao": 4.03,
+      "nota": 35.4,
+      "metricas": {
+        "nitidez": 0.55,
+        "exposicao": 0.59,
+        "cor": 0.22,
+        "estabilidade": 0,
+        "blur": 5.14,
+        "luma": 159.4,
+        "saturacao": 12.1,
+        "variacao": 32.87
+      }
+    }
+  ]
+}

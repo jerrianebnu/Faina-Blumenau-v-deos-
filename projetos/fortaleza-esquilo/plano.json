@@ -1,0 +1,36 @@
+{
+  "estilo": "fauna",
+  "manchete": "Fortaleza: Evandro flagrou um esquilo, observe de longe e não ofereça alimento",
+  "mancheteInicio": 0,
+  "fundoClaro": true,
+  "logo": "brand/originais/fauna-de-blumenau-verde.png",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/fortaleza-esquilo/clipe-01.mp4",
+      "duracao": 23,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Fortaleza · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.5,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}
