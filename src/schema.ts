@@ -20,6 +20,8 @@ export const clipeSchema = z.object({
   velocidade: z.number().min(0.25).max(4),
   /** Volume do som original deste plano (0 = mudo, ex.: quando a fala vira narração). */
   volume: z.number().min(0).max(1).optional(),
+  /** Trechos [inicio, fim] (s, relativos ao início do clipe) com o som silenciado, sem cortar a imagem. */
+  silencios: z.array(z.tuple([z.number(), z.number()])).optional(),
 });
 
 export const faunaDocSchema = z.object({

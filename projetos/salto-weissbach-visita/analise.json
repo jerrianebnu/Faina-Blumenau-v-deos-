@@ -1,0 +1,224 @@
+{
+  "projeto": "salto-weissbach-visita",
+  "geradoEm": "2026-12-10T23:25:49.197Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "20261205_085325.mp4",
+      "duracao": 46.655271,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30.02750911902851,
+      "temAudio": true,
+      "codec": "hevc",
+      "transferencia": "arib-std-b67",
+      "hdr": true,
+      "bits": 10,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "20261205_085325.mp4",
+      "cena": 1,
+      "inicio": 25.39,
+      "fim": 29.63,
+      "duracao": 4.23,
+      "nota": 49.4,
+      "metricas": {
+        "nitidez": 0.76,
+        "exposicao": 0.87,
+        "cor": 0.27,
+        "estabilidade": 0,
+        "blur": 3.65,
+        "luma": 131.5,
+        "saturacao": 14.6,
+        "variacao": 26.31
+      }
+    },
+    {
+      "arquivo": "20261205_085325.mp4",
+      "cena": 1,
+      "inicio": 16.93,
+      "fim": 21.16,
+      "duracao": 4.23,
+      "nota": 48.6,
+      "metricas": {
+        "nitidez": 0.77,
+        "exposicao": 0.77,
+        "cor": 0.15,
+        "estabilidade": 0.13,
+        "blur": 3.62,
+        "luma": 140.9,
+        "saturacao": 8.5,
+        "variacao": 19.23
+      }
+    },
+    {
+      "arquivo": "20261205_085325.mp4",
+      "cena": 1,
+      "inicio": 29.63,
+      "fim": 33.86,
+      "duracao": 4.23,
+      "nota": 47.7,
+      "metricas": {
+        "nitidez": 0.76,
+        "exposicao": 0.78,
+        "cor": 0.28,
+        "estabilidade": 0,
+        "blur": 3.7,
+        "luma": 139.5,
+        "saturacao": 15.3,
+        "variacao": 32.21
+      }
+    },
+    {
+      "arquivo": "20261205_085325.mp4",
+      "cena": 1,
+      "inicio": 33.86,
+      "fim": 38.09,
+      "duracao": 4.23,
+      "nota": 46.9,
+      "metricas": {
+        "nitidez": 0.75,
+        "exposicao": 0.76,
+        "cor": 0.26,
+        "estabilidade": 0,
+        "blur": 3.72,
+        "luma": 141.6,
+        "saturacao": 14.4,
+        "variacao": 28.39
+      }
+    },
+    {
+      "arquivo": "20261205_085325.mp4",
+      "cena": 1,
+      "inicio": 12.7,
+      "fim": 16.93,
+      "duracao": 4.23,
+      "nota": 46.6,
+      "metricas": {
+        "nitidez": 0.78,
+        "exposicao": 0.76,
+        "cor": 0.13,
+        "estabilidade": 0.07,
+        "blur": 3.56,
+        "luma": 142.3,
+        "saturacao": 6.9,
+        "variacao": 20.48
+      }
+    },
+    {
+      "arquivo": "20261205_085325.mp4",
+      "cena": 1,
+      "inicio": 42.32,
+      "fim": 46.56,
+      "duracao": 4.23,
+      "nota": 46.6,
+      "metricas": {
+        "nitidez": 0.74,
+        "exposicao": 0.73,
+        "cor": 0.11,
+        "estabilidade": 0.15,
+        "blur": 3.8,
+        "luma": 144.7,
+        "saturacao": 6.2,
+        "variacao": 18.8
+      }
+    },
+    {
+      "arquivo": "20261205_085325.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.23,
+      "duracao": 4.23,
+      "nota": 45.7,
+      "metricas": {
+        "nitidez": 0.77,
+        "exposicao": 0.66,
+        "cor": 0.27,
+        "estabilidade": 0,
+        "blur": 3.6,
+        "luma": 151.8,
+        "saturacao": 14.9,
+        "variacao": 24.97
+      }
+    },
+    {
+      "arquivo": "20261205_085325.mp4",
+      "cena": 1,
+      "inicio": 21.16,
+      "fim": 25.39,
+      "duracao": 4.23,
+      "nota": 45,
+      "metricas": {
+        "nitidez": 0.75,
+        "exposicao": 0.76,
+        "cor": 0.17,
+        "estabilidade": 0.01,
+        "blur": 3.73,
+        "luma": 142.3,
+        "saturacao": 9.3,
+        "variacao": 21.85
+      }
+    },
+    {
+      "arquivo": "20261205_085325.mp4",
+      "cena": 1,
+      "inicio": 8.46,
+      "fim": 12.7,
+      "duracao": 4.23,
+      "nota": 44.8,
+      "metricas": {
+        "nitidez": 0.78,
+        "exposicao": 0.67,
+        "cor": 0.21,
+        "estabilidade": 0,
+        "blur": 3.57,
+        "luma": 150.6,
+        "saturacao": 11.5,
+        "variacao": 30.23
+      }
+    },
+    {
+      "arquivo": "20261205_085325.mp4",
+      "cena": 1,
+      "inicio": 4.23,
+      "fim": 8.46,
+      "duracao": 4.23,
+      "nota": 44.4,
+      "metricas": {
+        "nitidez": 0.78,
+        "exposicao": 0.6,
+        "cor": 0.25,
+        "estabilidade": 0,
+        "blur": 3.54,
+        "luma": 157.9,
+        "saturacao": 14,
+        "variacao": 34.36
+      }
+    },
+    {
+      "arquivo": "20261205_085325.mp4",
+      "cena": 1,
+      "inicio": 38.09,
+      "fim": 42.32,
+      "duracao": 4.23,
+      "nota": 41.9,
+      "metricas": {
+        "nitidez": 0.68,
+        "exposicao": 0.78,
+        "cor": 0.13,
+        "estabilidade": 0,
+        "blur": 4.26,
+        "luma": 139.7,
+        "saturacao": 7,
+        "variacao": 22.35
+      }
+    }
+  ]
+}

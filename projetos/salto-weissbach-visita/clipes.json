@@ -1,0 +1,30 @@
+{
+  "alvo": 23,
+  "total": 26.6,
+  "clipes": [
+    {
+      "arquivo": "work/salto-weissbach-visita/clipe-01.mp4",
+      "duracao": 18,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "20261205_085325.mp4",
+        "inicio": 10,
+        "fim": 28,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/salto-weissbach-visita/clipe-02.mp4",
+      "duracao": 8.6,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "20261205_085325.mp4",
+        "inicio": 38,
+        "fim": 46.6,
+        "nota": null
+      }
+    }
+  ]
+}

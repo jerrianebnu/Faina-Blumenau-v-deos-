@@ -82,6 +82,11 @@ os momentos com o animal, gravando em `projeto.json`:
   oficial (`public/brand/originais/fauna-de-blumenau-verde.png`) e véu escuro leve dentro da caixa da vinheta.
 - Conversa de fundo sem relação com o animal: cena com `"volume": 0` e trilha ambiente suave
   (`"trilha": "brand/trilha-ambiente.m4a"`, `"volumeTrilha": 0.5`). Pergunte antes, ou avise o que foi feito.
+- Fala fora de contexto no som original (ex.: menção a comida oferecida ao animal): na cena, use
+  `"silencios": [[inicio, fim]]` (tempo do arquivo original) — silencia só o áudio, sem cortar a imagem.
+  Ache os limites transcrevendo janelas curtas com o Whisper.
+- Links do Drive: arquivo precisa estar como "Qualquer pessoa com o link"; se o download cair numa
+  página de login, peça ao usuário para liberar (ou anexar o vídeo no chat).
 - Crédito de quem filmou/flagrou pode ir na manchete (ex.: "Fortaleza: Evandro flagrou um esquilo, …").
 - Metadados do iPhone trazem GPS (`com.apple.quicktime.location.ISO6709`) — ajudam a achar o local,
   mas confirme o bairro com o usuário.

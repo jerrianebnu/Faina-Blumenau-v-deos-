@@ -1,0 +1,37 @@
+{
+  "estilo": "fauna",
+  "manchete": "Salto Weissbach: mãe aracuã alimenta o filhote, cuidado que mantém a mata viva",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "local": "Salto Weissbach · Blumenau",
+  "narracao": {
+    "modo": "nenhuma"
+  },
+  "trilha": "",
+  "enquadramento": "auto",
+  "estabilizar": true,
+  "cor": "natural",
+  "cenas": [
+    {
+      "arquivo": "20261205_085325.mp4",
+      "inicio": 10.0,
+      "fim": 28.0,
+      "silencios": [
+        [
+          13.5,
+          17.3
+        ]
+      ]
+    },
+    {
+      "arquivo": "20261205_085325.mp4",
+      "inicio": 38.0,
+      "fim": 46.6
+    }
+  ],
+  "logoAltura": 115,
+  "fundoClaro": true
+}

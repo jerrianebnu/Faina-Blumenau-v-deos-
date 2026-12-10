@@ -58,6 +58,10 @@ export const montar = (slug) => {
           : ''),
     clipes: clipes.map(({arquivo, duracao, zoom}, i) => ({
       ...(p.cenas?.[i]?.volume !== undefined ? {volume: p.cenas[i].volume} : {}),
+      // "silencios" no projeto usam o tempo do arquivo original → convertidos para o tempo do clipe.
+      ...(p.cenas?.[i]?.silencios
+        ? {silencios: p.cenas[i].silencios.map(([a, b]) => [a - (p.cenas[i].inicio ?? 0), b - (p.cenas[i].inicio ?? 0)])}
+        : {}),
       arquivo,
       duracao,
       // "movimento": "suave" ativa um zoom lento de 4% (digital); padrão: plano parado como filmado.

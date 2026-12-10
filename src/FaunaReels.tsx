@@ -63,6 +63,14 @@ export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
   // Som ambiente some suavemente no último segundo (o vídeo termina na imagem, sem preto).
   const fadeFinal = (abs: number) =>
     interpolate(abs, [t.imagens - fps, t.imagens], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  // Silencia trechos de um clipe (ex.: uma fala fora do contexto) com rampas curtas de 0,15 s.
+  const silenciar = (trechos: Array<[number, number]> | undefined, t: number) =>
+    (trechos ?? []).reduce(
+      (v, [a, b]) =>
+        v *
+        interpolate(t, [a - 0.15, a, b, b + 0.15], [1, 0, 0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}),
+      1,
+    );
   const inicios: number[] = [];
   t.clipes.forEach((d, i) => inicios.push(i === 0 ? 0 : inicios[i - 1] + t.clipes[i - 1] - t.T));
 
@@ -85,7 +93,13 @@ export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
                 arquivo={c.arquivo}
                 zoom={c.zoom}
                 velocidade={c.velocidade}
-                volume={(f) => (c.volume ?? 1) * props.volumeAmbiente * duck(inicios[i] + f) * fadeFinal(inicios[i] + f)}
+                volume={(f) =>
+                  (c.volume ?? 1) *
+                  silenciar(c.silencios, (f / fps) * c.velocidade) *
+                  props.volumeAmbiente *
+                  duck(inicios[i] + f) *
+                  fadeFinal(inicios[i] + f)
+                }
               />
             </TransitionSeries.Sequence>,
           ])}
