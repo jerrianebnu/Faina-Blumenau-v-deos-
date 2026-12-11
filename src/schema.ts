@@ -15,7 +15,7 @@ export const clipeSchema = z.object({
   /** Duração útil do clipe em segundos (já cortado e estabilizado). */
   duracao: z.number().positive(),
   /** Pequeno zoom lento (efeito Ken Burns) para dar vida ao plano. */
-  zoom: z.enum(['entrar', 'sair', 'nenhum']),
+  zoom: z.enum(['entrar', 'sair', 'vai-e-volta', 'nenhum']),
   /** Velocidade de reprodução (1 = normal; <1 = câmera lenta). */
   velocidade: z.number().min(0.25).max(4),
   /** Volume do som original deste plano (0 = mudo, ex.: quando a fala vira narração). */
