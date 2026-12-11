@@ -20,6 +20,8 @@ export const clipeSchema = z.object({
   zoomOrigem: z.string().optional(),
   /** Intensidade do zoom vai-e-volta (0.08 = 8%). */
   zoomIntensidade: z.number().min(0).max(0.4).optional(),
+  /** Zoom por pontos no tempo do clipe: [segundo, escala, x%, y%] — aproxima e afasta sem cortar o vídeo. */
+  zoomPontos: z.array(z.tuple([z.number(), z.number(), z.number(), z.number()])).optional(),
   /** Velocidade de reprodução (1 = normal; <1 = câmera lenta). */
   velocidade: z.number().min(0.25).max(4),
   /** Volume do som original deste plano (0 = mudo, ex.: quando a fala vira narração). */

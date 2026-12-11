@@ -1,0 +1,260 @@
+{
+  "projeto": "escola-agricola-gamba",
+  "geradoEm": "2026-12-11T22:46:03.308Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "gamba-marsupio.mp4",
+      "duracao": 55.738095,
+      "largura": 480,
+      "altura": 864,
+      "fps": 29.60337344014298,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "gamba-marsupio.mp4",
+      "cena": 1,
+      "inicio": 17.12,
+      "fim": 21.4,
+      "duracao": 4.28,
+      "nota": 46.9,
+      "metricas": {
+        "nitidez": 0.77,
+        "exposicao": 0.65,
+        "cor": 0.08,
+        "estabilidade": 0.22,
+        "blur": 3.62,
+        "luma": 153.1,
+        "saturacao": 4.1,
+        "variacao": 17.12
+      }
+    },
+    {
+      "arquivo": "gamba-marsupio.mp4",
+      "cena": 1,
+      "inicio": 47.08,
+      "fim": 51.36,
+      "duracao": 4.28,
+      "nota": 46.3,
+      "metricas": {
+        "nitidez": 0.73,
+        "exposicao": 0.91,
+        "cor": 0.12,
+        "estabilidade": 0,
+        "blur": 3.87,
+        "luma": 127.5,
+        "saturacao": 6.8,
+        "variacao": 30.77
+      }
+    },
+    {
+      "arquivo": "gamba-marsupio.mp4",
+      "cena": 1,
+      "inicio": 21.4,
+      "fim": 25.68,
+      "duracao": 4.28,
+      "nota": 45.3,
+      "metricas": {
+        "nitidez": 0.8,
+        "exposicao": 0.61,
+        "cor": 0.07,
+        "estabilidade": 0.15,
+        "blur": 3.37,
+        "luma": 157.3,
+        "saturacao": 3.7,
+        "variacao": 18.78
+      }
+    },
+    {
+      "arquivo": "gamba-marsupio.mp4",
+      "cena": 1,
+      "inicio": 38.52,
+      "fim": 42.8,
+      "duracao": 4.28,
+      "nota": 44.2,
+      "metricas": {
+        "nitidez": 0.76,
+        "exposicao": 0.79,
+        "cor": 0.1,
+        "estabilidade": 0,
+        "blur": 3.7,
+        "luma": 139.1,
+        "saturacao": 5.3,
+        "variacao": 30.24
+      }
+    },
+    {
+      "arquivo": "gamba-marsupio.mp4",
+      "cena": 1,
+      "inicio": 42.8,
+      "fim": 47.08,
+      "duracao": 4.28,
+      "nota": 43.8,
+      "metricas": {
+        "nitidez": 0.78,
+        "exposicao": 0.74,
+        "cor": 0.09,
+        "estabilidade": 0,
+        "blur": 3.56,
+        "luma": 144.1,
+        "saturacao": 4.9,
+        "variacao": 26.77
+      }
+    },
+    {
+      "arquivo": "gamba-marsupio.mp4",
+      "cena": 1,
+      "inicio": 51.36,
+      "fim": 55.64,
+      "duracao": 4.28,
+      "nota": 43.7,
+      "metricas": {
+        "nitidez": 0.74,
+        "exposicao": 0.81,
+        "cor": 0.09,
+        "estabilidade": 0,
+        "blur": 3.85,
+        "luma": 137.1,
+        "saturacao": 4.9,
+        "variacao": 34.43
+      }
+    },
+    {
+      "arquivo": "gamba-marsupio.mp4",
+      "cena": 1,
+      "inicio": 25.68,
+      "fim": 29.96,
+      "duracao": 4.28,
+      "nota": 43.3,
+      "metricas": {
+        "nitidez": 0.79,
+        "exposicao": 0.61,
+        "cor": 0.07,
+        "estabilidade": 0.08,
+        "blur": 3.5,
+        "luma": 156.6,
+        "saturacao": 4,
+        "variacao": 20.19
+      }
+    },
+    {
+      "arquivo": "gamba-marsupio.mp4",
+      "cena": 1,
+      "inicio": 34.24,
+      "fim": 38.52,
+      "duracao": 4.28,
+      "nota": 42.9,
+      "metricas": {
+        "nitidez": 0.75,
+        "exposicao": 0.75,
+        "cor": 0.08,
+        "estabilidade": 0,
+        "blur": 3.76,
+        "luma": 142.6,
+        "saturacao": 4.4,
+        "variacao": 28.9
+      }
+    },
+    {
+      "arquivo": "gamba-marsupio.mp4",
+      "cena": 1,
+      "inicio": 29.96,
+      "fim": 34.24,
+      "duracao": 4.28,
+      "nota": 41.2,
+      "metricas": {
+        "nitidez": 0.78,
+        "exposicao": 0.63,
+        "cor": 0.07,
+        "estabilidade": 0,
+        "blur": 3.55,
+        "luma": 155.4,
+        "saturacao": 3.9,
+        "variacao": 24.06
+      }
+    },
+    {
+      "arquivo": "gamba-marsupio.mp4",
+      "cena": 1,
+      "inicio": 12.84,
+      "fim": 17.12,
+      "duracao": 4.28,
+      "nota": 40.3,
+      "metricas": {
+        "nitidez": 0.66,
+        "exposicao": 0.77,
+        "cor": 0.09,
+        "estabilidade": 0,
+        "blur": 4.36,
+        "luma": 141.4,
+        "saturacao": 4.9,
+        "variacao": 23.6
+      }
+    },
+    {
+      "arquivo": "gamba-marsupio.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.28,
+      "duracao": 4.28,
+      "nota": 37.3,
+      "metricas": {
+        "nitidez": 0.69,
+        "exposicao": 0.55,
+        "cor": 0.11,
+        "estabilidade": 0,
+        "blur": 4.19,
+        "luma": 162.5,
+        "saturacao": 6,
+        "variacao": 22.92
+      }
+    },
+    {
+      "arquivo": "gamba-marsupio.mp4",
+      "cena": 1,
+      "inicio": 4.28,
+      "fim": 8.56,
+      "duracao": 4.28,
+      "nota": 36.1,
+      "metricas": {
+        "nitidez": 0.66,
+        "exposicao": 0.53,
+        "cor": 0.12,
+        "estabilidade": 0,
+        "blur": 4.4,
+        "luma": 164.5,
+        "saturacao": 6.5,
+        "variacao": 22.67
+      }
+    },
+    {
+      "arquivo": "gamba-marsupio.mp4",
+      "cena": 1,
+      "inicio": 8.56,
+      "fim": 12.84,
+      "duracao": 4.28,
+      "nota": 36.1,
+      "metricas": {
+        "nitidez": 0.61,
+        "exposicao": 0.64,
+        "cor": 0.1,
+        "estabilidade": 0,
+        "blur": 4.72,
+        "luma": 154.3,
+        "saturacao": 5.4,
+        "variacao": 28.95
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "alvo": 23,
+  "total": 55.65,
+  "clipes": [
+    {
+      "arquivo": "work/escola-agricola-gamba/clipe-01.mp4",
+      "duracao": 55.65,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "gamba-marsupio.mp4",
+        "inicio": 0,
+        "fim": 55.65,
+        "nota": null
+      }
+    }
+  ]
+}

@@ -73,6 +73,10 @@ export const montar = (slug) => {
       zoom: p.cenas?.[i]?.zoom ?? (p.movimento === 'suave' ? zoom : 'nenhum'),
       ...(p.cenas?.[i]?.zoomOrigem ? {zoomOrigem: p.cenas[i].zoomOrigem} : {}),
       ...(p.cenas?.[i]?.zoomIntensidade ? {zoomIntensidade: p.cenas[i].zoomIntensidade} : {}),
+      // zoomPontos usam o tempo do arquivo original → convertidos para o tempo do clipe.
+      ...(p.cenas?.[i]?.zoomPontos
+        ? {zoomPontos: p.cenas[i].zoomPontos.map(([t, e, x, y]) => [t - (p.cenas[i].inicio ?? 0), e, x, y])}
+        : {}),
       velocidade: +fator.toFixed(3),
     })),
     // Maioria dos planos com quadro inteiro (horizontal) → manchete na faixa livre.
