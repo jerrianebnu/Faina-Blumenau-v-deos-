@@ -44,6 +44,10 @@ export const montar = (slug) => {
     mancheteInicio: p.mancheteInicio ?? 0,
     ...(p.logoAltura ? {logoAltura: p.logoAltura} : {}),
     ...(p.fundoClaro ? {fundoClaro: true} : {}),
+    // Som "pop" das vinhetas: padrão ligado se o arquivo existir; "somVinheta": "" desliga.
+    ...(p.somVinheta !== '' && existsSync(path.join(PUBLIC, 'brand', 'som-pop.m4a'))
+      ? {somVinheta: p.somVinheta ?? 'brand/som-pop.m4a', volumeSomVinheta: p.volumeSomVinheta ?? 0.6}
+      : {}),
     ...(p.vinhetaDeslocamento ? {vinhetaDeslocamento: p.vinhetaDeslocamento} : {}),
     ...(p.mancheteJanelas ? {mancheteJanelas: p.mancheteJanelas} : {}),
     ...(p.volumeSobVoz !== undefined ? {volumeSobVoz: p.volumeSobVoz} : {}),

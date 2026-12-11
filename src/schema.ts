@@ -35,6 +35,9 @@ export const faunaDocSchema = z.object({
   logoAltura: z.number().min(60).max(300).optional(),
   /** Imagem clara (parede branca, concreto, céu): logo verde oficial e caixa com véu escuro. */
   fundoClaro: z.boolean().optional(),
+  /** Som curto ("pop") nas entradas da vinheta, do logo/manchete e do encerramento. Vazio = sem som. */
+  somVinheta: z.string().optional(),
+  volumeSomVinheta: z.number().min(0).max(1).optional(),
   /** Desloca a caixa das vinhetas para baixo (px), sem cobrir o animal. */
   vinhetaDeslocamento: z.number().min(0).max(250).optional(),
   /** Janelas [inicio, fim] (s) em que a manchete + logo aparecem; vazio = padrão. */

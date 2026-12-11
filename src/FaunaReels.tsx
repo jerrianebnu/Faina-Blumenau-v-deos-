@@ -120,6 +120,14 @@ export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
         <VinhetaCaixa manterAteOFim deslocamento={props.vinhetaDeslocamento ?? 0} fundoClaro={props.fundoClaro ?? false} />
       </Sequence>
 
+      {/* "Pop" nas entradas: caixa de abertura, logo + manchete e caixa de encerramento */}
+      {props.somVinheta
+        ? [Math.round(0.08 * fps), ...janelas.map(([a]) => a), fimMeio].map((f, i) => (
+            <Sequence key={`pop-${i}`} name={`Som ${i + 1}`} from={f} durationInFrames={Math.round(0.4 * fps)} layout="none">
+              <Audio src={staticFile(props.somVinheta!)} volume={props.volumeSomVinheta ?? 0.6} />
+            </Sequence>
+          ))
+        : null}
       {props.narracao ? (
         <Sequence name="Voz" from={inicioVoz} layout="none">
           <Audio src={staticFile(props.narracao)} volume={1} />

@@ -4,6 +4,8 @@
   "mancheteInicio": 0,
   "logoAltura": 115,
   "fundoClaro": true,
+  "somVinheta": "brand/som-pop.m4a",
+  "volumeSomVinheta": 0.6,
   "logo": "brand/originais/fauna-de-blumenau-verde.png",
   "clipes": [
     {
