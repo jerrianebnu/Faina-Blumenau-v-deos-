@@ -87,9 +87,8 @@ os momentos com o animal, gravando em `projeto.json`:
   Ache os limites transcrevendo janelas curtas com o Whisper.
 - Links do Drive: arquivo precisa estar como "Qualquer pessoa com o link"; se o download cair numa
   página de login, peça ao usuário para liberar (ou anexar o vídeo no chat).
-- Vídeo único em que o usuário quer "efeitos de zoom" SEM aumentar a duração: uma só cena com o vídeo
-  inteiro e `"zoomPontos": [[seg, escala, x%, y%], …]` (tempo do original) — aproxima nos melhores
-  momentos (rosto, detalhe importante) e volta a 1.0, sem cortes. Não repetir trechos nem alongar.
+- Zoom em VÍDEO: o usuário NÃO gostou (gambá da Escola Agrícola). Padrão para vídeo = original, sem zoom.
+  Zoom vai-e-volta só para FOTO. (`zoomPontos` existe, mas só use se pedirem explicitamente.)
 - FOTO como vídeo: converta em clipe (`ffmpeg -loop 1 -framerate 30 -i foto.jpg -f lavfi -i anullsrc … -t 12`),
   `"estabilizar": false`, cena com `"zoom": "vai-e-volta"`, `"zoomOrigem": "<x% y%>"` (onde está o animal)
   e `"zoomIntensidade": 0.18`; trilha suave. O "pop" das vinhetas entra sozinho (brand/som-pop.m4a).
