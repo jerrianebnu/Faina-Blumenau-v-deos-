@@ -1,0 +1,18 @@
+{
+  "alvo": 21,
+  "total": 12,
+  "clipes": [
+    {
+      "arquivo": "work/agua-verde-coral/clipe-01.mp4",
+      "duracao": 12,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto-coral.mp4",
+        "inicio": 0,
+        "fim": 12,
+        "nota": null
+      }
+    }
+  ]
+}

@@ -16,6 +16,10 @@ export const clipeSchema = z.object({
   duracao: z.number().positive(),
   /** Pequeno zoom lento (efeito Ken Burns) para dar vida ao plano. */
   zoom: z.enum(['entrar', 'sair', 'vai-e-volta', 'nenhum']),
+  /** Ponto para onde o zoom aproxima (CSS transform-origin, ex.: "33% 35%" = onde está o animal). */
+  zoomOrigem: z.string().optional(),
+  /** Intensidade do zoom vai-e-volta (0.08 = 8%). */
+  zoomIntensidade: z.number().min(0).max(0.4).optional(),
   /** Velocidade de reprodução (1 = normal; <1 = câmera lenta). */
   velocidade: z.number().min(0.25).max(4),
   /** Volume do som original deste plano (0 = mudo, ex.: quando a fala vira narração). */

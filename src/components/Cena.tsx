@@ -6,9 +6,11 @@ import {AbsoluteFill, interpolate, staticFile, useCurrentFrame, useVideoConfig} 
 export const Cena: React.FC<{
   arquivo: string;
   zoom: 'entrar' | 'sair' | 'vai-e-volta' | 'nenhum';
+  zoomOrigem?: string;
+  zoomIntensidade?: number;
   velocidade: number;
   volume: number | ((frame: number) => number);
-}> = ({arquivo, zoom, velocidade, volume}) => {
+}> = ({arquivo, zoom, zoomOrigem, zoomIntensidade = 0.08, velocidade, volume}) => {
   const frame = useCurrentFrame();
   const {durationInFrames} = useVideoConfig();
   const [de, para] = zoom === 'entrar' ? [1, 1.04] : zoom === 'sair' ? [1.04, 1] : [1, 1];
@@ -16,7 +18,7 @@ export const Cena: React.FC<{
   const ciclo = 6 * 30; // 6 s por ida-e-volta
   const escala =
     zoom === 'vai-e-volta'
-      ? 1 + 0.08 * (0.5 - 0.5 * Math.cos((2 * Math.PI * frame) / ciclo))
+      ? 1 + zoomIntensidade * (0.5 - 0.5 * Math.cos((2 * Math.PI * frame) / ciclo))
       : interpolate(frame, [0, durationInFrames], [de, para], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
 
   return (
@@ -24,6 +26,7 @@ export const Cena: React.FC<{
       <AbsoluteFill
         style={{
           scale: escala,
+          transformOrigin: zoomOrigem ?? '50% 50%',
         }}
       >
         <Video

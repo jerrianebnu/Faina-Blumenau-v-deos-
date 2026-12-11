@@ -92,6 +92,8 @@ export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
               <Cena
                 arquivo={c.arquivo}
                 zoom={c.zoom}
+                zoomOrigem={c.zoomOrigem}
+                zoomIntensidade={c.zoomIntensidade}
                 velocidade={c.velocidade}
                 volume={(f) =>
                   (c.volume ?? 1) *

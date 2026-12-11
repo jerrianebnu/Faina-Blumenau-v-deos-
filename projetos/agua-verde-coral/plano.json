@@ -1,0 +1,39 @@
+{
+  "estilo": "fauna",
+  "manchete": "Água Verde: a coral-verdadeira ajuda a manter o equilíbrio da mata",
+  "mancheteInicio": 0,
+  "somVinheta": "brand/som-pop.m4a",
+  "volumeSomVinheta": 0.6,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/agua-verde-coral/clipe-01.mp4",
+      "duracao": 12,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "33% 35%",
+      "zoomIntensidade": 0.18,
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Água Verde · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.5,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

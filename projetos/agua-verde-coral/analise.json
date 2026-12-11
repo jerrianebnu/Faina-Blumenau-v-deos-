@@ -1,0 +1,62 @@
+{
+  "projeto": "agua-verde-coral",
+  "geradoEm": "2026-12-11T01:17:22.115Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "foto-coral.mp4",
+      "duracao": 12,
+      "largura": 898,
+      "altura": 1598,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "foto-coral.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 5.95,
+      "duracao": 5.95,
+      "nota": 72.4,
+      "metricas": {
+        "nitidez": 0.72,
+        "exposicao": 0.92,
+        "cor": 0.18,
+        "estabilidade": 1,
+        "blur": 3.93,
+        "luma": 126.1,
+        "saturacao": 10.2,
+        "variacao": 0
+      }
+    },
+    {
+      "arquivo": "foto-coral.mp4",
+      "cena": 1,
+      "inicio": 5.95,
+      "fim": 11.9,
+      "duracao": 5.95,
+      "nota": 71.8,
+      "metricas": {
+        "nitidez": 0.73,
+        "exposicao": 0.92,
+        "cor": 0.19,
+        "estabilidade": 0.97,
+        "blur": 3.91,
+        "luma": 126.1,
+        "saturacao": 10.2,
+        "variacao": 0.6
+      }
+    }
+  ]
+}

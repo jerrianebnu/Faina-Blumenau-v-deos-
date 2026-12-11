@@ -87,6 +87,11 @@ os momentos com o animal, gravando em `projeto.json`:
   Ache os limites transcrevendo janelas curtas com o Whisper.
 - Links do Drive: arquivo precisa estar como "Qualquer pessoa com o link"; se o download cair numa
   página de login, peça ao usuário para liberar (ou anexar o vídeo no chat).
+- FOTO como vídeo: converta em clipe (`ffmpeg -loop 1 -framerate 30 -i foto.jpg -f lavfi -i anullsrc … -t 12`),
+  `"estabilizar": false`, cena com `"zoom": "vai-e-volta"`, `"zoomOrigem": "<x% y%>"` (onde está o animal)
+  e `"zoomIntensidade": 0.18`; trilha suave. O "pop" das vinhetas entra sozinho (brand/som-pop.m4a).
+- Manchete: o usuário prefere CONCISA e com a IMPORTÂNCIA do animal (ex.: "a coral-verdadeira ajuda a
+  manter o equilíbrio da mata"). Mande 5 opções curtas.
 - Crédito de quem filmou/flagrou pode ir na manchete (ex.: "Fortaleza: Evandro flagrou um esquilo, …").
 - Metadados do iPhone trazem GPS (`com.apple.quicktime.location.ISO6709`) — ajudam a achar o local,
   mas confirme o bairro com o usuário.
