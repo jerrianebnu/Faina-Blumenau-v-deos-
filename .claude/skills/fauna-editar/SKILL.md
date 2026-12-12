@@ -80,6 +80,7 @@ os momentos com o animal, gravando em `projeto.json`:
   `"vinhetaDeslocamento": 60–120` (desce a caixa com o sol) para nada cobrir o animal.
 - Imagem clara atrás dos textos (parede branca, concreto, céu branco): `"fundoClaro": true` → logo verde
   oficial (`public/brand/originais/fauna-de-blumenau-verde.png`) e véu escuro leve dentro da caixa da vinheta.
+- Áudio: o usuário prefere o ÁUDIO ORIGINAL dos vídeos (mesmo com falas). Só troque por trilha se ele pedir.
 - Conversa de fundo sem relação com o animal: cena com `"volume": 0` e trilha ambiente suave
   (`"trilha": "brand/trilha-ambiente.m4a"`, `"volumeTrilha": 0.5`). Pergunte antes, ou avise o que foi feito.
 - Fala fora de contexto no som original (ex.: menção a comida oferecida ao animal): na cena, use
@@ -91,7 +92,7 @@ os momentos com o animal, gravando em `projeto.json`:
   Zoom vai-e-volta só para FOTO. (`zoomPontos` existe, mas só use se pedirem explicitamente.)
 - FOTO como vídeo: converta em clipe (`ffmpeg -loop 1 -framerate 30 -i foto.jpg -f lavfi -i anullsrc … -t 12`),
   `"estabilizar": false`, cena com `"zoom": "vai-e-volta"`, `"zoomOrigem": "<x% y%>"` (onde está o animal)
-  e `"zoomIntensidade": 0.18`; trilha suave. O "pop" das vinhetas entra sozinho (brand/som-pop.m4a).
+  e `"zoomIntensidade": 0.18`; trilha suave. Som das vinhetas: DESLIGADO por padrão — o "pop" sintético foi reprovado. Só use `"somVinheta"` com o som original aprovado pelo usuário.
 - Manchete: o usuário prefere CONCISA e com a IMPORTÂNCIA do animal (ex.: "a coral-verdadeira ajuda a
   manter o equilíbrio da mata"). Mande 5 opções curtas.
 - Crédito de quem filmou/flagrou pode ir na manchete (ex.: "Fortaleza: Evandro flagrou um esquilo, …").

@@ -10,8 +10,7 @@
   "narracao": {
     "modo": "nenhuma"
   },
-  "trilha": "brand/trilha-ambiente.m4a",
-  "volumeTrilha": 0.55,
+  "trilha": "",
   "fundoClaro": true,
   "enquadramento": "auto",
   "estabilizar": true,
@@ -20,23 +19,21 @@
     {
       "arquivo": "video-whatsapp-1.mov",
       "inicio": 0.0,
-      "fim": 6.2,
-      "volume": 0
+      "fim": 6.2
     },
     {
       "arquivo": "e31ba18d-f993-4ec8-80ce-c737641a4f4b.mp4",
       "inicio": 16.8,
-      "fim": 19.25,
-      "volume": 0
+      "fim": 19.25
     },
     {
       "arquivo": "foto-bombeiros.mp4",
       "inicio": 0,
       "fim": 6.5,
-      "volume": 0,
       "zoom": "vai-e-volta",
       "zoomIntensidade": 0.12,
       "zoomOrigem": "52% 36%"
     }
-  ]
+  ],
+  "volumeAmbiente": 1
 }
