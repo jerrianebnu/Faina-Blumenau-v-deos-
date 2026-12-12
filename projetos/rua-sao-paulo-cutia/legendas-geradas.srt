@@ -1,0 +1,51 @@
+1
+00:00:00,060 --> 00:00:01,500
+Pertudo a Rua São Paulo,
+
+2
+00:00:01,500 --> 00:00:04,250
+uma cutia acabou entrando numa área movimentada,
+
+3
+00:00:04,250 --> 00:00:05,000
+entre carros,
+
+4
+00:00:05,000 --> 00:00:06,460
+prédios e muros.
+
+5
+00:00:06,460 --> 00:00:09,340
+Um morador percebeu e solicitou o resgate.
+
+6
+00:00:09,340 --> 00:00:11,460
+Através do programa de resgate de Fauna
+
+7
+00:00:11,460 --> 00:00:12,680
+Silvestre da Semas,
+
+8
+00:00:12,680 --> 00:00:13,760
+fomos ao local,
+
+9
+00:00:13,760 --> 00:00:15,980
+localizamos o animal e o resgatamos com
+
+10
+00:00:15,980 --> 00:00:17,200
+todo cuidado.
+
+11
+00:00:17,200 --> 00:00:17,740
+Depois,
+
+12
+00:00:17,740 --> 00:00:19,860
+soltamos a cutia em uma área segura,
+
+13
+00:00:19,860 --> 00:00:21,080
+de volta à mata.
