@@ -1,0 +1,47 @@
+{
+  "estilo": "fauna",
+  "manchete": "Testo Salto: a dormideira parece jararaca, mas não tem peçonha",
+  "mancheteInicio": 0,
+  "fundoClaro": true,
+  "somVinheta": "brand/som-pop.m4a",
+  "volumeSomVinheta": 0.6,
+  "logo": "brand/originais/fauna-de-blumenau-verde.png",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/testo-salto/clipe-01.mp4",
+      "duracao": 6.2,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/testo-salto/clipe-02.mp4",
+      "duracao": 6.5,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "52% 36%",
+      "zoomIntensidade": 0.12,
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Testo Salto · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.55,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

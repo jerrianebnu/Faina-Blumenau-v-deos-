@@ -1,0 +1,30 @@
+{
+  "alvo": 22.5,
+  "total": 12.7,
+  "clipes": [
+    {
+      "arquivo": "work/testo-salto/clipe-01.mp4",
+      "duracao": 6.2,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video-whatsapp-1.mov",
+        "inicio": 0,
+        "fim": 6.2,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/testo-salto/clipe-02.mp4",
+      "duracao": 6.5,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto-bombeiros.mp4",
+        "inicio": 0,
+        "fim": 6.5,
+        "nota": null
+      }
+    }
+  ]
+}
