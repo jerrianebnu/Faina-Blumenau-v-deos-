@@ -1,0 +1,52 @@
+{
+  "estilo": "fauna",
+  "manchete": "Rua São Paulo: a cidade prendeu-lhe os passos, o resgate devolveu-lhe a liberdade",
+  "mancheteInicio": 0,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "arquivo": "work/rua-sao-paulo-cutia/clipe-01.mp4",
+      "duracao": 21,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/rua-sao-paulo-cutia/clipe-02.mp4",
+      "duracao": 8.35,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/rua-sao-paulo-cutia/clipe-03.mp4",
+      "duracao": 43.2,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/rua-sao-paulo-cutia/clipe-04.mp4",
+      "duracao": 15.9,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Rua São Paulo · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

@@ -1,0 +1,54 @@
+{
+  "alvo": 23,
+  "total": 88.45000000000002,
+  "clipes": [
+    {
+      "arquivo": "work/rua-sao-paulo-cutia/clipe-01.mp4",
+      "duracao": 21,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_9516.MOV",
+        "inicio": 0,
+        "fim": 21,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/rua-sao-paulo-cutia/clipe-02.mp4",
+      "duracao": 8.35,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_9517.MOV",
+        "inicio": 0,
+        "fim": 8.35,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/rua-sao-paulo-cutia/clipe-03.mp4",
+      "duracao": 43.2,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_9518.MOV",
+        "inicio": 0,
+        "fim": 43.2,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/rua-sao-paulo-cutia/clipe-04.mp4",
+      "duracao": 15.9,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_9521.MOV",
+        "inicio": 38,
+        "fim": 53.9,
+        "nota": null
+      }
+    }
+  ]
+}

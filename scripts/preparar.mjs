@@ -8,9 +8,9 @@
  *
  * Uso: node scripts/preparar.mjs <projeto> [--duracao 30]
  */
-import {existsSync, rmSync, writeFileSync} from 'node:fs';
+import {existsSync, renameSync, rmSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
-import {argumentos, caminhoProjeto, ensureDir, ffmpeg, lerJSON, log, PUBLIC, RAIZ} from './lib/util.mjs';
+import {argumentos, caminhoProjeto, ensureDir, ffmpeg, lerJSON, log, PUBLIC, RAIZ, run} from './lib/util.mjs';
 
 const W = 1080;
 const H = 1920;
@@ -174,6 +174,15 @@ export const preparar = async (slug, {duracao} = {}) => {
       hdr: info[t.arquivo]?.hdr,
       tmp,
     });
+    // Anonimização: se existir projetos/<projeto>/placas-clipe-NN.json, borra as placas desse clipe.
+    const cfgPlacas = path.join(dirProjeto, `placas-${nome.replace('.mp4', '')}.json`);
+    if (existsSync(cfgPlacas)) {
+      const destino = path.join(dirSaida, nome);
+      const original = destino.replace('.mp4', '-original.mp4');
+      renameSync(destino, original);
+      await run('python3', [path.join(RAIZ, 'scripts', 'borrar-placas.py'), original, cfgPlacas, destino]);
+      log(`  placas borradas em ${nome}`);
+    }
     clipes.push({
       arquivo: `work/${slug}/${nome}`,
       duracao: t.duracao,

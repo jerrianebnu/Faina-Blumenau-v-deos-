@@ -90,6 +90,12 @@ os momentos com o animal, gravando em `projeto.json`:
   página de login, peça ao usuário para liberar (ou anexar o vídeo no chat).
 - Zoom em VÍDEO: o usuário NÃO gostou (gambá da Escola Agrícola). Padrão para vídeo = original, sem zoom.
   Zoom vai-e-volta só para FOTO. (`zoomPontos` existe, mas só use se pedirem explicitamente.)
+- PLACAS DE VEÍCULOS (e outros dados pessoais): sempre borrar. Crie `projetos/<p>/placas-clipe-NN.json`
+  e o `preparar` aplica `scripts/borrar-placas.py` (OpenCV) no clipe. Com câmera em movimento, use
+  `{"pontos": [[t, x, y, w, h], …]}` medidos a cada ~0,3–0,5 s em quadros com grade (o rastreador
+  automático CSRT confunde placa com lanterna). Confira quadro a quadro depois. Requer
+  `pip install opencv-contrib-python-headless`.
+- Manchetes em tom "machadiano" (Machado de Assis) foram aprovadas: inversões, antíteses, elegância.
 - FOTO como vídeo: converta em clipe (`ffmpeg -loop 1 -framerate 30 -i foto.jpg -f lavfi -i anullsrc … -t 12`),
   `"estabilizar": false`, cena com `"zoom": "vai-e-volta"`, `"zoomOrigem": "<x% y%>"` (onde está o animal)
   e `"zoomIntensidade": 0.18`; trilha suave. Som das vinhetas: DESLIGADO por padrão — o "pop" sintético foi reprovado. Só use `"somVinheta"` com o som original aprovado pelo usuário.
