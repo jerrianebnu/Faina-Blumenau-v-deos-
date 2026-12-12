@@ -1,28 +1,28 @@
 {
   "alvo": 22.5,
-  "total": 15.15,
+  "total": 43.95,
   "clipes": [
     {
       "arquivo": "work/testo-salto/clipe-01.mp4",
-      "duracao": 6.2,
+      "duracao": 19.25,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "video-whatsapp-1.mov",
+        "arquivo": "e31ba18d-f993-4ec8-80ce-c737641a4f4b.mp4",
         "inicio": 0,
-        "fim": 6.2,
+        "fim": 19.25,
         "nota": null
       }
     },
     {
       "arquivo": "work/testo-salto/clipe-02.mp4",
-      "duracao": 2.45,
+      "duracao": 18.2,
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "e31ba18d-f993-4ec8-80ce-c737641a4f4b.mp4",
-        "inicio": 16.8,
-        "fim": 19.25,
+        "arquivo": "video-whatsapp-1.mov",
+        "inicio": 0,
+        "fim": 18.2,
         "nota": null
       }
     },

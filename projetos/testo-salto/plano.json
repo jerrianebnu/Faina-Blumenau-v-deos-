@@ -7,17 +7,18 @@
   "clipes": [
     {
       "arquivo": "work/testo-salto/clipe-01.mp4",
-      "duracao": 6.2,
+      "duracao": 19.25,
       "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "arquivo": "work/testo-salto/clipe-02.mp4",
-      "duracao": 2.45,
+      "duracao": 18.2,
       "zoom": "nenhum",
       "velocidade": 1
     },
     {
+      "volume": 0,
       "arquivo": "work/testo-salto/clipe-03.mp4",
       "duracao": 6.5,
       "zoom": "vai-e-volta",
