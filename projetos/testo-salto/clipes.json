@@ -1,6 +1,6 @@
 {
   "alvo": 22.5,
-  "total": 12.7,
+  "total": 15.15,
   "clipes": [
     {
       "arquivo": "work/testo-salto/clipe-01.mp4",
@@ -16,8 +16,20 @@
     },
     {
       "arquivo": "work/testo-salto/clipe-02.mp4",
-      "duracao": 6.5,
+      "duracao": 2.45,
       "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "e31ba18d-f993-4ec8-80ce-c737641a4f4b.mp4",
+        "inicio": 16.8,
+        "fim": 19.25,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/testo-salto/clipe-03.mp4",
+      "duracao": 6.5,
+      "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "foto-bombeiros.mp4",

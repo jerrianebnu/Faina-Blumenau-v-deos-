@@ -1,12 +1,38 @@
 {
   "projeto": "testo-salto",
-  "geradoEm": "2026-12-12T12:26:09.381Z",
+  "geradoEm": "2026-12-12T12:30:39.514Z",
   "criterios": {
     "limiarCena": 0.3,
     "janela": 4,
     "minimo": 1.6
   },
   "fontes": [
+    {
+      "arquivo": "012324ec-ffb4-42fb-bf1d-4a1259829f1a.mp4",
+      "duracao": 18.265,
+      "largura": 464,
+      "altura": 832,
+      "fps": 30.002737476047084,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "e31ba18d-f993-4ec8-80ce-c737641a4f4b.mp4",
+      "duracao": 19.265,
+      "largura": 464,
+      "altura": 832,
+      "fps": 30.0025953802232,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
     {
       "arquivo": "foto-bombeiros.mp4",
       "duracao": 6.5,
@@ -54,6 +80,96 @@
       }
     },
     {
+      "arquivo": "e31ba18d-f993-4ec8-80ce-c737641a4f4b.mp4",
+      "cena": 1,
+      "inicio": 4.79,
+      "fim": 9.58,
+      "duracao": 4.79,
+      "nota": 52.6,
+      "metricas": {
+        "nitidez": 0.71,
+        "exposicao": 0.86,
+        "cor": 0.22,
+        "estabilidade": 0.25,
+        "blur": 4.02,
+        "luma": 132.2,
+        "saturacao": 12,
+        "variacao": 16.59
+      }
+    },
+    {
+      "arquivo": "e31ba18d-f993-4ec8-80ce-c737641a4f4b.mp4",
+      "cena": 1,
+      "inicio": 9.58,
+      "fim": 14.37,
+      "duracao": 4.79,
+      "nota": 47.6,
+      "metricas": {
+        "nitidez": 0.71,
+        "exposicao": 0.82,
+        "cor": 0.24,
+        "estabilidade": 0.06,
+        "blur": 4,
+        "luma": 136,
+        "saturacao": 13,
+        "variacao": 20.67
+      }
+    },
+    {
+      "arquivo": "e31ba18d-f993-4ec8-80ce-c737641a4f4b.mp4",
+      "cena": 1,
+      "inicio": 14.37,
+      "fim": 19.16,
+      "duracao": 4.79,
+      "nota": 47,
+      "metricas": {
+        "nitidez": 0.71,
+        "exposicao": 0.82,
+        "cor": 0.22,
+        "estabilidade": 0.05,
+        "blur": 4.01,
+        "luma": 136.4,
+        "saturacao": 12.2,
+        "variacao": 20.8
+      }
+    },
+    {
+      "arquivo": "e31ba18d-f993-4ec8-80ce-c737641a4f4b.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.79,
+      "duracao": 4.79,
+      "nota": 45.7,
+      "metricas": {
+        "nitidez": 0.7,
+        "exposicao": 0.85,
+        "cor": 0.22,
+        "estabilidade": 0,
+        "blur": 4.1,
+        "luma": 133.5,
+        "saturacao": 12,
+        "variacao": 22.22
+      }
+    },
+    {
+      "arquivo": "012324ec-ffb4-42fb-bf1d-4a1259829f1a.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.54,
+      "duracao": 4.54,
+      "nota": 45.5,
+      "metricas": {
+        "nitidez": 0.7,
+        "exposicao": 0.84,
+        "cor": 0.21,
+        "estabilidade": 0,
+        "blur": 4.07,
+        "luma": 134.4,
+        "saturacao": 11.3,
+        "variacao": 22.51
+      }
+    },
+    {
       "arquivo": "video-whatsapp-1.mov",
       "cena": 1,
       "inicio": 0,
@@ -69,6 +185,24 @@
         "luma": 134.4,
         "saturacao": 11.3,
         "variacao": 22.51
+      }
+    },
+    {
+      "arquivo": "012324ec-ffb4-42fb-bf1d-4a1259829f1a.mp4",
+      "cena": 1,
+      "inicio": 13.62,
+      "fim": 18.16,
+      "duracao": 4.54,
+      "nota": 44.6,
+      "metricas": {
+        "nitidez": 0.7,
+        "exposicao": 0.71,
+        "cor": 0.29,
+        "estabilidade": 0,
+        "blur": 4.07,
+        "luma": 146.9,
+        "saturacao": 15.7,
+        "variacao": 22
       }
     },
     {
@@ -90,6 +224,24 @@
       }
     },
     {
+      "arquivo": "012324ec-ffb4-42fb-bf1d-4a1259829f1a.mp4",
+      "cena": 1,
+      "inicio": 4.54,
+      "fim": 9.08,
+      "duracao": 4.54,
+      "nota": 44.5,
+      "metricas": {
+        "nitidez": 0.68,
+        "exposicao": 0.76,
+        "cor": 0.28,
+        "estabilidade": 0,
+        "blur": 4.24,
+        "luma": 142.3,
+        "saturacao": 15.3,
+        "variacao": 28.66
+      }
+    },
+    {
       "arquivo": "video-whatsapp-1.mov",
       "cena": 1,
       "inicio": 4.54,
@@ -105,6 +257,24 @@
         "luma": 142.3,
         "saturacao": 15.3,
         "variacao": 28.66
+      }
+    },
+    {
+      "arquivo": "012324ec-ffb4-42fb-bf1d-4a1259829f1a.mp4",
+      "cena": 1,
+      "inicio": 9.08,
+      "fim": 13.62,
+      "duracao": 4.54,
+      "nota": 43.5,
+      "metricas": {
+        "nitidez": 0.69,
+        "exposicao": 0.68,
+        "cor": 0.3,
+        "estabilidade": 0,
+        "blur": 4.2,
+        "luma": 150.2,
+        "saturacao": 16.4,
+        "variacao": 26.91
       }
     },
     {
