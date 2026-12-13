@@ -1,8 +1,9 @@
 {
   "estilo": "fauna",
-  "manchete": "Fidélis: encontrado caído na grama, o sabiá recebeu atendimento e passou por raio-X",
+  "manchete": "Fidélis: encontrado caído na grama, sabiá passou por raio-X e segue em tratamento",
   "mancheteInicio": 0,
   "transicao": 0.8,
+  "textosNoTopo": true,
   "logo": "brand/logo.png",
   "clipes": [
     {
