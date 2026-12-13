@@ -1,0 +1,18 @@
+{
+  "alvo": 21.5,
+  "total": 13,
+  "clipes": [
+    {
+      "arquivo": "work/velha-tucano/clipe-01.mp4",
+      "duracao": 13,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto-tucano.mp4",
+        "inicio": 0,
+        "fim": 13,
+        "nota": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "projeto": "velha-tucano",
+  "geradoEm": "2026-12-13T11:16:05.106Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "foto-tucano.mp4",
+      "duracao": 13,
+      "largura": 1500,
+      "altura": 2000,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "foto-tucano.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.3,
+      "duracao": 4.3,
+      "nota": 68.5,
+      "metricas": {
+        "nitidez": 0.59,
+        "exposicao": 0.81,
+        "cor": 0.33,
+        "estabilidade": 1,
+        "blur": 4.85,
+        "luma": 136.7,
+        "saturacao": 17.9,
+        "variacao": 0
+      }
+    },
+    {
+      "arquivo": "foto-tucano.mp4",
+      "cena": 1,
+      "inicio": 4.3,
+      "fim": 8.6,
+      "duracao": 4.3,
+      "nota": 68.5,
+      "metricas": {
+        "nitidez": 0.59,
+        "exposicao": 0.81,
+        "cor": 0.33,
+        "estabilidade": 1,
+        "blur": 4.85,
+        "luma": 136.7,
+        "saturacao": 17.9,
+        "variacao": 0.02
+      }
+    },
+    {
+      "arquivo": "foto-tucano.mp4",
+      "cena": 1,
+      "inicio": 8.6,
+      "fim": 12.9,
+      "duracao": 4.3,
+      "nota": 61.8,
+      "metricas": {
+        "nitidez": 0.59,
+        "exposicao": 0.81,
+        "cor": 0.33,
+        "estabilidade": 0.73,
+        "blur": 4.85,
+        "luma": 136.7,
+        "saturacao": 17.9,
+        "variacao": 5.97
+      }
+    }
+  ]
+}

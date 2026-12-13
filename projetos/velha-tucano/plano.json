@@ -1,0 +1,79 @@
+{
+  "estilo": "fauna",
+  "manchete": "Velha: o tucano-de-bico-verde ajuda a espalhar a vida pela floresta",
+  "mancheteInicio": 0,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/velha-tucano/clipe-01.mp4",
+      "duracao": 13,
+      "zoom": "nenhum",
+      "zoomPontos": [
+        [
+          0,
+          1,
+          50,
+          50
+        ],
+        [
+          2.2,
+          1,
+          32,
+          34
+        ],
+        [
+          4.6,
+          1.6,
+          32,
+          34
+        ],
+        [
+          6.6,
+          1.55,
+          50,
+          52
+        ],
+        [
+          8.6,
+          1.45,
+          56,
+          60
+        ],
+        [
+          10.6,
+          1,
+          50,
+          50
+        ],
+        [
+          13,
+          1,
+          50,
+          50
+        ]
+      ],
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Velha · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.55,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}
