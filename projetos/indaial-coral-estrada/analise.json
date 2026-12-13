@@ -1,0 +1,168 @@
+{
+  "projeto": "indaial-coral-estrada",
+  "geradoEm": "2026-12-13T16:10:22.613Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "IMG_7859.mov",
+      "duracao": 4.466667,
+      "largura": 1440,
+      "altura": 1920,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "hevc",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "foto-1.mp4",
+      "duracao": 4,
+      "largura": 1512,
+      "altura": 2016,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "foto-2.mp4",
+      "duracao": 4,
+      "largura": 1512,
+      "altura": 2016,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "foto-3.mp4",
+      "duracao": 4,
+      "largura": 1512,
+      "altura": 2016,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "foto-4.mp4",
+      "duracao": 4,
+      "largura": 1932,
+      "altura": 2576,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "foto-1.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 3.9,
+      "duracao": 3.9,
+      "nota": 70.6,
+      "metricas": {
+        "nitidez": 0.88,
+        "exposicao": 0.7,
+        "cor": 0.06,
+        "estabilidade": 0.99,
+        "blur": 2.86,
+        "luma": 148.1,
+        "saturacao": 3.1,
+        "variacao": 0.15
+      }
+    },
+    {
+      "arquivo": "foto-3.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 3.9,
+      "duracao": 3.9,
+      "nota": 69.1,
+      "metricas": {
+        "nitidez": 0.91,
+        "exposicao": 0.65,
+        "cor": 0.05,
+        "estabilidade": 0.94,
+        "blur": 2.66,
+        "luma": 153.4,
+        "saturacao": 2.9,
+        "variacao": 1.42
+      }
+    },
+    {
+      "arquivo": "foto-4.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 3.9,
+      "duracao": 3.9,
+      "nota": 65.7,
+      "metricas": {
+        "nitidez": 0.86,
+        "exposicao": 0.79,
+        "cor": 0.05,
+        "estabilidade": 0.76,
+        "blur": 3.01,
+        "luma": 139.4,
+        "saturacao": 3,
+        "variacao": 5.33
+      }
+    },
+    {
+      "arquivo": "foto-2.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 3.9,
+      "duracao": 3.9,
+      "nota": 65.6,
+      "metricas": {
+        "nitidez": 0.88,
+        "exposicao": 0.66,
+        "cor": 0.04,
+        "estabilidade": 0.84,
+        "blur": 2.84,
+        "luma": 152.2,
+        "saturacao": 1.9,
+        "variacao": 3.58
+      }
+    },
+    {
+      "arquivo": "IMG_7859.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.37,
+      "duracao": 4.37,
+      "nota": 44.1,
+      "metricas": {
+        "nitidez": 0.85,
+        "exposicao": 0.66,
+        "cor": 0.05,
+        "estabilidade": 0,
+        "blur": 3.04,
+        "luma": 151.8,
+        "saturacao": 2.7,
+        "variacao": 22.96
+      }
+    }
+  ]
+}

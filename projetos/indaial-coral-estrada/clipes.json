@@ -1,0 +1,66 @@
+{
+  "alvo": 22.5,
+  "total": 20.45,
+  "clipes": [
+    {
+      "arquivo": "work/indaial-coral-estrada/clipe-01.mp4",
+      "duracao": 4.45,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_7859.mov",
+        "inicio": 0,
+        "fim": 4.45,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/indaial-coral-estrada/clipe-02.mp4",
+      "duracao": 4,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto-4.mp4",
+        "inicio": 0,
+        "fim": 4,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/indaial-coral-estrada/clipe-03.mp4",
+      "duracao": 4,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto-2.mp4",
+        "inicio": 0,
+        "fim": 4,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/indaial-coral-estrada/clipe-04.mp4",
+      "duracao": 4,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto-3.mp4",
+        "inicio": 0,
+        "fim": 4,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/indaial-coral-estrada/clipe-05.mp4",
+      "duracao": 4,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto-1.mp4",
+        "inicio": 0,
+        "fim": 4,
+        "nota": null
+      }
+    }
+  ]
+}

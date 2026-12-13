@@ -1,0 +1,19 @@
+{
+  "estilo": "fauna",
+  "manchete": "Indaial: uma coral cruzou a estrada, e um desvio a tempo salvou sua vida",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Encano do Norte · Indaial",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "",
+  "fundoClaro": true,
+  "enquadramento": "auto",
+  "estabilizar": true,
+  "cor": "natural",
+  "cenas": [
+    {"arquivo": "IMG_7859.mov", "inicio": 0.0, "fim": 4.45},
+    {"arquivo": "foto-4.mp4", "inicio": 0, "fim": 4.0, "volume": 0, "zoom": "entrar", "zoomIntensidade": 0.35, "zoomOrigem": "45% 46%"},
+    {"arquivo": "foto-2.mp4", "inicio": 0, "fim": 4.0, "volume": 0, "zoom": "sair", "zoomIntensidade": 0.15, "zoomOrigem": "50% 50%"},
+    {"arquivo": "foto-3.mp4", "inicio": 0, "fim": 4.0, "volume": 0, "zoom": "entrar", "zoomIntensidade": 0.15, "zoomOrigem": "55% 40%"},
+    {"arquivo": "foto-1.mp4", "inicio": 0, "fim": 4.0, "volume": 0, "zoom": "entrar", "zoomIntensidade": 0.15, "zoomOrigem": "35% 40%"}
+  ]
+}

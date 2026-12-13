@@ -1,0 +1,71 @@
+{
+  "estilo": "fauna",
+  "manchete": "Indaial: uma coral cruzou a estrada, e um desvio a tempo salvou sua vida",
+  "mancheteInicio": 0,
+  "fundoClaro": true,
+  "logo": "brand/originais/fauna-de-blumenau-verde.png",
+  "clipes": [
+    {
+      "arquivo": "work/indaial-coral-estrada/clipe-01.mp4",
+      "duracao": 4.45,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/indaial-coral-estrada/clipe-02.mp4",
+      "duracao": 4,
+      "zoom": "entrar",
+      "zoomOrigem": "45% 46%",
+      "zoomIntensidade": 0.35,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/indaial-coral-estrada/clipe-03.mp4",
+      "duracao": 4,
+      "zoom": "sair",
+      "zoomOrigem": "50% 50%",
+      "zoomIntensidade": 0.15,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/indaial-coral-estrada/clipe-04.mp4",
+      "duracao": 4,
+      "zoom": "entrar",
+      "zoomOrigem": "55% 40%",
+      "zoomIntensidade": 0.15,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/indaial-coral-estrada/clipe-05.mp4",
+      "duracao": 4,
+      "zoom": "entrar",
+      "zoomOrigem": "35% 40%",
+      "zoomIntensidade": 0.15,
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Encano do Norte · Indaial",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}
