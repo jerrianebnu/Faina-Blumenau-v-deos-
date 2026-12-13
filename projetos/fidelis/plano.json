@@ -1,0 +1,59 @@
+{
+  "estilo": "fauna",
+  "manchete": "Fidélis: encontrado caído na grama, o sabiá recebeu atendimento e passou por raio-X",
+  "mancheteInicio": 0,
+  "transicao": 0.8,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "arquivo": "work/fidelis/clipe-01.mp4",
+      "duracao": 10,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/fidelis/clipe-02.mp4",
+      "duracao": 5,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/fidelis/clipe-03.mp4",
+      "duracao": 7,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/fidelis/clipe-04.mp4",
+      "duracao": 2.35,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/fidelis/clipe-05.mp4",
+      "duracao": 35.2,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Fidélis · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}
