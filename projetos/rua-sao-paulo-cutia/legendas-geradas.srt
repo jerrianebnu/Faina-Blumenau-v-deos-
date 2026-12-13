@@ -1,51 +1,55 @@
 1
-00:00:00,060 --> 00:00:01,500
-Pertudo a Rua São Paulo,
+00:00:00,080 --> 00:00:01,140
+Rua São Paulo,
 
 2
-00:00:01,500 --> 00:00:04,250
-uma cutia acabou entrando numa área movimentada,
+00:00:01,140 --> 00:00:02,000
+em Blumenal.
 
 3
-00:00:04,250 --> 00:00:05,000
-entre carros,
+00:00:02,000 --> 00:00:03,880
+Uma cutia foi parar no pátio de
 
 4
-00:00:05,000 --> 00:00:06,460
-prédios e muros.
+00:00:03,880 --> 00:00:06,960
+um estabelecimento comercial entre carros,
 
 5
-00:00:06,460 --> 00:00:09,340
-Um morador percebeu e solicitou o resgate.
+00:00:06,960 --> 00:00:08,460
+motos e muros.
 
 6
-00:00:09,340 --> 00:00:11,460
-Através do programa de resgate de Fauna
+00:00:08,460 --> 00:00:10,830
+Assustada e longe da mata,
 
 7
-00:00:11,460 --> 00:00:12,680
-Silvestre da Semas,
+00:00:10,830 --> 00:00:11,880
+ela corria perigo.
 
 8
-00:00:12,680 --> 00:00:13,760
-fomos ao local,
+00:00:11,880 --> 00:00:14,310
+O responsável pelo local nos chamou e
 
 9
-00:00:13,760 --> 00:00:15,980
-localizamos o animal e o resgatamos com
+00:00:14,310 --> 00:00:16,160
+fomos até lá fazer o resgate.
 
 10
-00:00:15,980 --> 00:00:17,200
-todo cuidado.
+00:00:16,160 --> 00:00:17,710
+Com calma e cuidado,
 
 11
-00:00:17,200 --> 00:00:17,740
-Depois,
+00:00:17,710 --> 00:00:19,500
+resgatamos a cutia e,
 
 12
-00:00:17,740 --> 00:00:19,860
-soltamos a cutia em uma área segura,
+00:00:19,500 --> 00:00:20,220
+depois,
 
 13
-00:00:19,860 --> 00:00:21,080
-de volta à mata.
+00:00:20,220 --> 00:00:22,490
+assoltamos em uma área protegida,
+
+14
+00:00:22,490 --> 00:00:24,260
+onde ela pode viver em liberdade.
