@@ -100,6 +100,7 @@ os momentos com o animal, gravando em `projeto.json`:
   e `"rodape": "brand/bombinhas/banner-guia-fauna.png"` (banner na base da tela, largura total).
   Manchete começa pelo bairro de Bombinhas (ex.: "Centro: …").
 - Animal na metade de baixo da tela: `"textosNoTopo": true` (caixa da vinheta e manchete no topo).
+  Se só parte do vídeo precisa disso: `"textosNoTopoAte": <segundo do vídeo final>` — depois os textos descem.
 - Câmera lenta só quando pedida: repita a cena com `"velocidade": 0.3` e `"volume": 0` (sem quadros inventados).
 - Várias fotos: o usuário prefere `"zoom": "vai-e-volta"` em cada uma (~6,5 s) e `"transicao": 1.2` (fusão suave).
   Vídeo curto + câmera lenta: cena normal e depois a mesma com `"velocidade": 0.4`, `"volume": 0`.

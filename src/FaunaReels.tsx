@@ -46,6 +46,15 @@ export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
       ])
     : [[inicioMeio, fimMeio]];
 
+  // Posição dos textos: no topo (textosNoTopo) até "textosNoTopoAte" segundos; depois, embaixo.
+  const corte = props.textosNoTopoAte !== undefined ? Math.round(props.textosNoTopoAte * fps) : Infinity;
+  const noTopoEm = (f: number) => (props.textosNoTopo ?? false) && f < corte;
+  const janelasPos: Array<[number, number, boolean]> = janelas.flatMap(([a, b]) =>
+    a < corte && b > corte
+      ? [[a, corte, noTopoEm(a)] as [number, number, boolean], [corte, b, noTopoEm(corte)] as [number, number, boolean]]
+      : [[a, b, noTopoEm(a)] as [number, number, boolean]],
+  );
+
   // Voz/narração sobre as cenas: o som ambiente abaixa enquanto ela toca.
   const inicioVoz = Math.round(props.narracaoInicio * fps);
   const fimVoz =
@@ -121,17 +130,17 @@ export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
         </Sequence>
       ) : null}
       <Sequence name="Vinheta de abertura" durationInFrames={t.abertura}>
-        <VinhetaCaixa deslocamento={props.vinhetaDeslocamento ?? 0} fundoClaro={props.fundoClaro ?? false} texto={props.vinhetaTexto} noTopo={props.textosNoTopo ?? false} />
+        <VinhetaCaixa deslocamento={props.vinhetaDeslocamento ?? 0} fundoClaro={props.fundoClaro ?? false} texto={props.vinhetaTexto} noTopo={noTopoEm(0)} />
       </Sequence>
       {props.manchete || props.logo
-        ? janelas.map(([a, b], i) => (
+        ? janelasPos.map(([a, b, topo], i) => (
             <Sequence key={i} name={`Logo + manchete ${i + 1}`} from={a} durationInFrames={Math.max(1, b - a)}>
-              <MancheteFaixas texto={props.manchete} logo={props.logo} logoAltura={props.logoAltura} noTopo={props.textosNoTopo ?? false} />
+              <MancheteFaixas texto={props.manchete} logo={props.logo} logoAltura={props.logoAltura} noTopo={topo} />
             </Sequence>
           ))
         : null}
       <Sequence name="Vinheta de encerramento" from={fimMeio} durationInFrames={t.encerramento}>
-        <VinhetaCaixa manterAteOFim deslocamento={props.vinhetaDeslocamento ?? 0} fundoClaro={props.fundoClaro ?? false} texto={props.vinhetaTexto} noTopo={props.textosNoTopo ?? false} />
+        <VinhetaCaixa manterAteOFim deslocamento={props.vinhetaDeslocamento ?? 0} fundoClaro={props.fundoClaro ?? false} texto={props.vinhetaTexto} noTopo={noTopoEm(fimMeio)} />
       </Sequence>
 
       {/* "Pop" nas entradas: caixa de abertura, logo + manchete e caixa de encerramento */}

@@ -4,6 +4,7 @@
   "mancheteInicio": 0,
   "transicao": 0.8,
   "textosNoTopo": true,
+  "textosNoTopoAte": 21.5,
   "logo": "brand/logo.png",
   "clipes": [
     {
