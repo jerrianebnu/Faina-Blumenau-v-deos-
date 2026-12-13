@@ -28,7 +28,8 @@ const partes = (texto: string) =>
  * Manchete no estilo Fauna de Blumenau: CAIXA ALTA preta sobre faixas brancas
  * (uma por linha) e bloco verde à esquerda, no terço inferior.
  */
-export const MancheteFaixas: React.FC<{texto: string; logo?: string; logoAltura?: number}> = ({
+export const MancheteFaixas: React.FC<{texto: string; logo?: string; logoAltura?: number; noTopo?: boolean}> = ({
+  noTopo = false,
   texto,
   logo = '',
   logoAltura = 180,
@@ -54,7 +55,8 @@ export const MancheteFaixas: React.FC<{texto: string; logo?: string; logoAltura?
           position: "absolute",
           left: 0,
           right: 0,
-          bottom: 300,
+          // No topo: a manchete começa logo abaixo da zona da interface do app.
+          ...(noTopo ? {top: 330} : {bottom: 300}),
           display: "flex",
           flexDirection: "column",
           alignItems: "center",

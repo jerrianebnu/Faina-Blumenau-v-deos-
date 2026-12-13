@@ -96,6 +96,11 @@ os momentos com o animal, gravando em `projeto.json`:
   automático CSRT confunde placa com lanterna). Confira quadro a quadro depois. Requer
   `pip install opencv-contrib-python-headless`.
 - Manchetes em tom "machadiano" (Machado de Assis) foram aprovadas: inversões, antíteses, elegância.
+- OUTRA MARCA — FAUNA DE BOMBINHAS: mesmo estilo, com `"logo": ""`, `"vinhetaTexto": ["Fauna de", "Bombinhas"]`
+  e `"rodape": "brand/bombinhas/banner-guia-fauna.png"` (banner na base da tela, largura total).
+  Manchete começa pelo bairro de Bombinhas (ex.: "Centro: …").
+- Animal na metade de baixo da tela: `"textosNoTopo": true` (caixa da vinheta e manchete no topo).
+- Câmera lenta só quando pedida: repita a cena com `"velocidade": 0.3` e `"volume": 0` (sem quadros inventados).
 - FOTO como vídeo: converta em clipe (`ffmpeg -loop 1 -framerate 30 -i foto.jpg -f lavfi -i anullsrc … -t 12`),
   `"estabilizar": false`, cena com `"zoom": "vai-e-volta"`, `"zoomOrigem": "<x% y%>"` (onde está o animal)
   e `"zoomIntensidade": 0.18`; trilha suave. Som das vinhetas: DESLIGADO por padrão — o "pop" sintético foi reprovado. Só use `"somVinheta"` com o som original aprovado pelo usuário.

@@ -44,6 +44,9 @@ export const montar = (slug) => {
     mancheteInicio: p.mancheteInicio ?? 0,
     ...(p.logoAltura ? {logoAltura: p.logoAltura} : {}),
     ...(p.fundoClaro ? {fundoClaro: true} : {}),
+    ...(p.vinhetaTexto ? {vinhetaTexto: p.vinhetaTexto} : {}),
+    ...(p.rodape ? {rodape: p.rodape} : {}),
+    ...(p.textosNoTopo ? {textosNoTopo: true} : {}),
     // Som das vinhetas: DESLIGADO por padrão (o "pop" sintético não agradou). Só entra se o projeto
     // indicar "somVinheta": "<arquivo em public/>" — de preferência o som original da Fauna de Blumenau.
     ...(p.somVinheta ? {somVinheta: p.somVinheta, volumeSomVinheta: p.volumeSomVinheta ?? 0.6} : {}),
@@ -76,7 +79,8 @@ export const montar = (slug) => {
       ...(p.cenas?.[i]?.zoomPontos
         ? {zoomPontos: p.cenas[i].zoomPontos.map(([t, e, x, y]) => [t - (p.cenas[i].inicio ?? 0), e, x, y])}
         : {}),
-      velocidade: +fator.toFixed(3),
+      // Velocidade por cena (ex.: repetição em câmera lenta, quando pedida) ou fator global.
+      velocidade: +(p.cenas?.[i]?.velocidade ?? fator).toFixed(3),
     })),
     // Maioria dos planos com quadro inteiro (horizontal) → manchete na faixa livre.
     layout: clipes.filter((c) => c.enquadramento === 'inteiro').length * 2 > clipes.length ? 'faixa' : 'cheio',

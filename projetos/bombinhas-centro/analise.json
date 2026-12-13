@@ -1,0 +1,44 @@
+{
+  "projeto": "bombinhas-centro",
+  "geradoEm": "2026-12-13T01:16:58.402Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "video.mov",
+      "duracao": 2.647007,
+      "largura": 360,
+      "altura": 640,
+      "fps": 28.833,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "video.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 2.55,
+      "duracao": 2.55,
+      "nota": 40.7,
+      "metricas": {
+        "nitidez": 0.6,
+        "exposicao": 0.74,
+        "cor": 0.07,
+        "estabilidade": 0.14,
+        "blur": 4.78,
+        "luma": 144.5,
+        "saturacao": 3.6,
+        "variacao": 18.83
+      }
+    }
+  ]
+}

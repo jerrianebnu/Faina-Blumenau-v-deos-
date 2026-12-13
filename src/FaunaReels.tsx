@@ -2,7 +2,7 @@ import React from 'react';
 import {Audio} from '@remotion/media';
 import {linearTiming, TransitionSeries} from '@remotion/transitions';
 import {fade} from '@remotion/transitions/fade';
-import {AbsoluteFill, interpolate, Sequence, staticFile, type CalculateMetadataFunction} from 'remotion';
+import {AbsoluteFill, Img, interpolate, Sequence, staticFile, type CalculateMetadataFunction} from 'remotion';
 import {carregarFontes} from './brand/fonts';
 import {estiloFauna, tempos} from './brand/theme';
 import {Cena} from './components/Cena';
@@ -109,18 +109,29 @@ export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
         </TransitionSeries>
       </Sequence>
 
+      {/* Rodapé da marca (ex.: banner da Fauna de Bombinhas), na base da tela durante todo o vídeo */}
+      {props.rodape ? (
+        <Sequence name="Rodapé da marca" durationInFrames={t.imagens}>
+          <AbsoluteFill style={{justifyContent: 'flex-end'}}>
+            <Img
+              src={staticFile(props.rodape)}
+              style={{width: '100%', filter: 'drop-shadow(0 -2px 8px rgba(0,0,0,0.35))'}}
+            />
+          </AbsoluteFill>
+        </Sequence>
+      ) : null}
       <Sequence name="Vinheta de abertura" durationInFrames={t.abertura}>
-        <VinhetaCaixa deslocamento={props.vinhetaDeslocamento ?? 0} fundoClaro={props.fundoClaro ?? false} />
+        <VinhetaCaixa deslocamento={props.vinhetaDeslocamento ?? 0} fundoClaro={props.fundoClaro ?? false} texto={props.vinhetaTexto} noTopo={props.textosNoTopo ?? false} />
       </Sequence>
       {props.manchete || props.logo
         ? janelas.map(([a, b], i) => (
             <Sequence key={i} name={`Logo + manchete ${i + 1}`} from={a} durationInFrames={Math.max(1, b - a)}>
-              <MancheteFaixas texto={props.manchete} logo={props.logo} logoAltura={props.logoAltura} />
+              <MancheteFaixas texto={props.manchete} logo={props.logo} logoAltura={props.logoAltura} noTopo={props.textosNoTopo ?? false} />
             </Sequence>
           ))
         : null}
       <Sequence name="Vinheta de encerramento" from={fimMeio} durationInFrames={t.encerramento}>
-        <VinhetaCaixa manterAteOFim deslocamento={props.vinhetaDeslocamento ?? 0} fundoClaro={props.fundoClaro ?? false} />
+        <VinhetaCaixa manterAteOFim deslocamento={props.vinhetaDeslocamento ?? 0} fundoClaro={props.fundoClaro ?? false} texto={props.vinhetaTexto} noTopo={props.textosNoTopo ?? false} />
       </Sequence>
 
       {/* "Pop" nas entradas: caixa de abertura, logo + manchete e caixa de encerramento */}

@@ -1,0 +1,38 @@
+{
+  "estilo": "fauna",
+  "manchete": "Centro: tamanduá-mirim flagrado pela câmera de segurança",
+  "logo": "",
+  "vinhetaTexto": [
+    "Fauna de",
+    "Bombinhas"
+  ],
+  "rodape": "brand/bombinhas/banner-guia-fauna.png",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "local": "Centro · Bombinhas",
+  "narracao": {
+    "modo": "nenhuma"
+  },
+  "trilha": "",
+  "enquadramento": "auto",
+  "estabilizar": true,
+  "cor": "natural",
+  "cenas": [
+    {
+      "arquivo": "video.mov",
+      "inicio": 0.0,
+      "fim": 2.6
+    },
+    {
+      "arquivo": "video.mov",
+      "inicio": 0.0,
+      "fim": 2.6,
+      "velocidade": 0.3,
+      "volume": 0
+    }
+  ],
+  "textosNoTopo": true
+}

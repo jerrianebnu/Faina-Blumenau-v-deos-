@@ -1,0 +1,30 @@
+{
+  "alvo": 20.5,
+  "total": 5.2,
+  "clipes": [
+    {
+      "arquivo": "work/bombinhas-centro/clipe-01.mp4",
+      "duracao": 2.6,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mov",
+        "inicio": 0,
+        "fim": 2.6,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/bombinhas-centro/clipe-02.mp4",
+      "duracao": 2.6,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mov",
+        "inicio": 0,
+        "fim": 2.6,
+        "nota": null
+      }
+    }
+  ]
+}

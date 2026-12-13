@@ -41,6 +41,12 @@ export const faunaDocSchema = z.object({
   logoAltura: z.number().min(60).max(300).optional(),
   /** Imagem clara (parede branca, concreto, céu): logo verde oficial e caixa com véu escuro. */
   fundoClaro: z.boolean().optional(),
+  /** Texto da caixa da vinheta (marca), ex.: ["Fauna de", "Bombinhas"]. */
+  vinhetaTexto: z.array(z.string()).optional(),
+  /** Imagem de rodapé da marca, largura total na base da tela (ex.: banner da Fauna de Bombinhas). */
+  rodape: z.string().optional(),
+  /** Vinheta e manchete no topo da tela (animal na metade de baixo). */
+  textosNoTopo: z.boolean().optional(),
   /** Som curto ("pop") nas entradas da vinheta, do logo/manchete e do encerramento. Vazio = sem som. */
   somVinheta: z.string().optional(),
   volumeSomVinheta: z.number().min(0).max(1).optional(),
