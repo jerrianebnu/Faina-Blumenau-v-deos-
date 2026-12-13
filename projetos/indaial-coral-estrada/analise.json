@@ -1,6 +1,6 @@
 {
   "projeto": "indaial-coral-estrada",
-  "geradoEm": "2026-12-13T16:10:22.613Z",
+  "geradoEm": "2026-12-13T16:16:38.799Z",
   "criterios": {
     "limiarCena": 0.3,
     "janela": 4,
@@ -22,7 +22,7 @@
     },
     {
       "arquivo": "foto-1.mp4",
-      "duracao": 4,
+      "duracao": 6.5,
       "largura": 1512,
       "altura": 2016,
       "fps": 30,
@@ -35,7 +35,7 @@
     },
     {
       "arquivo": "foto-2.mp4",
-      "duracao": 4,
+      "duracao": 6.5,
       "largura": 1512,
       "altura": 2016,
       "fps": 30,
@@ -48,7 +48,7 @@
     },
     {
       "arquivo": "foto-3.mp4",
-      "duracao": 4,
+      "duracao": 6.5,
       "largura": 1512,
       "altura": 2016,
       "fps": 30,
@@ -61,7 +61,7 @@
     },
     {
       "arquivo": "foto-4.mp4",
-      "duracao": 4,
+      "duracao": 6.5,
       "largura": 1932,
       "altura": 2576,
       "fps": 30,
@@ -78,72 +78,72 @@
       "arquivo": "foto-1.mp4",
       "cena": 1,
       "inicio": 0,
-      "fim": 3.9,
-      "duracao": 3.9,
-      "nota": 70.6,
+      "fim": 6.4,
+      "duracao": 6.4,
+      "nota": 70.7,
       "metricas": {
         "nitidez": 0.88,
         "exposicao": 0.7,
         "cor": 0.06,
-        "estabilidade": 0.99,
+        "estabilidade": 1,
         "blur": 2.86,
         "luma": 148.1,
         "saturacao": 3.1,
-        "variacao": 0.15
+        "variacao": 0.09
       }
     },
     {
       "arquivo": "foto-3.mp4",
       "cena": 1,
       "inicio": 0,
-      "fim": 3.9,
-      "duracao": 3.9,
-      "nota": 69.1,
+      "fim": 6.4,
+      "duracao": 6.4,
+      "nota": 69.7,
       "metricas": {
         "nitidez": 0.91,
         "exposicao": 0.65,
         "cor": 0.05,
-        "estabilidade": 0.94,
+        "estabilidade": 0.96,
         "blur": 2.66,
         "luma": 153.4,
         "saturacao": 2.9,
-        "variacao": 1.42
+        "variacao": 0.82
       }
     },
     {
       "arquivo": "foto-4.mp4",
       "cena": 1,
       "inicio": 0,
-      "fim": 3.9,
-      "duracao": 3.9,
-      "nota": 65.7,
+      "fim": 6.4,
+      "duracao": 6.4,
+      "nota": 65.4,
       "metricas": {
         "nitidez": 0.86,
         "exposicao": 0.79,
         "cor": 0.05,
-        "estabilidade": 0.76,
+        "estabilidade": 0.74,
         "blur": 3.01,
         "luma": 139.4,
         "saturacao": 3,
-        "variacao": 5.33
+        "variacao": 5.65
       }
     },
     {
       "arquivo": "foto-2.mp4",
       "cena": 1,
       "inicio": 0,
-      "fim": 3.9,
-      "duracao": 3.9,
-      "nota": 65.6,
+      "fim": 6.4,
+      "duracao": 6.4,
+      "nota": 65.3,
       "metricas": {
         "nitidez": 0.88,
         "exposicao": 0.66,
         "cor": 0.04,
-        "estabilidade": 0.84,
+        "estabilidade": 0.82,
         "blur": 2.84,
         "luma": 152.2,
         "saturacao": 1.9,
-        "variacao": 3.58
+        "variacao": 3.86
       }
     },
     {

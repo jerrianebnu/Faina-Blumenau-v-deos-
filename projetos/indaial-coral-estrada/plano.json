@@ -3,6 +3,7 @@
   "manchete": "Indaial: uma coral cruzou a estrada, e um desvio a tempo salvou sua vida",
   "mancheteInicio": 0,
   "fundoClaro": true,
+  "transicao": 1.2,
   "logo": "brand/originais/fauna-de-blumenau-verde.png",
   "clipes": [
     {
@@ -14,35 +15,42 @@
     {
       "volume": 0,
       "arquivo": "work/indaial-coral-estrada/clipe-02.mp4",
-      "duracao": 4,
-      "zoom": "entrar",
-      "zoomOrigem": "45% 46%",
-      "zoomIntensidade": 0.35,
-      "velocidade": 1
+      "duracao": 4.45,
+      "zoom": "nenhum",
+      "velocidade": 0.4
     },
     {
       "volume": 0,
       "arquivo": "work/indaial-coral-estrada/clipe-03.mp4",
-      "duracao": 4,
-      "zoom": "sair",
+      "duracao": 6.5,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "45% 46%",
+      "zoomIntensidade": 0.3,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/indaial-coral-estrada/clipe-04.mp4",
+      "duracao": 6.5,
+      "zoom": "vai-e-volta",
       "zoomOrigem": "50% 50%",
       "zoomIntensidade": 0.15,
       "velocidade": 1
     },
     {
       "volume": 0,
-      "arquivo": "work/indaial-coral-estrada/clipe-04.mp4",
-      "duracao": 4,
-      "zoom": "entrar",
+      "arquivo": "work/indaial-coral-estrada/clipe-05.mp4",
+      "duracao": 6.5,
+      "zoom": "vai-e-volta",
       "zoomOrigem": "55% 40%",
       "zoomIntensidade": 0.15,
       "velocidade": 1
     },
     {
       "volume": 0,
-      "arquivo": "work/indaial-coral-estrada/clipe-05.mp4",
-      "duracao": 4,
-      "zoom": "entrar",
+      "arquivo": "work/indaial-coral-estrada/clipe-06.mp4",
+      "duracao": 6.5,
+      "zoom": "vai-e-volta",
       "zoomOrigem": "35% 40%",
       "zoomIntensidade": 0.15,
       "velocidade": 1

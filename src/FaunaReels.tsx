@@ -15,7 +15,7 @@ carregarFontes();
 const FPS = 30;
 
 export const tempoReels = (props: FaunaDocProps, fps: number) => {
-  const T = Math.round(tempos.transicao * fps);
+  const T = Math.round((props.transicao ?? tempos.transicao) * fps);
   const clipes = props.clipes.map((c) => Math.max(T + 1, Math.round((c.duracao / c.velocidade) * fps)));
   const imagens = clipes.reduce((s, d) => s + d, 0) - Math.max(0, clipes.length - 1) * T;
   const preto = Math.round(estiloFauna.pretoFinal * fps);

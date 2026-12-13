@@ -46,6 +46,7 @@ export const montar = (slug) => {
     ...(p.fundoClaro ? {fundoClaro: true} : {}),
     ...(p.vinhetaTexto ? {vinhetaTexto: p.vinhetaTexto} : {}),
     ...(p.rodape ? {rodape: p.rodape} : {}),
+    ...(p.transicao ? {transicao: p.transicao} : {}),
     ...(p.textosNoTopo ? {textosNoTopo: true} : {}),
     // Som das vinhetas: DESLIGADO por padrão (o "pop" sintético não agradou). Só entra se o projeto
     // indicar "somVinheta": "<arquivo em public/>" — de preferência o som original da Fauna de Blumenau.

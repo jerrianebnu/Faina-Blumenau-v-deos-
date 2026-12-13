@@ -101,6 +101,8 @@ os momentos com o animal, gravando em `projeto.json`:
   Manchete começa pelo bairro de Bombinhas (ex.: "Centro: …").
 - Animal na metade de baixo da tela: `"textosNoTopo": true` (caixa da vinheta e manchete no topo).
 - Câmera lenta só quando pedida: repita a cena com `"velocidade": 0.3` e `"volume": 0` (sem quadros inventados).
+- Várias fotos: o usuário prefere `"zoom": "vai-e-volta"` em cada uma (~6,5 s) e `"transicao": 1.2` (fusão suave).
+  Vídeo curto + câmera lenta: cena normal e depois a mesma com `"velocidade": 0.4`, `"volume": 0`.
 - FOTO como vídeo: converta em clipe (`ffmpeg -loop 1 -framerate 30 -i foto.jpg -f lavfi -i anullsrc … -t 12`),
   `"estabilizar": false`, cena com `"zoom": "vai-e-volta"`, `"zoomOrigem": "<x% y%>"` (onde está o animal)
   e `"zoomIntensidade": 0.18`; trilha suave. Som das vinhetas: DESLIGADO por padrão — o "pop" sintético foi reprovado. Só use `"somVinheta"` com o som original aprovado pelo usuário.

@@ -45,6 +45,8 @@ export const faunaDocSchema = z.object({
   vinhetaTexto: z.array(z.string()).optional(),
   /** Imagem de rodapé da marca, largura total na base da tela (ex.: banner da Fauna de Bombinhas). */
   rodape: z.string().optional(),
+  /** Duração da fusão entre cenas (s); padrão 0,5. */
+  transicao: z.number().min(0.1).max(3).optional(),
   /** Vinheta e manchete no topo da tela (animal na metade de baixo). */
   textosNoTopo: z.boolean().optional(),
   /** Som curto ("pop") nas entradas da vinheta, do logo/manchete e do encerramento. Vazio = sem som. */
