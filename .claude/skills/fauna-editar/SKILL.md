@@ -96,6 +96,7 @@ os momentos com o animal, gravando em `projeto.json`:
   automático CSRT confunde placa com lanterna). Confira quadro a quadro depois. Requer
   `pip install opencv-contrib-python-headless`.
 - Manchetes em tom "machadiano" (Machado de Assis) foram aprovadas: inversões, antíteses, elegância.
+- MARCA PADRÃO: sempre Fauna de Blumenau. Só use Fauna de Bombinhas quando o usuário avisar explicitamente.
 - OUTRA MARCA — FAUNA DE BOMBINHAS: mesmo estilo, com `"logo": ""`, `"vinhetaTexto": ["Fauna de", "Bombinhas"]`
   e `"rodape": "brand/bombinhas/banner-guia-fauna.png"` (banner na base da tela, largura total).
   Manchete começa pelo bairro de Bombinhas (ex.: "Centro: …").
