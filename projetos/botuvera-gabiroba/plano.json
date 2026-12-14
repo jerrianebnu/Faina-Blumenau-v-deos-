@@ -1,0 +1,36 @@
+{
+  "estilo": "fauna",
+  "manchete": "Botuverá: na Gabiroba, jovem murucututu-de-barriga-amarela descansa de dia para caçar à noite",
+  "mancheteInicio": 0,
+  "logoAltura": 110,
+  "textosNoTopo": true,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "arquivo": "work/botuvera-gabiroba/clipe-01.mp4",
+      "duracao": 20.15,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Gabiroba · Botuverá",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

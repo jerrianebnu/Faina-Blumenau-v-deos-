@@ -1,0 +1,83 @@
+{
+  "projeto": "botuvera-gabiroba",
+  "geradoEm": "2026-12-14T00:04:10.332Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "IMG_0508.mov",
+      "duracao": 20.214,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 41.50588700900366,
+      "temAudio": true,
+      "codec": "hevc",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": [
+        6.83,
+        13.58
+      ]
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "IMG_0508.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 6.73,
+      "duracao": 6.73,
+      "nota": 52.4,
+      "metricas": {
+        "nitidez": 0.75,
+        "exposicao": 0.91,
+        "cor": 0.41,
+        "estabilidade": 0,
+        "blur": 3.77,
+        "luma": 108.5,
+        "saturacao": 22.5,
+        "variacao": 27.88
+      }
+    },
+    {
+      "arquivo": "IMG_0508.mov",
+      "cena": 2,
+      "inicio": 7.08,
+      "fim": 13.48,
+      "duracao": 6.4,
+      "nota": 45.8,
+      "metricas": {
+        "nitidez": 0.73,
+        "exposicao": 0.83,
+        "cor": 0.2,
+        "estabilidade": 0,
+        "blur": 3.92,
+        "luma": 100.5,
+        "saturacao": 10.7,
+        "variacao": 26
+      }
+    },
+    {
+      "arquivo": "IMG_0508.mov",
+      "cena": 3,
+      "inicio": 13.83,
+      "fim": 20.11,
+      "duracao": 6.28,
+      "nota": 44.9,
+      "metricas": {
+        "nitidez": 0.54,
+        "exposicao": 0.9,
+        "cor": 0.4,
+        "estabilidade": 0,
+        "blur": 5.23,
+        "luma": 107.8,
+        "saturacao": 22.2,
+        "variacao": 39.27
+      }
+    }
+  ]
+}

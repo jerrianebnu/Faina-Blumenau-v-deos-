@@ -1,0 +1,18 @@
+{
+  "alvo": 21.5,
+  "total": 20.15,
+  "clipes": [
+    {
+      "arquivo": "work/botuvera-gabiroba/clipe-01.mp4",
+      "duracao": 20.15,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_0508.mov",
+        "inicio": 0,
+        "fim": 20.15,
+        "nota": null
+      }
+    }
+  ]
+}
