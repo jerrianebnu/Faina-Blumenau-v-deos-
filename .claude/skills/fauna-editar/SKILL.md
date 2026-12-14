@@ -132,3 +132,12 @@ Edite `projetos/<slug>/projeto.json` e rode só as etapas necessárias:
 `npm run preparar -- <slug>` (cortes), `npm run montar -- <slug>` e `npm run renderizar -- <slug>`.
 Textos/tempos finais ficam em `projetos/<slug>/plano.json` (pode editar e rodar só `renderizar`).
 Identidade visual: `src/brand/theme.ts`.
+
+## Descrição do post (legenda)
+
+- Sempre dentro de bloco de código (caixinha de copiar). Cada parágrafo numa ÚNICA linha (sem quebras no meio
+  da frase); parágrafos separados por uma linha em branco.
+- Concisa: uma curiosidade só, sobre o caso (ex.: se é jovem, fale dos jovens). Nada de inventar diagnóstico.
+- Figurinhas no início dos parágrafos (🐦 🩺 💚 ✨ 🌙 🙏). Final: `📍 Bairro, Cidade` e `📸 @autor`.
+- Agradecimentos (quando houver): `🙏 Agradecimentos:` — primeiro o Programa de Resgate de Fauna Silvestre
+  da SEMMAS (@prefeiturabnu), depois a equipe do @saasblu do @hev.furb com os @ da equipe.
