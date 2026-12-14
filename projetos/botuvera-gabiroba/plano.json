@@ -4,6 +4,7 @@
   "mancheteInicio": 0,
   "logoAltura": 110,
   "textosNoTopo": true,
+  "mancheteFonte": 38,
   "logo": "brand/logo.png",
   "clipes": [
     {

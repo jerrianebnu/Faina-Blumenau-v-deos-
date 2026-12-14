@@ -22,5 +22,6 @@
     }
   ],
   "textosNoTopo": true,
-  "logoAltura": 110
+  "logoAltura": 110,
+  "mancheteFonte": 38
 }

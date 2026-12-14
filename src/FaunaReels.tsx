@@ -135,7 +135,7 @@ export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
       {props.manchete || props.logo
         ? janelasPos.map(([a, b, topo], i) => (
             <Sequence key={i} name={`Logo + manchete ${i + 1}`} from={a} durationInFrames={Math.max(1, b - a)}>
-              <MancheteFaixas texto={props.manchete} logo={props.logo} logoAltura={props.logoAltura} noTopo={topo} />
+              <MancheteFaixas texto={props.manchete} logo={props.logo} logoAltura={props.logoAltura} noTopo={topo} fonte={props.mancheteFonte} />
             </Sequence>
           ))
         : null}
