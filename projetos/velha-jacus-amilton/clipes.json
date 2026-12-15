@@ -1,0 +1,42 @@
+{
+  "alvo": 22.5,
+  "total": 26,
+  "clipes": [
+    {
+      "arquivo": "work/velha-jacus-amilton/clipe-01.mp4",
+      "duracao": 8.5,
+      "zoom": "entrar",
+      "enquadramento": "desfocado",
+      "origem": {
+        "arquivo": "antes.mp4",
+        "inicio": 0,
+        "fim": 8.5,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/velha-jacus-amilton/clipe-02.mp4",
+      "duracao": 8.5,
+      "zoom": "sair",
+      "enquadramento": "desfocado",
+      "origem": {
+        "arquivo": "agora.mp4",
+        "inicio": 0,
+        "fim": 8.5,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/velha-jacus-amilton/clipe-03.mp4",
+      "duracao": 9,
+      "zoom": "entrar",
+      "enquadramento": "desfocado",
+      "origem": {
+        "arquivo": "antes-agora.mp4",
+        "inicio": 0,
+        "fim": 9,
+        "nota": null
+      }
+    }
+  ]
+}

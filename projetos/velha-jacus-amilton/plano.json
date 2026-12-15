@@ -1,0 +1,58 @@
+{
+  "estilo": "fauna",
+  "manchete": "Velha: no quintal do Amilton, os filhotes de jacu cresceram e já são jovens",
+  "mancheteInicio": 0,
+  "logoAltura": 100,
+  "transicao": 1.5,
+  "mancheteFonte": 40,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/velha-jacus-amilton/clipe-01.mp4",
+      "duracao": 8.5,
+      "zoom": "entrar",
+      "zoomOrigem": "35% 62%",
+      "zoomIntensidade": 0.1,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/velha-jacus-amilton/clipe-02.mp4",
+      "duracao": 8.5,
+      "zoom": "entrar",
+      "zoomOrigem": "50% 52%",
+      "zoomIntensidade": 0.1,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/velha-jacus-amilton/clipe-03.mp4",
+      "duracao": 9,
+      "zoom": "entrar",
+      "zoomOrigem": "50% 50%",
+      "zoomIntensidade": 0.06,
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Velha · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.55,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

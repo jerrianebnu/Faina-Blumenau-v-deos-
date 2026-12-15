@@ -1,0 +1,50 @@
+{
+  "estilo": "fauna",
+  "manchete": "Velha: no quintal do Amilton, os filhotes de jacu cresceram e já são jovens",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "local": "Velha · Blumenau",
+  "narracao": {
+    "modo": "nenhuma"
+  },
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.55,
+  "transicao": 1.5,
+  "enquadramento": "desfocado",
+  "estabilizar": false,
+  "cor": "natural",
+  "cenas": [
+    {
+      "arquivo": "antes.mp4",
+      "inicio": 0,
+      "fim": 8.5,
+      "volume": 0,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.1,
+      "zoomOrigem": "35% 62%"
+    },
+    {
+      "arquivo": "agora.mp4",
+      "inicio": 0,
+      "fim": 8.5,
+      "volume": 0,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.1,
+      "zoomOrigem": "50% 52%"
+    },
+    {
+      "arquivo": "antes-agora.mp4",
+      "inicio": 0,
+      "fim": 9.0,
+      "volume": 0,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.06,
+      "zoomOrigem": "50% 50%"
+    }
+  ],
+  "logoAltura": 100,
+  "mancheteFonte": 40
+}
