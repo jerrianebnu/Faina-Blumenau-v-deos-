@@ -1,0 +1,54 @@
+{
+  "alvo": 22,
+  "total": 28,
+  "clipes": [
+    {
+      "arquivo": "work/itoupava-seca-porco-espinho/clipe-01.mp4",
+      "duracao": 7,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto-1.mp4",
+        "inicio": 0,
+        "fim": 7,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/itoupava-seca-porco-espinho/clipe-02.mp4",
+      "duracao": 7,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto-2.mp4",
+        "inicio": 0,
+        "fim": 7,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/itoupava-seca-porco-espinho/clipe-03.mp4",
+      "duracao": 7,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto-3.mp4",
+        "inicio": 0,
+        "fim": 7,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/itoupava-seca-porco-espinho/clipe-04.mp4",
+      "duracao": 7,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto-4.mp4",
+        "inicio": 0,
+        "fim": 7,
+        "nota": null
+      }
+    }
+  ]
+}

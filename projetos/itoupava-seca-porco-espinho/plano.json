@@ -1,0 +1,68 @@
+{
+  "estilo": "fauna",
+  "manchete": "Itoupava Seca: o porco-espinho não lança espinhos, eles só se soltam ao toque",
+  "mancheteInicio": 0,
+  "logoAltura": 110,
+  "transicao": 1.3,
+  "mancheteFonte": 40,
+  "vinhetaDeslocamento": 130,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/itoupava-seca-porco-espinho/clipe-01.mp4",
+      "duracao": 7,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "55% 50%",
+      "zoomIntensidade": 0.14,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/itoupava-seca-porco-espinho/clipe-02.mp4",
+      "duracao": 7,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "52% 42%",
+      "zoomIntensidade": 0.14,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/itoupava-seca-porco-espinho/clipe-03.mp4",
+      "duracao": 7,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "47% 38%",
+      "zoomIntensidade": 0.18,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/itoupava-seca-porco-espinho/clipe-04.mp4",
+      "duracao": 7,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "40% 54%",
+      "zoomIntensidade": 0.18,
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Itoupava Seca · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.55,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

@@ -1,0 +1,137 @@
+{
+  "projeto": "itoupava-seca-porco-espinho",
+  "geradoEm": "2026-12-16T23:34:39.262Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "foto-1.mp4",
+      "duracao": 7.5,
+      "largura": 1446,
+      "altura": 2576,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "foto-2.mp4",
+      "duracao": 7.5,
+      "largura": 1446,
+      "altura": 2576,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "foto-3.mp4",
+      "duracao": 7.5,
+      "largura": 1446,
+      "altura": 2576,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "foto-4.mp4",
+      "duracao": 7.5,
+      "largura": 1446,
+      "altura": 2576,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "foto-2.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 7.4,
+      "duracao": 7.4,
+      "nota": 74.1,
+      "metricas": {
+        "nitidez": 0.8,
+        "exposicao": 0.98,
+        "cor": 0.08,
+        "estabilidade": 1,
+        "blur": 3.43,
+        "luma": 116.1,
+        "saturacao": 4.5,
+        "variacao": 0
+      }
+    },
+    {
+      "arquivo": "foto-3.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 7.4,
+      "duracao": 7.4,
+      "nota": 71.5,
+      "metricas": {
+        "nitidez": 0.86,
+        "exposicao": 0.95,
+        "cor": 0.07,
+        "estabilidade": 0.84,
+        "blur": 3.01,
+        "luma": 113.5,
+        "saturacao": 4.1,
+        "variacao": 3.58
+      }
+    },
+    {
+      "arquivo": "foto-4.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 7.4,
+      "duracao": 7.4,
+      "nota": 70.6,
+      "metricas": {
+        "nitidez": 0.74,
+        "exposicao": 0.89,
+        "cor": 0.1,
+        "estabilidade": 1,
+        "blur": 3.84,
+        "luma": 107.1,
+        "saturacao": 5.4,
+        "variacao": 0
+      }
+    },
+    {
+      "arquivo": "foto-1.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 7.4,
+      "duracao": 7.4,
+      "nota": 69.2,
+      "metricas": {
+        "nitidez": 0.78,
+        "exposicao": 0.95,
+        "cor": 0.1,
+        "estabilidade": 0.83,
+        "blur": 3.55,
+        "luma": 113.2,
+        "saturacao": 5.6,
+        "variacao": 3.65
+      }
+    }
+  ]
+}
