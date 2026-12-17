@@ -1,0 +1,89 @@
+{
+  "estilo": "fauna",
+  "manchete": "Itoupavazinha: esse filhote vai virar uma ave muito conhecida. Você sabe qual?",
+  "mancheteInicio": 0,
+  "logoAltura": 110,
+  "textosNoTopo": true,
+  "mancheteFonte": 42,
+  "textosNoTopoAte": 8.5,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/itoupavazinha-quero-quero/clipe-01.mp4",
+      "duracao": 18,
+      "zoom": "nenhum",
+      "zoomPontos": [
+        [
+          0,
+          1,
+          50,
+          50
+        ],
+        [
+          0.6,
+          1,
+          60,
+          72
+        ],
+        [
+          5,
+          1.7,
+          60,
+          72
+        ],
+        [
+          7.5,
+          1.7,
+          60,
+          72
+        ],
+        [
+          11,
+          1.6,
+          40,
+          12
+        ],
+        [
+          13,
+          1.6,
+          40,
+          12
+        ],
+        [
+          16,
+          1.5,
+          45,
+          0
+        ],
+        [
+          18,
+          1.5,
+          45,
+          0
+        ]
+      ],
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Itoupavazinha · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.55,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

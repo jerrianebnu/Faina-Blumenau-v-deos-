@@ -1,0 +1,18 @@
+{
+  "alvo": 22,
+  "total": 18,
+  "clipes": [
+    {
+      "arquivo": "work/itoupavazinha-quero-quero/clipe-01.mp4",
+      "duracao": 18,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto.mp4",
+        "inicio": 0,
+        "fim": 18,
+        "nota": null
+      }
+    }
+  ]
+}

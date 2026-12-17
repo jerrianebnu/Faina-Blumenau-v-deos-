@@ -1,0 +1,98 @@
+{
+  "projeto": "itoupavazinha-quero-quero",
+  "geradoEm": "2026-12-17T00:29:09.459Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "foto.mp4",
+      "duracao": 18,
+      "largura": 1320,
+      "altura": 1980,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "foto.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.47,
+      "duracao": 4.47,
+      "nota": 71,
+      "metricas": {
+        "nitidez": 0.63,
+        "exposicao": 0.9,
+        "cor": 0.29,
+        "estabilidade": 1,
+        "blur": 4.57,
+        "luma": 108.1,
+        "saturacao": 16.1,
+        "variacao": 0
+      }
+    },
+    {
+      "arquivo": "foto.mp4",
+      "cena": 1,
+      "inicio": 4.47,
+      "fim": 8.95,
+      "duracao": 4.47,
+      "nota": 70.6,
+      "metricas": {
+        "nitidez": 0.63,
+        "exposicao": 0.9,
+        "cor": 0.29,
+        "estabilidade": 0.98,
+        "blur": 4.57,
+        "luma": 108.1,
+        "saturacao": 16.1,
+        "variacao": 0.34
+      }
+    },
+    {
+      "arquivo": "foto.mp4",
+      "cena": 1,
+      "inicio": 13.42,
+      "fim": 17.9,
+      "duracao": 4.47,
+      "nota": 66.4,
+      "metricas": {
+        "nitidez": 0.63,
+        "exposicao": 0.9,
+        "cor": 0.29,
+        "estabilidade": 0.81,
+        "blur": 4.57,
+        "luma": 108.1,
+        "saturacao": 16.1,
+        "variacao": 4.1
+      }
+    },
+    {
+      "arquivo": "foto.mp4",
+      "cena": 1,
+      "inicio": 8.95,
+      "fim": 13.42,
+      "duracao": 4.47,
+      "nota": 65.7,
+      "metricas": {
+        "nitidez": 0.63,
+        "exposicao": 0.9,
+        "cor": 0.29,
+        "estabilidade": 0.79,
+        "blur": 4.57,
+        "luma": 108.1,
+        "saturacao": 16.1,
+        "variacao": 4.72
+      }
+    }
+  ]
+}
