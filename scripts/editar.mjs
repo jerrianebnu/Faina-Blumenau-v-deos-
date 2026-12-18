@@ -89,7 +89,15 @@ export const projetoDoPedido = (campos) => {
     trilha: ehSim(campo(c, 'trilha', 'musica')) ? 'brand/trilha-ambiente.m4a' : '',
     enquadramento: enq.startsWith('inteir') ? 'inteiro' : enq.startsWith('cort') ? 'cortar' : enq.startsWith('desf') ? 'desfocado' : 'auto',
     estabilizar: !ehNao(campo(c, 'estabilizar', 'estabilizacao') ?? 'sim'),
-    cor: semAcento(campo(c, 'cor') ?? 'natural').startsWith('doc') ? 'documentario' : 'natural',
+    // Padrão: tom de documentário (quente-sutil). "Cor: natural" desliga; "Cor: quente" aplica o completo.
+    cor: (() => {
+      const v = semAcento(campo(c, 'cor') ?? 'quente-sutil');
+      if (v.startsWith('nat') || v.startsWith('orig')) return 'natural';
+      if (v.startsWith('doc')) return 'documentario';
+      if (v.includes('sutil')) return 'quente-sutil';
+      if (v.startsWith('quent')) return 'quente';
+      return 'quente-sutil';
+    })(),
     duracaoAlvo: Number((campo(c, 'duracao') ?? '0').replace(/\D/g, '')) || 0,
     credito: campo(c, 'credito final', 'credito', 'creditos') ?? 'Imagens: Fauna de Blumenau',
     assinatura: campo(c, 'assinatura', 'perfil') ?? '',

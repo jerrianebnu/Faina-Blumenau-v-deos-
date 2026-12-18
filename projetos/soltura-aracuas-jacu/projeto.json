@@ -15,13 +15,13 @@
   "trilha": "",
   "enquadramento": "auto",
   "estabilizar": true,
-  "cor": "natural",
   "cenas": [
     {
       "arquivo": "IMG_0959.mov",
       "inicio": 0.0,
       "fim": 10.8,
-      "volume": 0
+      "volume": 0,
+      "cor": "quente"
     },
     {
       "arquivo": "IMG_0961.mov",

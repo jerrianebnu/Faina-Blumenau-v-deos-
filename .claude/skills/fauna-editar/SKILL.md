@@ -11,9 +11,11 @@ As características reais dos animais devem ser preservadas integralmente:
 
 - NUNCA usar IA generativa, *upscaling* por IA, interpolação de quadros, remoção/adição de objetos,
   troca de fundo, "beautify", ou qualquer efeito que crie pixels que não foram filmados.
-- Presets de cor (só quando pedidos): `"cor": "quente"` (tom dourado estilo Secom, para entrevistas/pessoas)
+- COR PADRÃO (pedido do usuário): tom de documentário SEMPRE. Animais → "quente-sutil" (padrão automático);
+  cenas com PESSOAS (selfie, entrevista, equipe) → marque `"cor": "quente"` na cena. Só use "natural" se pedirem.
+- Presets de cor: `"cor": "quente"` (tom dourado estilo Secom, para entrevistas/pessoas)
   e `"cor": "quente-sutil"` (leve, para animais, preserva a coloração das espécies).
-- Cores originais por padrão (`"cor": "natural"`). Não aplicar `documentario` sem pedido explícito.
+- Não aplicar efeitos além dos presets de cor acima.
 - Velocidade real por padrão. Câmera lenta (`"permitirCameraLenta": true`) só se o usuário pedir.
 - Nada de granulação, tom de cor ou filtros sobre o animal — só nas cartelas da marca.
 - Enquadramento `auto`: vídeo horizontal aparece inteiro (sem cortar o animal). Só use `cortar`

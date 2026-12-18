@@ -19,7 +19,8 @@ const TONEMAP = 'zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap
 
 /**
  * INTEGRIDADE DAS IMAGENS
- * Por padrão ("cor": "natural") nenhuma cor, textura ou forma do animal é alterada:
+ * PADRÃO ATUAL: tom de documentário "quente-sutil" (leve, preserva as cores das espécies);
+ * cenas com pessoas usam "quente". Com "cor": "natural" nenhuma cor é alterada:
  * sem ajuste de saturação/matiz, sem nitidez artificial, sem IA generativa,
  * sem interpolação de quadros e sem preenchimento inventado.
  * Únicas transformações: corte de tempo, enquadramento (corte/redimensionamento),
@@ -181,6 +182,7 @@ export const preparar = async (slug, {duracao} = {}) => {
       fim: c.fim,
       duracao: +(c.fim - c.inicio).toFixed(2),
       nota: null,
+      cor: c.cor,
     }));
     log(`seleção manual: ${trechosFinais.length} cena(s)`);
   }
@@ -198,7 +200,9 @@ export const preparar = async (slug, {duracao} = {}) => {
       destino: path.join(dirSaida, nome),
       modo: resolverEnquadramento(projeto.enquadramento, info[t.arquivo]),
       estabilizar: projeto.estabilizar !== false,
-      cor: projeto.cor ?? 'natural',
+      // Padrão Fauna de Blumenau: tom de documentário. Animais → "quente-sutil"; cenas com pessoas
+      // marcadas com "cor": "quente" na cena. "cor": "natural" no projeto/cena desliga.
+      cor: t.cor ?? projeto.cor ?? 'quente-sutil',
       hdr: info[t.arquivo]?.hdr,
       tmp,
     });
