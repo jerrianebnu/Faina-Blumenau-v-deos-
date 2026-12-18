@@ -28,6 +28,27 @@ const TONEMAP = 'zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap
  *
  * "cor": "documentario" é opcional e aplica um tratamento leve no quadro inteiro.
  */
+/**
+ * Preset "quente" (estilo das publicações da Secom/Prefeitura), equivalente ao ajuste do CapCut:
+ * temperatura +12, saturação -8, contraste +8, realces -20, sombras +12, nitidez +10, desvanecer +5, vinheta +5.
+ * Indicado para ENTREVISTAS e cenas com pessoas.
+ */
+const GRADE_QUENTE =
+  'colorbalance=rs=0.06:gs=0.01:bs=-0.08:rm=0.07:gm=0.02:bm=-0.08:rh=0.04:bh=-0.06,' +
+  'eq=contrast=1.06:saturation=0.94,' +
+  "curves=master='0/0.03 0.25/0.28 0.5/0.52 0.8/0.77 1/0.94'," +
+  'unsharp=5:5:0.35:5:5:0,' +
+  'vignette=angle=PI/6';
+
+/**
+ * Preset "quente-sutil" para ANIMAIS: só um leve aquecimento e realces suaves, sem reduzir a saturação,
+ * para preservar a coloração natural e as marcas de identificação das espécies.
+ */
+const GRADE_QUENTE_SUTIL =
+  'colorbalance=rs=0.015:bs=-0.02:rm=0.015:bm=-0.02:rh=0.01:bh=-0.015,' +
+  'eq=contrast=1.03,' +
+  "curves=master='0/0.015 0.5/0.51 0.85/0.83 1/0.97'";
+
 const GRADE_DOCUMENTARIO =
   'eq=contrast=1.04:saturation=1.05,' +
   "curves=master='0/0.01 0.25/0.235 0.75/0.765 1/0.99'";
@@ -98,7 +119,14 @@ const prepararTrecho = async ({origem, trecho, destino, modo, estabilizar, cor, 
   }
 
   // Passo 3 — enquadramento 9:16, (opcional) tratamento leve, fades de áudio e codificação final.
-  const grade = cor === 'documentario' ? GRADE_DOCUMENTARIO + ',' : '';
+  const grade =
+    cor === 'documentario'
+      ? GRADE_DOCUMENTARIO + ','
+      : cor === 'quente'
+        ? GRADE_QUENTE + ','
+        : cor === 'quente-sutil'
+          ? GRADE_QUENTE_SUTIL + ','
+          : '';
   await ffmpeg([
     '-i', inter,
     '-filter_complex', `[0:v]${estab}${grade}${reenquadrar(modo)},setsar=1,format=yuv420p[v]`,
