@@ -1,0 +1,42 @@
+{
+  "alvo": 22.5,
+  "total": 62.89999999999999,
+  "clipes": [
+    {
+      "arquivo": "work/itoupavazinha-video/clipe-01.mp4",
+      "duracao": 17.4,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v3.mov",
+        "inicio": 0,
+        "fim": 17.4,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/itoupavazinha-video/clipe-02.mp4",
+      "duracao": 18.7,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v2.mov",
+        "inicio": 0,
+        "fim": 18.7,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/itoupavazinha-video/clipe-03.mp4",
+      "duracao": 26.8,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v1.mov",
+        "inicio": 14,
+        "fim": 40.8,
+        "nota": null
+      }
+    }
+  ]
+}

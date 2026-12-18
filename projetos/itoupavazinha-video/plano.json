@@ -1,0 +1,48 @@
+{
+  "estilo": "fauna",
+  "manchete": "Itoupavazinha: enroscado na rede elétrica, bem-te-vi ganha uma segunda chance",
+  "mancheteInicio": 0,
+  "fundoClaro": true,
+  "transicao": 0.8,
+  "logo": "brand/originais/fauna-de-blumenau-verde.png",
+  "clipes": [
+    {
+      "arquivo": "work/itoupavazinha-video/clipe-01.mp4",
+      "duracao": 17.4,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/itoupavazinha-video/clipe-02.mp4",
+      "duracao": 18.7,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/itoupavazinha-video/clipe-03.mp4",
+      "duracao": 26.8,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Itoupavazinha · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

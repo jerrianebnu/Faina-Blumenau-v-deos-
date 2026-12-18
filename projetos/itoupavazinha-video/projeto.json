@@ -1,0 +1,36 @@
+{
+  "estilo": "fauna",
+  "manchete": "Itoupavazinha: enroscado na rede elétrica, bem-te-vi ganha uma segunda chance",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "local": "Itoupavazinha · Blumenau",
+  "narracao": {
+    "modo": "nenhuma"
+  },
+  "trilha": "",
+  "transicao": 0.8,
+  "fundoClaro": true,
+  "enquadramento": "auto",
+  "estabilizar": true,
+  "cor": "natural",
+  "cenas": [
+    {
+      "arquivo": "v3.mov",
+      "inicio": 0.0,
+      "fim": 17.4
+    },
+    {
+      "arquivo": "v2.mov",
+      "inicio": 0.0,
+      "fim": 18.7
+    },
+    {
+      "arquivo": "v1.mov",
+      "inicio": 14.0,
+      "fim": 40.8
+    }
+  ]
+}
