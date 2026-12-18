@@ -1,0 +1,42 @@
+{
+  "estilo": "fauna",
+  "manchete": "Centro: gambá na lixeira é sinal de alimento fácil, feche bem o lixo",
+  "mancheteInicio": 0,
+  "transicao": 1,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "arquivo": "work/centro-blumenau/clipe-01.mp4",
+      "duracao": 13.65,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/centro-blumenau/clipe-02.mp4",
+      "duracao": 8.5,
+      "zoom": "nenhum",
+      "velocidade": 0.5
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Centro · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

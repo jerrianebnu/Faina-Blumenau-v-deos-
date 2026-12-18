@@ -1,0 +1,30 @@
+{
+  "alvo": 22.5,
+  "total": 22.15,
+  "clipes": [
+    {
+      "arquivo": "work/centro-blumenau/clipe-01.mp4",
+      "duracao": 13.65,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video-borrado.mp4",
+        "inicio": 0,
+        "fim": 13.65,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/centro-blumenau/clipe-02.mp4",
+      "duracao": 8.5,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video-borrado.mp4",
+        "inicio": 2.5,
+        "fim": 11,
+        "nota": null
+      }
+    }
+  ]
+}
