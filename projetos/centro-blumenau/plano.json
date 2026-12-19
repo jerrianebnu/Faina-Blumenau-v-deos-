@@ -7,14 +7,20 @@
   "clipes": [
     {
       "arquivo": "work/centro-blumenau/clipe-01.mp4",
+      "duracao": 11.1,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/centro-blumenau/clipe-02.mp4",
       "duracao": 13.65,
       "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
-      "arquivo": "work/centro-blumenau/clipe-02.mp4",
-      "duracao": 8.5,
+      "arquivo": "work/centro-blumenau/clipe-03.mp4",
+      "duracao": 5,
       "zoom": "nenhum",
       "velocidade": 0.5
     }
