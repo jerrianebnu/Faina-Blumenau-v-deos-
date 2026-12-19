@@ -60,6 +60,16 @@ const GRADE_DOCUMENTAL =
   "curves=master='0/0.025 0.25/0.265 0.5/0.515 0.8/0.785 1/0.95'," +
   'vignette=angle=PI/7';
 
+/**
+ * Preset "cinema" (referência: vídeos da Prefeitura de Blumenau/Secom): sombras frias (azul-esverdeado),
+ * realces quentes, saturação contida, preto levemente aberto e vinheta — visual de documentário de TV.
+ */
+const GRADE_CINEMA =
+  'colorbalance=rs=-0.06:bs=0.07:rm=0.03:bm=-0.03:rh=0.07:gh=0.02:bh=-0.07,' +
+  'eq=contrast=1.08:saturation=0.85,' +
+  "curves=master='0/0.06 0.25/0.24 0.5/0.5 0.75/0.77 1/0.94'," +
+  'vignette=angle=PI/6';
+
 const GRADE_DOCUMENTARIO =
   'eq=contrast=1.04:saturation=1.05,' +
   "curves=master='0/0.01 0.25/0.235 0.75/0.765 1/0.99'";
@@ -135,7 +145,9 @@ const prepararTrecho = async ({origem, trecho, destino, modo, estabilizar, cor, 
       ? GRADE_DOCUMENTARIO + ','
       : cor === 'quente'
         ? GRADE_QUENTE + ','
-        : cor === 'documental'
+        : cor === 'cinema'
+          ? GRADE_CINEMA + ','
+          : cor === 'documental'
           ? GRADE_DOCUMENTAL + ','
           : cor === 'quente-sutil'
           ? GRADE_QUENTE_SUTIL + ','
