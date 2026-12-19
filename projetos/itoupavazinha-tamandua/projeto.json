@@ -1,0 +1,26 @@
+{
+  "estilo": "fauna",
+  "manchete": "Itoupavazinha: do pé de laranja ao raio-X, o resgate de um tamanduá ferido",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Itoupavazinha · Blumenau",
+  "narracao": {"modo": "arquivo", "arquivo": "IMG_1489.mp4", "fim": 25.2},
+  "narracaoInicio": 0,
+  "volumeSobVoz": 0.25,
+  "trilha": "",
+  "transicao": 0.8,
+  "mancheteJanelas": [[2.2, 30]],
+  "mancheteFonte": 40,
+  "enquadramento": "auto",
+  "estabilizar": true,
+  "cor": "cinema",
+  "cenas": [
+    {"arquivo": "IMG_1489.mp4", "inicio": 0.0, "fim": 8.0, "volume": 0},
+    {"arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4", "inicio": 24.0, "fim": 36.0},
+    {"arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4", "inicio": 47.0, "fim": 56.0},
+    {"arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4", "inicio": 100.0, "fim": 113.9},
+    {"arquivo": "IMG_1490.mp4", "inicio": 0.0, "fim": 18.0},
+    {"arquivo": "IMG_1492.mov", "inicio": 0.0, "fim": 9.7},
+    {"arquivo": "IMG_1493.mov", "inicio": 3.0, "fim": 15.0},
+    {"arquivo": "IMG_1494.mov", "inicio": 0.0, "fim": 8.0}
+  ]
+}

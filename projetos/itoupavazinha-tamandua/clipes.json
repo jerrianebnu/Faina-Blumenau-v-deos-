@@ -1,0 +1,102 @@
+{
+  "alvo": 30.5,
+  "total": 90.6,
+  "clipes": [
+    {
+      "arquivo": "work/itoupavazinha-tamandua/clipe-01.mp4",
+      "duracao": 8,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_1489.mp4",
+        "inicio": 0,
+        "fim": 8,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/itoupavazinha-tamandua/clipe-02.mp4",
+      "duracao": 12,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+        "inicio": 24,
+        "fim": 36,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/itoupavazinha-tamandua/clipe-03.mp4",
+      "duracao": 9,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+        "inicio": 47,
+        "fim": 56,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/itoupavazinha-tamandua/clipe-04.mp4",
+      "duracao": 13.9,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+        "inicio": 100,
+        "fim": 113.9,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/itoupavazinha-tamandua/clipe-05.mp4",
+      "duracao": 18,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_1490.mp4",
+        "inicio": 0,
+        "fim": 18,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/itoupavazinha-tamandua/clipe-06.mp4",
+      "duracao": 9.7,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_1492.mov",
+        "inicio": 0,
+        "fim": 9.7,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/itoupavazinha-tamandua/clipe-07.mp4",
+      "duracao": 12,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_1493.mov",
+        "inicio": 3,
+        "fim": 15,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/itoupavazinha-tamandua/clipe-08.mp4",
+      "duracao": 8,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_1494.mov",
+        "inicio": 0,
+        "fim": 8,
+        "nota": null
+      }
+    }
+  ]
+}

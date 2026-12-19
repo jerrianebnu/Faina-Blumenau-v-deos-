@@ -1,0 +1,1094 @@
+{
+  "projeto": "itoupavazinha-tamandua",
+  "geradoEm": "2026-12-19T22:42:19.658Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "42f551c7-d65f-4448-9165-4593730a47dd.mp4",
+      "duracao": 10.124411,
+      "largura": 478,
+      "altura": 850,
+      "fps": 29.433810690772688,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "IMG_1489.mp4",
+      "duracao": 25.301667,
+      "largura": 720,
+      "altura": 1280,
+      "fps": 29.99802384559647,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "IMG_1490.mp4",
+      "duracao": 33.775,
+      "largura": 720,
+      "altura": 1280,
+      "fps": 29.99259807549963,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "IMG_1492.mov",
+      "duracao": 9.73,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30.005137866072957,
+      "temAudio": true,
+      "codec": "hevc",
+      "transferencia": "arib-std-b67",
+      "hdr": true,
+      "bits": 10,
+      "cortes": []
+    },
+    {
+      "arquivo": "IMG_1493.mov",
+      "duracao": 24.505,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 29.993878800244847,
+      "temAudio": true,
+      "codec": "hevc",
+      "transferencia": "arib-std-b67",
+      "hdr": true,
+      "bits": 10,
+      "cortes": []
+    },
+    {
+      "arquivo": "IMG_1494.mov",
+      "duracao": 14.301667,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 29.996503903973895,
+      "temAudio": true,
+      "codec": "hevc",
+      "transferencia": "arib-std-b67",
+      "hdr": true,
+      "bits": 10,
+      "cortes": []
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "duracao": 114.065156,
+      "largura": 478,
+      "altura": 850,
+      "fps": 30.009164352849403,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "IMG_1494.mov",
+      "cena": 1,
+      "inicio": 4.73,
+      "fim": 9.47,
+      "duracao": 4.73,
+      "nota": 66.5,
+      "metricas": {
+        "nitidez": 0.57,
+        "exposicao": 0.74,
+        "cor": 0.74,
+        "estabilidade": 0.67,
+        "blur": 4.98,
+        "luma": 92.3,
+        "saturacao": 40.9,
+        "variacao": 7.37
+      }
+    },
+    {
+      "arquivo": "IMG_1494.mov",
+      "cena": 1,
+      "inicio": 9.47,
+      "fim": 14.2,
+      "duracao": 4.73,
+      "nota": 64.1,
+      "metricas": {
+        "nitidez": 0.59,
+        "exposicao": 0.73,
+        "cor": 0.71,
+        "estabilidade": 0.58,
+        "blur": 4.84,
+        "luma": 91.4,
+        "saturacao": 38.9,
+        "variacao": 9.24
+      }
+    },
+    {
+      "arquivo": "IMG_1493.mov",
+      "cena": 1,
+      "inicio": 12.2,
+      "fim": 16.27,
+      "duracao": 4.07,
+      "nota": 61.8,
+      "metricas": {
+        "nitidez": 0.5,
+        "exposicao": 0.71,
+        "cor": 0.92,
+        "estabilidade": 0.47,
+        "blur": 5.49,
+        "luma": 88.6,
+        "saturacao": 50.5,
+        "variacao": 11.64
+      }
+    },
+    {
+      "arquivo": "IMG_1494.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.73,
+      "duracao": 4.73,
+      "nota": 60.3,
+      "metricas": {
+        "nitidez": 0.57,
+        "exposicao": 0.73,
+        "cor": 0.71,
+        "estabilidade": 0.47,
+        "blur": 5.04,
+        "luma": 90.9,
+        "saturacao": 39.3,
+        "variacao": 11.75
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 109.89,
+      "fim": 113.97,
+      "duracao": 4.07,
+      "nota": 53.8,
+      "metricas": {
+        "nitidez": 0.71,
+        "exposicao": 0.93,
+        "cor": 0.15,
+        "estabilidade": 0.3,
+        "blur": 4.06,
+        "luma": 111.4,
+        "saturacao": 8.3,
+        "variacao": 15.46
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 105.82,
+      "fim": 109.89,
+      "duracao": 4.07,
+      "nota": 53.1,
+      "metricas": {
+        "nitidez": 0.69,
+        "exposicao": 0.94,
+        "cor": 0.16,
+        "estabilidade": 0.27,
+        "blur": 4.17,
+        "luma": 112.2,
+        "saturacao": 9,
+        "variacao": 16.02
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 52.91,
+      "fim": 56.98,
+      "duracao": 4.07,
+      "nota": 52.5,
+      "metricas": {
+        "nitidez": 0.73,
+        "exposicao": 0.91,
+        "cor": 0.13,
+        "estabilidade": 0.24,
+        "blur": 3.89,
+        "luma": 109.2,
+        "saturacao": 7.3,
+        "variacao": 16.69
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 36.63,
+      "fim": 40.7,
+      "duracao": 4.07,
+      "nota": 52.1,
+      "metricas": {
+        "nitidez": 0.74,
+        "exposicao": 0.85,
+        "cor": 0.13,
+        "estabilidade": 0.27,
+        "blur": 3.8,
+        "luma": 102.6,
+        "saturacao": 6.9,
+        "variacao": 16.12
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 48.84,
+      "fim": 52.91,
+      "duracao": 4.07,
+      "nota": 51.6,
+      "metricas": {
+        "nitidez": 0.74,
+        "exposicao": 0.91,
+        "cor": 0.14,
+        "estabilidade": 0.19,
+        "blur": 3.83,
+        "luma": 108.6,
+        "saturacao": 7.7,
+        "variacao": 17.74
+      }
+    },
+    {
+      "arquivo": "IMG_1489.mp4",
+      "cena": 1,
+      "inicio": 16.8,
+      "fim": 21,
+      "duracao": 4.2,
+      "nota": 51.5,
+      "metricas": {
+        "nitidez": 0.57,
+        "exposicao": 0.9,
+        "cor": 0.16,
+        "estabilidade": 0.42,
+        "blur": 5.03,
+        "luma": 108,
+        "saturacao": 8.5,
+        "variacao": 12.73
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 40.7,
+      "fim": 44.77,
+      "duracao": 4.07,
+      "nota": 51.4,
+      "metricas": {
+        "nitidez": 0.75,
+        "exposicao": 0.83,
+        "cor": 0.12,
+        "estabilidade": 0.24,
+        "blur": 3.75,
+        "luma": 101.2,
+        "saturacao": 6.8,
+        "variacao": 16.72
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 56.98,
+      "fim": 61.05,
+      "duracao": 4.07,
+      "nota": 50.1,
+      "metricas": {
+        "nitidez": 0.74,
+        "exposicao": 0.89,
+        "cor": 0.13,
+        "estabilidade": 0.15,
+        "blur": 3.79,
+        "luma": 106.7,
+        "saturacao": 7.1,
+        "variacao": 18.64
+      }
+    },
+    {
+      "arquivo": "IMG_1493.mov",
+      "cena": 1,
+      "inicio": 16.27,
+      "fim": 20.34,
+      "duracao": 4.07,
+      "nota": 49.8,
+      "metricas": {
+        "nitidez": 0.62,
+        "exposicao": 0.91,
+        "cor": 0.51,
+        "estabilidade": 0,
+        "blur": 4.68,
+        "luma": 108.6,
+        "saturacao": 27.8,
+        "variacao": 23.73
+      }
+    },
+    {
+      "arquivo": "IMG_1493.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.07,
+      "duracao": 4.07,
+      "nota": 49.4,
+      "metricas": {
+        "nitidez": 0.61,
+        "exposicao": 0.96,
+        "cor": 0.44,
+        "estabilidade": 0,
+        "blur": 4.76,
+        "luma": 114.5,
+        "saturacao": 24.4,
+        "variacao": 22.61
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 28.49,
+      "fim": 32.56,
+      "duracao": 4.07,
+      "nota": 49.4,
+      "metricas": {
+        "nitidez": 0.74,
+        "exposicao": 0.78,
+        "cor": 0.12,
+        "estabilidade": 0.22,
+        "blur": 3.8,
+        "luma": 95.6,
+        "saturacao": 6.6,
+        "variacao": 17.19
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 20.35,
+      "fim": 24.42,
+      "duracao": 4.07,
+      "nota": 49.3,
+      "metricas": {
+        "nitidez": 0.76,
+        "exposicao": 0.84,
+        "cor": 0.13,
+        "estabilidade": 0.13,
+        "blur": 3.7,
+        "luma": 101.7,
+        "saturacao": 7.3,
+        "variacao": 19.07
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 16.28,
+      "fim": 20.35,
+      "duracao": 4.07,
+      "nota": 49.1,
+      "metricas": {
+        "nitidez": 0.76,
+        "exposicao": 0.84,
+        "cor": 0.13,
+        "estabilidade": 0.12,
+        "blur": 3.68,
+        "luma": 102.1,
+        "saturacao": 7.4,
+        "variacao": 19.38
+      }
+    },
+    {
+      "arquivo": "IMG_1493.mov",
+      "cena": 1,
+      "inicio": 20.34,
+      "fim": 24.4,
+      "duracao": 4.07,
+      "nota": 49,
+      "metricas": {
+        "nitidez": 0.63,
+        "exposicao": 0.81,
+        "cor": 0.51,
+        "estabilidade": 0.02,
+        "blur": 4.61,
+        "luma": 99.3,
+        "saturacao": 28,
+        "variacao": 21.47
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 101.75,
+      "fim": 105.82,
+      "duracao": 4.07,
+      "nota": 49,
+      "metricas": {
+        "nitidez": 0.7,
+        "exposicao": 0.95,
+        "cor": 0.16,
+        "estabilidade": 0.08,
+        "blur": 4.07,
+        "luma": 112.9,
+        "saturacao": 9,
+        "variacao": 20.14
+      }
+    },
+    {
+      "arquivo": "IMG_1493.mov",
+      "cena": 1,
+      "inicio": 8.13,
+      "fim": 12.2,
+      "duracao": 4.07,
+      "nota": 48.9,
+      "metricas": {
+        "nitidez": 0.55,
+        "exposicao": 0.78,
+        "cor": 0.71,
+        "estabilidade": 0,
+        "blur": 5.17,
+        "luma": 95.8,
+        "saturacao": 38.9,
+        "variacao": 31.25
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 73.26,
+      "fim": 77.33,
+      "duracao": 4.07,
+      "nota": 48.7,
+      "metricas": {
+        "nitidez": 0.67,
+        "exposicao": 0.91,
+        "cor": 0.09,
+        "estabilidade": 0.21,
+        "blur": 4.31,
+        "luma": 109.1,
+        "saturacao": 5.1,
+        "variacao": 17.47
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 4.07,
+      "fim": 8.14,
+      "duracao": 4.07,
+      "nota": 48.3,
+      "metricas": {
+        "nitidez": 0.71,
+        "exposicao": 0.95,
+        "cor": 0.14,
+        "estabilidade": 0.07,
+        "blur": 4.02,
+        "luma": 112.6,
+        "saturacao": 7.6,
+        "variacao": 20.45
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 32.56,
+      "fim": 36.63,
+      "duracao": 4.07,
+      "nota": 48.1,
+      "metricas": {
+        "nitidez": 0.74,
+        "exposicao": 0.81,
+        "cor": 0.12,
+        "estabilidade": 0.14,
+        "blur": 3.82,
+        "luma": 98.6,
+        "saturacao": 6.8,
+        "variacao": 18.87
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 69.19,
+      "fim": 73.26,
+      "duracao": 4.07,
+      "nota": 48,
+      "metricas": {
+        "nitidez": 0.64,
+        "exposicao": 0.98,
+        "cor": 0.1,
+        "estabilidade": 0.16,
+        "blur": 4.5,
+        "luma": 116.5,
+        "saturacao": 5.3,
+        "variacao": 18.56
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 81.4,
+      "fim": 85.47,
+      "duracao": 4.07,
+      "nota": 46.5,
+      "metricas": {
+        "nitidez": 0.63,
+        "exposicao": 0.92,
+        "cor": 0.1,
+        "estabilidade": 0.17,
+        "blur": 4.62,
+        "luma": 110.4,
+        "saturacao": 5.5,
+        "variacao": 18.35
+      }
+    },
+    {
+      "arquivo": "IMG_1489.mp4",
+      "cena": 1,
+      "inicio": 12.6,
+      "fim": 16.8,
+      "duracao": 4.2,
+      "nota": 46.2,
+      "metricas": {
+        "nitidez": 0.58,
+        "exposicao": 0.9,
+        "cor": 0.16,
+        "estabilidade": 0.19,
+        "blur": 4.94,
+        "luma": 108,
+        "saturacao": 8.7,
+        "variacao": 17.88
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 61.05,
+      "fim": 65.12,
+      "duracao": 4.07,
+      "nota": 45.9,
+      "metricas": {
+        "nitidez": 0.72,
+        "exposicao": 0.86,
+        "cor": 0.12,
+        "estabilidade": 0.04,
+        "blur": 3.93,
+        "luma": 104.4,
+        "saturacao": 6.5,
+        "variacao": 21.16
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 8.14,
+      "fim": 12.21,
+      "duracao": 4.07,
+      "nota": 45.5,
+      "metricas": {
+        "nitidez": 0.68,
+        "exposicao": 0.92,
+        "cor": 0.16,
+        "estabilidade": 0,
+        "blur": 4.24,
+        "luma": 110,
+        "saturacao": 9,
+        "variacao": 24.95
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 89.54,
+      "fim": 93.61,
+      "duracao": 4.07,
+      "nota": 45.4,
+      "metricas": {
+        "nitidez": 0.65,
+        "exposicao": 0.98,
+        "cor": 0.14,
+        "estabilidade": 0,
+        "blur": 4.44,
+        "luma": 119.6,
+        "saturacao": 7.8,
+        "variacao": 23.54
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 93.61,
+      "fim": 97.68,
+      "duracao": 4.07,
+      "nota": 45.2,
+      "metricas": {
+        "nitidez": 0.69,
+        "exposicao": 0.91,
+        "cor": 0.15,
+        "estabilidade": 0,
+        "blur": 4.2,
+        "luma": 108.9,
+        "saturacao": 8.1,
+        "variacao": 22.59
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 24.42,
+      "fim": 28.49,
+      "duracao": 4.07,
+      "nota": 45.1,
+      "metricas": {
+        "nitidez": 0.72,
+        "exposicao": 0.8,
+        "cor": 0.13,
+        "estabilidade": 0.05,
+        "blur": 3.95,
+        "luma": 98.4,
+        "saturacao": 7.1,
+        "variacao": 20.98
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 97.68,
+      "fim": 101.75,
+      "duracao": 4.07,
+      "nota": 45,
+      "metricas": {
+        "nitidez": 0.67,
+        "exposicao": 0.93,
+        "cor": 0.15,
+        "estabilidade": 0,
+        "blur": 4.3,
+        "luma": 110.6,
+        "saturacao": 8.3,
+        "variacao": 23.71
+      }
+    },
+    {
+      "arquivo": "IMG_1493.mov",
+      "cena": 1,
+      "inicio": 4.07,
+      "fim": 8.13,
+      "duracao": 4.07,
+      "nota": 44.5,
+      "metricas": {
+        "nitidez": 0.52,
+        "exposicao": 0.77,
+        "cor": 0.3,
+        "estabilidade": 0.19,
+        "blur": 5.34,
+        "luma": 141.4,
+        "saturacao": 16.7,
+        "variacao": 17.8
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 12.21,
+      "fim": 16.28,
+      "duracao": 4.07,
+      "nota": 44.3,
+      "metricas": {
+        "nitidez": 0.69,
+        "exposicao": 0.85,
+        "cor": 0.15,
+        "estabilidade": 0,
+        "blur": 4.14,
+        "luma": 103,
+        "saturacao": 8.2,
+        "variacao": 25.31
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 44.77,
+      "fim": 48.84,
+      "duracao": 4.07,
+      "nota": 44.3,
+      "metricas": {
+        "nitidez": 0.71,
+        "exposicao": 0.85,
+        "cor": 0.13,
+        "estabilidade": 0,
+        "blur": 4.03,
+        "luma": 102.5,
+        "saturacao": 7,
+        "variacao": 22.65
+      }
+    },
+    {
+      "arquivo": "IMG_1489.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.2,
+      "duracao": 4.2,
+      "nota": 43.7,
+      "metricas": {
+        "nitidez": 0.62,
+        "exposicao": 0.97,
+        "cor": 0.14,
+        "estabilidade": 0,
+        "blur": 4.67,
+        "luma": 114.9,
+        "saturacao": 7.5,
+        "variacao": 25.45
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.07,
+      "duracao": 4.07,
+      "nota": 42.5,
+      "metricas": {
+        "nitidez": 0.61,
+        "exposicao": 0.93,
+        "cor": 0.13,
+        "estabilidade": 0,
+        "blur": 4.75,
+        "luma": 110.9,
+        "saturacao": 7.4,
+        "variacao": 29.64
+      }
+    },
+    {
+      "arquivo": "IMG_1490.mp4",
+      "cena": 1,
+      "inicio": 21.05,
+      "fim": 25.26,
+      "duracao": 4.21,
+      "nota": 42.4,
+      "metricas": {
+        "nitidez": 0.67,
+        "exposicao": 0.85,
+        "cor": 0.1,
+        "estabilidade": 0,
+        "blur": 4.31,
+        "luma": 102.6,
+        "saturacao": 5.5,
+        "variacao": 34.99
+      }
+    },
+    {
+      "arquivo": "IMG_1489.mp4",
+      "cena": 1,
+      "inicio": 4.2,
+      "fim": 8.4,
+      "duracao": 4.2,
+      "nota": 42.1,
+      "metricas": {
+        "nitidez": 0.59,
+        "exposicao": 0.92,
+        "cor": 0.15,
+        "estabilidade": 0,
+        "blur": 4.84,
+        "luma": 109.7,
+        "saturacao": 8,
+        "variacao": 33.44
+      }
+    },
+    {
+      "arquivo": "IMG_1489.mp4",
+      "cena": 1,
+      "inicio": 21,
+      "fim": 25.2,
+      "duracao": 4.2,
+      "nota": 41.9,
+      "metricas": {
+        "nitidez": 0.55,
+        "exposicao": 0.9,
+        "cor": 0.15,
+        "estabilidade": 0.06,
+        "blur": 5.15,
+        "luma": 107.9,
+        "saturacao": 8.4,
+        "variacao": 20.59
+      }
+    },
+    {
+      "arquivo": "IMG_1490.mp4",
+      "cena": 1,
+      "inicio": 25.26,
+      "fim": 29.47,
+      "duracao": 4.21,
+      "nota": 41.6,
+      "metricas": {
+        "nitidez": 0.68,
+        "exposicao": 0.81,
+        "cor": 0.08,
+        "estabilidade": 0,
+        "blur": 4.24,
+        "luma": 99.2,
+        "saturacao": 4.3,
+        "variacao": 39.6
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 65.12,
+      "fim": 69.19,
+      "duracao": 4.07,
+      "nota": 41.6,
+      "metricas": {
+        "nitidez": 0.62,
+        "exposicao": 0.89,
+        "cor": 0.11,
+        "estabilidade": 0,
+        "blur": 4.69,
+        "luma": 107.5,
+        "saturacao": 6,
+        "variacao": 23.54
+      }
+    },
+    {
+      "arquivo": "42f551c7-d65f-4448-9165-4593730a47dd.mp4",
+      "cena": 1,
+      "inicio": 5.01,
+      "fim": 10.02,
+      "duracao": 5.01,
+      "nota": 41.1,
+      "metricas": {
+        "nitidez": 0.55,
+        "exposicao": 0.99,
+        "cor": 0.1,
+        "estabilidade": 0,
+        "blur": 5.15,
+        "luma": 118.7,
+        "saturacao": 5.5,
+        "variacao": 42.73
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 77.33,
+      "fim": 81.4,
+      "duracao": 4.07,
+      "nota": 40.6,
+      "metricas": {
+        "nitidez": 0.58,
+        "exposicao": 0.9,
+        "cor": 0.11,
+        "estabilidade": 0,
+        "blur": 4.92,
+        "luma": 107.9,
+        "saturacao": 6.1,
+        "variacao": 26.7
+      }
+    },
+    {
+      "arquivo": "42f551c7-d65f-4448-9165-4593730a47dd.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 5.01,
+      "duracao": 5.01,
+      "nota": 40.4,
+      "metricas": {
+        "nitidez": 0.55,
+        "exposicao": 0.95,
+        "cor": 0.12,
+        "estabilidade": 0,
+        "blur": 5.18,
+        "luma": 123.2,
+        "saturacao": 6.4,
+        "variacao": 42.25
+      }
+    },
+    {
+      "arquivo": "IMG_1490.mp4",
+      "cena": 1,
+      "inicio": 29.47,
+      "fim": 33.67,
+      "duracao": 4.21,
+      "nota": 40.4,
+      "metricas": {
+        "nitidez": 0.57,
+        "exposicao": 0.94,
+        "cor": 0.09,
+        "estabilidade": 0,
+        "blur": 5.04,
+        "luma": 111.9,
+        "saturacao": 5,
+        "variacao": 36.68
+      }
+    },
+    {
+      "arquivo": "e2295edc-2ff8-4d3c-afb2-ddd81f3a99f5.mp4",
+      "cena": 1,
+      "inicio": 85.47,
+      "fim": 89.54,
+      "duracao": 4.07,
+      "nota": 39.5,
+      "metricas": {
+        "nitidez": 0.55,
+        "exposicao": 0.9,
+        "cor": 0.11,
+        "estabilidade": 0,
+        "blur": 5.15,
+        "luma": 108.3,
+        "saturacao": 6.1,
+        "variacao": 30.62
+      }
+    },
+    {
+      "arquivo": "IMG_1490.mp4",
+      "cena": 1,
+      "inicio": 16.84,
+      "fim": 21.05,
+      "duracao": 4.21,
+      "nota": 38.7,
+      "metricas": {
+        "nitidez": 0.51,
+        "exposicao": 0.96,
+        "cor": 0.09,
+        "estabilidade": 0,
+        "blur": 5.46,
+        "luma": 121.9,
+        "saturacao": 4.9,
+        "variacao": 41.44
+      }
+    },
+    {
+      "arquivo": "IMG_1490.mp4",
+      "cena": 1,
+      "inicio": 12.63,
+      "fim": 16.84,
+      "duracao": 4.21,
+      "nota": 38.3,
+      "metricas": {
+        "nitidez": 0.46,
+        "exposicao": 0.99,
+        "cor": 0.13,
+        "estabilidade": 0,
+        "blur": 5.81,
+        "luma": 116.8,
+        "saturacao": 7.2,
+        "variacao": 31.93
+      }
+    },
+    {
+      "arquivo": "IMG_1489.mp4",
+      "cena": 1,
+      "inicio": 8.4,
+      "fim": 12.6,
+      "duracao": 4.2,
+      "nota": 38.2,
+      "metricas": {
+        "nitidez": 0.5,
+        "exposicao": 0.9,
+        "cor": 0.14,
+        "estabilidade": 0,
+        "blur": 5.51,
+        "luma": 107.8,
+        "saturacao": 7.8,
+        "variacao": 37.4
+      }
+    },
+    {
+      "arquivo": "IMG_1490.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.21,
+      "duracao": 4.21,
+      "nota": 37.1,
+      "metricas": {
+        "nitidez": 0.5,
+        "exposicao": 0.89,
+        "cor": 0.09,
+        "estabilidade": 0,
+        "blur": 5.51,
+        "luma": 106.9,
+        "saturacao": 5.2,
+        "variacao": 35.45
+      }
+    },
+    {
+      "arquivo": "IMG_1490.mp4",
+      "cena": 1,
+      "inicio": 8.42,
+      "fim": 12.63,
+      "duracao": 4.21,
+      "nota": 34.5,
+      "metricas": {
+        "nitidez": 0.36,
+        "exposicao": 0.96,
+        "cor": 0.13,
+        "estabilidade": 0,
+        "blur": 6.47,
+        "luma": 113.9,
+        "saturacao": 7.2,
+        "variacao": 30.79
+      }
+    },
+    {
+      "arquivo": "IMG_1490.mp4",
+      "cena": 1,
+      "inicio": 4.21,
+      "fim": 8.42,
+      "duracao": 4.21,
+      "nota": 29,
+      "metricas": {
+        "nitidez": 0.26,
+        "exposicao": 0.88,
+        "cor": 0.13,
+        "estabilidade": 0,
+        "blur": 7.21,
+        "luma": 105.9,
+        "saturacao": 6.9,
+        "variacao": 32.8
+      }
+    },
+    {
+      "arquivo": "IMG_1492.mov",
+      "cena": 1,
+      "inicio": 4.82,
+      "fim": 9.63,
+      "duracao": 4.82,
+      "nota": 27.3,
+      "metricas": {
+        "nitidez": 0.04,
+        "exposicao": 0.76,
+        "cor": 0.1,
+        "estabilidade": 0.35,
+        "blur": 8.71,
+        "luma": 93.6,
+        "saturacao": 5.4,
+        "variacao": 14.29
+      }
+    },
+    {
+      "arquivo": "IMG_1492.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.82,
+      "duracao": 4.82,
+      "nota": 23.6,
+      "metricas": {
+        "nitidez": 0.08,
+        "exposicao": 0.73,
+        "cor": 0.1,
+        "estabilidade": 0.17,
+        "blur": 8.47,
+        "luma": 91.1,
+        "saturacao": 5.6,
+        "variacao": 18.26
+      }
+    }
+  ]
+}

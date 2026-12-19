@@ -1,0 +1,420 @@
+{
+  "arquivo": "work/itoupavazinha-tamandua/narracao.m4a",
+  "duracao": 25.2,
+  "voz": "gravação",
+  "legendas": [
+    {
+      "text": "Bom",
+      "startMs": 0,
+      "endMs": 310,
+      "timestampMs": 155,
+      "confidence": 0.837045
+    },
+    {
+      "text": " dia",
+      "startMs": 310,
+      "endMs": 640,
+      "timestampMs": 475,
+      "confidence": 0.991017
+    },
+    {
+      "text": " pessoal,",
+      "startMs": 640,
+      "endMs": 1560,
+      "timestampMs": 1100,
+      "confidence": 0.505615
+    },
+    {
+      "text": " estamos",
+      "startMs": 1560,
+      "endMs": 2340,
+      "timestampMs": 1950,
+      "confidence": 0.974027
+    },
+    {
+      "text": " aqui",
+      "startMs": 2340,
+      "endMs": 2820,
+      "timestampMs": 2580,
+      "confidence": 0.983142
+    },
+    {
+      "text": " no",
+      "startMs": 2820,
+      "endMs": 2920,
+      "timestampMs": 2870,
+      "confidence": 0.970661
+    },
+    {
+      "text": " sábado",
+      "startMs": 2920,
+      "endMs": 3950,
+      "timestampMs": 3435,
+      "confidence": 0.990763
+    },
+    {
+      "text": " 19",
+      "startMs": 3950,
+      "endMs": 4160,
+      "timestampMs": 4055,
+      "confidence": 0.684152
+    },
+    {
+      "text": " de",
+      "startMs": 4160,
+      "endMs": 4310,
+      "timestampMs": 4235,
+      "confidence": 0.990705
+    },
+    {
+      "text": " dezembro",
+      "startMs": 4310,
+      "endMs": 4920,
+      "timestampMs": 4615,
+      "confidence": 0.933783
+    },
+    {
+      "text": " de",
+      "startMs": 4920,
+      "endMs": 5100,
+      "timestampMs": 5010,
+      "confidence": 0.923727
+    },
+    {
+      "text": " 2026,",
+      "startMs": 5100,
+      "endMs": 6850,
+      "timestampMs": 5975,
+      "confidence": 0.299964
+    },
+    {
+      "text": " acabamos",
+      "startMs": 6850,
+      "endMs": 7200,
+      "timestampMs": 7025,
+      "confidence": 0.585999
+    },
+    {
+      "text": " de",
+      "startMs": 7200,
+      "endMs": 7260,
+      "timestampMs": 7230,
+      "confidence": 0.965316
+    },
+    {
+      "text": " realizar",
+      "startMs": 7260,
+      "endMs": 7500,
+      "timestampMs": 7380,
+      "confidence": 0.911337
+    },
+    {
+      "text": " mais",
+      "startMs": 7500,
+      "endMs": 7850,
+      "timestampMs": 7675,
+      "confidence": 0.9874
+    },
+    {
+      "text": " um",
+      "startMs": 7850,
+      "endMs": 8020,
+      "timestampMs": 7935,
+      "confidence": 0.988041
+    },
+    {
+      "text": " resgate",
+      "startMs": 8020,
+      "endMs": 8630,
+      "timestampMs": 8325,
+      "confidence": 0.977945
+    },
+    {
+      "text": " de",
+      "startMs": 8630,
+      "endMs": 8900,
+      "timestampMs": 8765,
+      "confidence": 0.930706
+    },
+    {
+      "text": " fauna",
+      "startMs": 8900,
+      "endMs": 9230,
+      "timestampMs": 9065,
+      "confidence": 0.460822
+    },
+    {
+      "text": " silvestre,",
+      "startMs": 9230,
+      "endMs": 10180,
+      "timestampMs": 9705,
+      "confidence": 0.523281
+    },
+    {
+      "text": " agora",
+      "startMs": 10180,
+      "endMs": 10640,
+      "timestampMs": 10410,
+      "confidence": 0.969324
+    },
+    {
+      "text": " de",
+      "startMs": 10640,
+      "endMs": 10850,
+      "timestampMs": 10745,
+      "confidence": 0.522874
+    },
+    {
+      "text": " um",
+      "startMs": 10850,
+      "endMs": 10960,
+      "timestampMs": 10905,
+      "confidence": 0.979727
+    },
+    {
+      "text": " tamanduá.",
+      "startMs": 10960,
+      "endMs": 12400,
+      "timestampMs": 11680,
+      "confidence": 0.401763
+    },
+    {
+      "text": " Ele",
+      "startMs": 12400,
+      "endMs": 12600,
+      "timestampMs": 12500,
+      "confidence": 0.84395
+    },
+    {
+      "text": " apareceu",
+      "startMs": 12600,
+      "endMs": 13140,
+      "timestampMs": 12870,
+      "confidence": 0.954962
+    },
+    {
+      "text": " de",
+      "startMs": 13140,
+      "endMs": 13270,
+      "timestampMs": 13205,
+      "confidence": 0.990733
+    },
+    {
+      "text": " madrugada",
+      "startMs": 13270,
+      "endMs": 13860,
+      "timestampMs": 13565,
+      "confidence": 0.977631
+    },
+    {
+      "text": " aqui",
+      "startMs": 13860,
+      "endMs": 14130,
+      "timestampMs": 13995,
+      "confidence": 0.877842
+    },
+    {
+      "text": " numa",
+      "startMs": 14130,
+      "endMs": 14400,
+      "timestampMs": 14265,
+      "confidence": 0.69838
+    },
+    {
+      "text": " residência,",
+      "startMs": 14400,
+      "endMs": 15280,
+      "timestampMs": 14840,
+      "confidence": 0.548403
+    },
+    {
+      "text": " aí",
+      "startMs": 15280,
+      "endMs": 15540,
+      "timestampMs": 15410,
+      "confidence": 0.297489
+    },
+    {
+      "text": " topava",
+      "startMs": 15540,
+      "endMs": 15890,
+      "timestampMs": 15715,
+      "confidence": 0.838862
+    },
+    {
+      "text": " a",
+      "startMs": 15890,
+      "endMs": 15940,
+      "timestampMs": 15915,
+      "confidence": 0.971832
+    },
+    {
+      "text": " vazinha",
+      "startMs": 15940,
+      "endMs": 16410,
+      "timestampMs": 16175,
+      "confidence": 0.396955
+    },
+    {
+      "text": " e",
+      "startMs": 16410,
+      "endMs": 16470,
+      "timestampMs": 16440,
+      "confidence": 0.536966
+    },
+    {
+      "text": " ele",
+      "startMs": 16470,
+      "endMs": 16670,
+      "timestampMs": 16570,
+      "confidence": 0.918974
+    },
+    {
+      "text": " acabou",
+      "startMs": 16670,
+      "endMs": 17080,
+      "timestampMs": 16875,
+      "confidence": 0.958973
+    },
+    {
+      "text": " sendo",
+      "startMs": 17080,
+      "endMs": 17600,
+      "timestampMs": 17340,
+      "confidence": 0.993348
+    },
+    {
+      "text": " atacado",
+      "startMs": 17600,
+      "endMs": 18040,
+      "timestampMs": 17820,
+      "confidence": 0.947173
+    },
+    {
+      "text": " por",
+      "startMs": 18040,
+      "endMs": 18220,
+      "timestampMs": 18130,
+      "confidence": 0.985252
+    },
+    {
+      "text": " alguns",
+      "startMs": 18220,
+      "endMs": 18580,
+      "timestampMs": 18400,
+      "confidence": 0.995287
+    },
+    {
+      "text": " cachorros,",
+      "startMs": 18580,
+      "endMs": 19440,
+      "timestampMs": 19010,
+      "confidence": 0.798115
+    },
+    {
+      "text": " está",
+      "startMs": 19440,
+      "endMs": 19540,
+      "timestampMs": 19490,
+      "confidence": 0.503935
+    },
+    {
+      "text": " com",
+      "startMs": 19540,
+      "endMs": 19750,
+      "timestampMs": 19645,
+      "confidence": 0.947419
+    },
+    {
+      "text": " ferimento",
+      "startMs": 19750,
+      "endMs": 20340,
+      "timestampMs": 20045,
+      "confidence": 0.991412
+    },
+    {
+      "text": " na",
+      "startMs": 20340,
+      "endMs": 20450,
+      "timestampMs": 20395,
+      "confidence": 0.996048
+    },
+    {
+      "text": " boca",
+      "startMs": 20450,
+      "endMs": 20620,
+      "timestampMs": 20535,
+      "confidence": 0.997579
+    },
+    {
+      "text": " e",
+      "startMs": 20620,
+      "endMs": 20680,
+      "timestampMs": 20650,
+      "confidence": 0.6289
+    },
+    {
+      "text": " estamos",
+      "startMs": 20680,
+      "endMs": 21170,
+      "timestampMs": 20925,
+      "confidence": 0.988681
+    },
+    {
+      "text": " levando",
+      "startMs": 21170,
+      "endMs": 21510,
+      "timestampMs": 21340,
+      "confidence": 0.944551
+    },
+    {
+      "text": " agora",
+      "startMs": 21510,
+      "endMs": 21990,
+      "timestampMs": 21750,
+      "confidence": 0.986224
+    },
+    {
+      "text": " para",
+      "startMs": 21990,
+      "endMs": 22060,
+      "timestampMs": 22025,
+      "confidence": 0.988642
+    },
+    {
+      "text": " o",
+      "startMs": 22060,
+      "endMs": 22120,
+      "timestampMs": 22090,
+      "confidence": 0.963078
+    },
+    {
+      "text": " hospital",
+      "startMs": 22120,
+      "endMs": 22680,
+      "timestampMs": 22400,
+      "confidence": 0.665951
+    },
+    {
+      "text": " veterinário",
+      "startMs": 22680,
+      "endMs": 23400,
+      "timestampMs": 23040,
+      "confidence": 0.964108
+    },
+    {
+      "text": " da",
+      "startMs": 23400,
+      "endMs": 23520,
+      "timestampMs": 23460,
+      "confidence": 0.990137
+    },
+    {
+      "text": " Furby.",
+      "startMs": 23520,
+      "endMs": 23840,
+      "timestampMs": 23680,
+      "confidence": 0.431561
+    }
+  ]
+}
