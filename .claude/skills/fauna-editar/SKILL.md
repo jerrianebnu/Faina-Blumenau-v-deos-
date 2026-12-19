@@ -141,7 +141,9 @@ Identidade visual: `src/brand/theme.ts`.
 
 - Sempre dentro de bloco de código (caixinha de copiar). Cada parágrafo numa ÚNICA linha (sem quebras no meio
   da frase); parágrafos separados por uma linha em branco.
-- Concisa: uma curiosidade só, sobre o caso (ex.: se é jovem, fale dos jovens). Nada de inventar diagnóstico.
-- Figurinhas no início dos parágrafos (🐦 🩺 💚 ✨ 🌙 🙏). Final: `📍 Bairro, Cidade` e `📸 @autor`.
+- Concisa: SÓ 2 informações — o que aconteceu + uma curiosidade ("❓ Você sabia?", sempre com ❓, nunca ✨).
+  Sem dicas extras ("ao avistar fauna…"). Não repita o bairro no texto (já vai no 📍).
+  Se for jovem, fale dos jovens. Nada de inventar diagnóstico.
+- Figurinhas no início dos parágrafos (🐦 🩺 💚 ❓ 🌙 🙏). Final: `📍 Bairro, Cidade` e `📸 @autor`.
 - Agradecimentos (quando houver): `🙏 Agradecimentos:` — primeiro o Programa de Resgate de Fauna Silvestre
   da SEMMAS (@prefeiturabnu), depois a equipe do @saasblu do @hev.furb com os @ da equipe.
