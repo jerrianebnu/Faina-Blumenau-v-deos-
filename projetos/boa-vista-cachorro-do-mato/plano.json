@@ -1,0 +1,45 @@
+{
+  "estilo": "fauna",
+  "manchete": "Boa Vista: eram três na estrada, e um, mais curioso, demorou-se a contemplar os ciclistas",
+  "mancheteInicio": 0,
+  "logoAltura": 110,
+  "transicao": 1,
+  "textosNoTopo": true,
+  "mancheteFonte": 40,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "arquivo": "work/boa-vista-cachorro-do-mato/clipe-01.mp4",
+      "duracao": 12.15,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/boa-vista-cachorro-do-mato/clipe-02.mp4",
+      "duracao": 5.8,
+      "zoom": "nenhum",
+      "velocidade": 0.45
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Boa Vista · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

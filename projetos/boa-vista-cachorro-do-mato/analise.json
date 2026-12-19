@@ -1,0 +1,80 @@
+{
+  "projeto": "boa-vista-cachorro-do-mato",
+  "geradoEm": "2026-12-19T00:44:40.250Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "video.mp4",
+      "duracao": 12.21,
+      "largura": 720,
+      "altura": 1280,
+      "fps": 23.996723996723997,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 8.07,
+      "fim": 12.11,
+      "duracao": 4.04,
+      "nota": 61,
+      "metricas": {
+        "nitidez": 0.71,
+        "exposicao": 0.86,
+        "cor": 0.22,
+        "estabilidade": 0.58,
+        "blur": 4.03,
+        "luma": 103.9,
+        "saturacao": 12.1,
+        "variacao": 9.23
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 4.04,
+      "fim": 8.07,
+      "duracao": 4.04,
+      "nota": 50.2,
+      "metricas": {
+        "nitidez": 0.63,
+        "exposicao": 0.62,
+        "cor": 0.14,
+        "estabilidade": 0.51,
+        "blur": 4.56,
+        "luma": 79.6,
+        "saturacao": 7.8,
+        "variacao": 10.69
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.04,
+      "duracao": 4.04,
+      "nota": 33,
+      "metricas": {
+        "nitidez": 0.46,
+        "exposicao": 0.55,
+        "cor": 0.14,
+        "estabilidade": 0.12,
+        "blur": 5.76,
+        "luma": 73.3,
+        "saturacao": 7.8,
+        "variacao": 19.44
+      }
+    }
+  ]
+}

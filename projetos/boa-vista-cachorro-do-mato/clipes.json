@@ -1,0 +1,30 @@
+{
+  "alvo": 21.5,
+  "total": 17.95,
+  "clipes": [
+    {
+      "arquivo": "work/boa-vista-cachorro-do-mato/clipe-01.mp4",
+      "duracao": 12.15,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 0,
+        "fim": 12.15,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/boa-vista-cachorro-do-mato/clipe-02.mp4",
+      "duracao": 5.8,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 5.8,
+        "fim": 11.6,
+        "nota": null
+      }
+    }
+  ]
+}
