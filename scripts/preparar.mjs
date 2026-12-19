@@ -50,6 +50,16 @@ const GRADE_QUENTE_SUTIL =
   'eq=contrast=1.03,' +
   "curves=master='0/0.015 0.5/0.51 0.85/0.83 1/0.97'";
 
+/**
+ * Preset "documental" (PADRÃO para animais): tom dourado visível de documentário, contraste suave,
+ * sombras abertas e cantos levemente escurecidos — sem reduzir a saturação, preservando as cores da espécie.
+ */
+const GRADE_DOCUMENTAL =
+  'colorbalance=rs=0.04:bs=-0.05:rm=0.045:gm=0.01:bm=-0.05:rh=0.025:bh=-0.04,' +
+  'eq=contrast=1.05,' +
+  "curves=master='0/0.025 0.25/0.265 0.5/0.515 0.8/0.785 1/0.95'," +
+  'vignette=angle=PI/7';
+
 const GRADE_DOCUMENTARIO =
   'eq=contrast=1.04:saturation=1.05,' +
   "curves=master='0/0.01 0.25/0.235 0.75/0.765 1/0.99'";
@@ -125,7 +135,9 @@ const prepararTrecho = async ({origem, trecho, destino, modo, estabilizar, cor, 
       ? GRADE_DOCUMENTARIO + ','
       : cor === 'quente'
         ? GRADE_QUENTE + ','
-        : cor === 'quente-sutil'
+        : cor === 'documental'
+          ? GRADE_DOCUMENTAL + ','
+          : cor === 'quente-sutil'
           ? GRADE_QUENTE_SUTIL + ','
           : '';
   await ffmpeg([
@@ -202,7 +214,7 @@ export const preparar = async (slug, {duracao} = {}) => {
       estabilizar: projeto.estabilizar !== false,
       // Padrão Fauna de Blumenau: tom de documentário. Animais → "quente-sutil"; cenas com pessoas
       // marcadas com "cor": "quente" na cena. "cor": "natural" no projeto/cena desliga.
-      cor: t.cor ?? projeto.cor ?? 'quente-sutil',
+      cor: t.cor ?? projeto.cor ?? 'documental',
       hdr: info[t.arquivo]?.hdr,
       tmp,
     });

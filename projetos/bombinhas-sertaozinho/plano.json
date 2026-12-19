@@ -1,0 +1,60 @@
+{
+  "estilo": "fauna",
+  "manchete": "Sertãozinho: o porco-espinho não lança espinhos, eles só se soltam ao toque",
+  "mancheteInicio": 0,
+  "vinhetaTexto": [
+    "Fauna de",
+    "Bombinhas"
+  ],
+  "rodape": "brand/bombinhas/banner-guia-fauna.png",
+  "transicao": 1,
+  "textosNoTopo": true,
+  "mancheteFonte": 40,
+  "logo": "",
+  "clipes": [
+    {
+      "arquivo": "work/bombinhas-sertaozinho/clipe-01.mp4",
+      "duracao": 9,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/bombinhas-sertaozinho/clipe-02.mp4",
+      "duracao": 7.5,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/bombinhas-sertaozinho/clipe-03.mp4",
+      "duracao": 6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/bombinhas-sertaozinho/clipe-04.mp4",
+      "duracao": 6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Sertãozinho · Bombinhas",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

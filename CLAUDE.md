@@ -9,6 +9,6 @@
   (o download do Chrome do Remotion é bloqueado pela rede). Variável `REMOTION_BROWSER` sobrescreve.
 - Animações só com `useCurrentFrame()`/`interpolate()` (nada de CSS transitions). Textos em PT-BR.
 - Pedido com link(s) + instruções → use a skill `fauna-editar` (`npm run editar -- pedido.txt`).
-- COR PADRÃO: tom de documentário (animais "quente-sutil", pessoas "quente"); ver skill fauna-editar.
+- COR PADRÃO: tom de documentário (animais "documental", pessoas "quente"); ver skill fauna-editar.
 - INTEGRIDADE: nunca gerar/alterar a aparência real dos animais (sem IA generativa, interpolação,
   mudança de cor ou velocidade sem pedido explícito). Detalhes em `.claude/skills/fauna-editar/SKILL.md`.
