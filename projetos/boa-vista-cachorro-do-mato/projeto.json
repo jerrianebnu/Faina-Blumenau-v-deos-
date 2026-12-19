@@ -1,18 +1,34 @@
 {
   "estilo": "fauna",
   "manchete": "Boa Vista: eram três na estrada, e um, mais curioso, demorou-se a contemplar os ciclistas",
-  "extras": {"especie": false, "legendas": false, "local": false},
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
   "local": "Boa Vista · Blumenau",
-  "narracao": {"modo": "nenhuma"},
+  "narracao": {
+    "modo": "nenhuma"
+  },
   "trilha": "",
   "transicao": 1.0,
-  "textosNoTopo": true,
+  "textosNoTopo": false,
   "mancheteFonte": 40,
   "logoAltura": 110,
   "enquadramento": "auto",
   "estabilizar": true,
   "cenas": [
-    {"arquivo": "video.mp4", "inicio": 0.0, "fim": 12.15},
-    {"arquivo": "video.mp4", "inicio": 5.8, "fim": 11.6, "velocidade": 0.45, "volume": 0}
+    {
+      "arquivo": "video.mp4",
+      "inicio": 0.0,
+      "fim": 12.15
+    },
+    {
+      "arquivo": "video.mp4",
+      "inicio": 5.8,
+      "fim": 11.6,
+      "velocidade": 0.45,
+      "volume": 0
+    }
   ]
 }
