@@ -126,7 +126,8 @@ Quando o usuário pedir para começar pela selfie e manter a voz:
   a voz continua sobre as cenas seguintes; corte antes de "vamos acompanhar?" e afins.
   O "fim" deve cair DENTRO da pausa (ache-a com silencedetect + Whisper em trechos curtos);
   fade de saída curto (0,15 s) para não engolir a última sílaba nem deixar o início da próxima palavra.
-- `"mancheteJanelas": [[2.2, <fim da selfie>]]` → manchete + logo só sobre a selfie; solturas limpas.
+- Manchete + logo ficam até a vinheta final (padrão, preferência do usuário). Só use `mancheteJanelas`
+  se ele pedir explicitamente para limitar.
 - O som ambiente das cenas abaixa sob a voz (`"volumeSobVoz": 0.25`) e volta depois.
 - Use o Whisper para achar os tempos das frases e confira o áudio final transcrevendo o MP4.
 

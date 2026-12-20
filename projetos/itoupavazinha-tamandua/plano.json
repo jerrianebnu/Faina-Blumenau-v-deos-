@@ -4,12 +4,6 @@
   "mancheteInicio": 0,
   "transicao": 0.8,
   "mancheteFonte": 40,
-  "mancheteJanelas": [
-    [
-      2.2,
-      30
-    ]
-  ],
   "volumeSobVoz": 0.25,
   "logo": "brand/logo.png",
   "clipes": [

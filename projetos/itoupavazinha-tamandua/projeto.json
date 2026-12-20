@@ -16,12 +16,6 @@
   "volumeSobVoz": 0.25,
   "trilha": "",
   "transicao": 0.8,
-  "mancheteJanelas": [
-    [
-      2.2,
-      30
-    ]
-  ],
   "mancheteFonte": 40,
   "enquadramento": "auto",
   "estabilizar": true,
