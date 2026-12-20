@@ -13,7 +13,7 @@
   "trilha": "",
   "transicao": 1.0,
   "enquadramento": "auto",
-  "estabilizar": true,
+  "estabilizar": false,
   "cor": "cinema",
   "cenas": [
     {

@@ -106,6 +106,8 @@ export const renderizar = async (slug, {rascunho = false, frames} = {}) => {
     renameSync(capa + '.tmp.jpeg', capa);
     log(`✔ ${path.relative(RAIZ, capa)}`);
   }
+  // Apaga a cópia temporária do bundle (copia todo o public/ e enche o disco se acumular).
+  rmSync(serveUrl, {recursive: true, force: true});
   return destino;
 };
 

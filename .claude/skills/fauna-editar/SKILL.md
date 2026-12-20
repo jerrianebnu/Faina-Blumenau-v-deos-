@@ -92,6 +92,8 @@ os momentos com o animal, gravando em `projeto.json`:
   Ache os limites transcrevendo janelas curtas com o Whisper.
 - Links do Drive: arquivo precisa estar como "Qualquer pessoa com o link"; se o download cair numa
   página de login, peça ao usuário para liberar (ou anexar o vídeo no chat).
+- Estabilização amplia a imagem (parece zoom). Se o usuário reclamar de zoom no vídeo, use `"estabilizar": false`
+  para manter o enquadramento original.
 - Zoom em VÍDEO: o usuário NÃO gostou (gambá da Escola Agrícola). Padrão para vídeo = original, sem zoom.
   Zoom vai-e-volta só para FOTO. (`zoomPontos` existe, mas só use se pedirem explicitamente.)
 - PLACAS DE VEÍCULOS (e outros dados pessoais): sempre borrar. Crie `projetos/<p>/placas-clipe-NN.json`
