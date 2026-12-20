@@ -1,0 +1,30 @@
+{
+  "alvo": 22.5,
+  "total": 50.099999999999994,
+  "clipes": [
+    {
+      "arquivo": "work/itoupava-central/clipe-01.mp4",
+      "duracao": 26.7,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_4495.mov",
+        "inicio": 0,
+        "fim": 26.7,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/itoupava-central/clipe-02.mp4",
+      "duracao": 23.4,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_4498.mp4",
+        "inicio": 0,
+        "fim": 23.4,
+        "nota": null
+      }
+    }
+  ]
+}

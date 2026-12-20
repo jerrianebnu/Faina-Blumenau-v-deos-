@@ -1,0 +1,16 @@
+{
+  "estilo": "fauna",
+  "manchete": "Itoupava Central: porco-espinho de passagem, observe de longe e deixe seguir",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Itoupava Central · Blumenau",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "",
+  "transicao": 1.0,
+  "enquadramento": "auto",
+  "estabilizar": true,
+  "cor": "cinema",
+  "cenas": [
+    {"arquivo": "IMG_4495.mov", "inicio": 0.0, "fim": 26.7},
+    {"arquivo": "IMG_4498.mp4", "inicio": 0.0, "fim": 23.4}
+  ]
+}

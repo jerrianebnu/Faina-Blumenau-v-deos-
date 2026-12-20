@@ -125,7 +125,7 @@ const prepararTrecho = async ({origem, trecho, destino, modo, estabilizar, cor, 
   await ffmpeg([
     '-ss', String(trecho.inicio), '-t', String(trecho.duracao), '-i', origem,
     '-vf', `${hdr ? TONEMAP : ''}fps=${FPS},scale='if(gt(iw,ih),min(2160,iw),-2)':'if(gt(iw,ih),-2,min(2160,ih))',setsar=1,format=yuv420p`,
-    '-map', '0:v:0', '-map', '0:a?',
+    '-map', '0:v:0', '-map', '0:a:0?',
     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14',
     '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', inter,
   ]);
@@ -155,7 +155,7 @@ const prepararTrecho = async ({origem, trecho, destino, modo, estabilizar, cor, 
   await ffmpeg([
     '-i', inter,
     '-filter_complex', `[0:v]${estab}${grade}${reenquadrar(modo)},setsar=1,format=yuv420p[v]`,
-    '-map', '[v]', '-map', '0:a?',
+    '-map', '[v]', '-map', '0:a:0?',
     '-af', `afade=t=in:d=0.25,afade=t=out:st=${Math.max(0, trecho.duracao - 0.35)}:d=0.35,loudnorm=I=-23:TP=-2`,
     '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-profile:v', 'high', '-pix_fmt', 'yuv420p',
     '-maxrate', '24M', '-bufsize', '48M', '-g', '30',
