@@ -1,0 +1,30 @@
+{
+  "alvo": 22,
+  "total": 19.7,
+  "clipes": [
+    {
+      "arquivo": "work/centro-quati/clipe-01.mp4",
+      "duracao": 8,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto.mp4",
+        "inicio": 0,
+        "fim": 8,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/centro-quati/clipe-02.mp4",
+      "duracao": 11.7,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video-borrado2.mp4",
+        "inicio": 0,
+        "fim": 11.7,
+        "nota": null
+      }
+    }
+  ]
+}

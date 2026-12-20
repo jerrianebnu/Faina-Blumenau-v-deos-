@@ -1,0 +1,16 @@
+{
+  "estilo": "fauna",
+  "manchete": "Centro: os quatis são curiosos, mas não devem ser alimentados",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Centro · Blumenau",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "",
+  "transicao": 1.0,
+  "enquadramento": "auto",
+  "estabilizar": true,
+  "cor": "cinema",
+  "cenas": [
+    {"arquivo": "foto.mp4", "inicio": 0, "fim": 8.0, "volume": 0, "zoom": "vai-e-volta", "zoomIntensidade": 0.15, "zoomOrigem": "55% 40%"},
+    {"arquivo": "video-borrado2.mp4", "inicio": 0, "fim": 11.7}
+  ]
+}
