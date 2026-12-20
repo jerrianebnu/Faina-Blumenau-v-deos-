@@ -1,0 +1,111 @@
+{
+  "projeto": "lontras",
+  "geradoEm": "2026-12-20T13:25:05.007Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "foto.mp4",
+      "duracao": 8,
+      "largura": 1500,
+      "altura": 2000,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "video.mp4",
+      "duracao": 14.229104,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30.05226889547159,
+      "temAudio": true,
+      "codec": "hevc",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "foto.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 7.9,
+      "duracao": 7.9,
+      "nota": 62.1,
+      "metricas": {
+        "nitidez": 0.65,
+        "exposicao": 0.85,
+        "cor": 0.02,
+        "estabilidade": 0.88,
+        "blur": 4.43,
+        "luma": 132.9,
+        "saturacao": 1,
+        "variacao": 2.7
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.71,
+      "duracao": 4.71,
+      "nota": 53.6,
+      "metricas": {
+        "nitidez": 0.76,
+        "exposicao": 0.98,
+        "cor": 0.25,
+        "estabilidade": 0.09,
+        "blur": 3.67,
+        "luma": 119.5,
+        "saturacao": 13.7,
+        "variacao": 20.04
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 4.71,
+      "fim": 9.42,
+      "duracao": 4.71,
+      "nota": 51.9,
+      "metricas": {
+        "nitidez": 0.52,
+        "exposicao": 0.87,
+        "cor": 0.09,
+        "estabilidade": 0.58,
+        "blur": 5.39,
+        "luma": 130.9,
+        "saturacao": 5,
+        "variacao": 9.16
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 9.42,
+      "fim": 14.13,
+      "duracao": 4.71,
+      "nota": 41.9,
+      "metricas": {
+        "nitidez": 0.48,
+        "exposicao": 0.93,
+        "cor": 0.14,
+        "estabilidade": 0.15,
+        "blur": 5.65,
+        "luma": 125,
+        "saturacao": 7.6,
+        "variacao": 18.63
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "alvo": 22,
+  "total": 22.2,
+  "clipes": [
+    {
+      "arquivo": "work/lontras/clipe-01.mp4",
+      "duracao": 8,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto.mp4",
+        "inicio": 0,
+        "fim": 8,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/lontras/clipe-02.mp4",
+      "duracao": 14.2,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 0,
+        "fim": 14.2,
+        "nota": null
+      }
+    }
+  ]
+}

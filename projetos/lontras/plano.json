@@ -1,0 +1,46 @@
+{
+  "estilo": "fauna",
+  "manchete": "Brusque: duas lontras no Itajaí-Mirim, a natureza pede água limpa",
+  "mancheteInicio": 0,
+  "transicao": 1,
+  "textosNoTopo": true,
+  "textosNoTopoAte": 7.5,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/lontras/clipe-01.mp4",
+      "duracao": 8,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "45% 60%",
+      "zoomIntensidade": 0.25,
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/lontras/clipe-02.mp4",
+      "duracao": 14.2,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Rio Itajaí-Mirim · Brusque",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}
