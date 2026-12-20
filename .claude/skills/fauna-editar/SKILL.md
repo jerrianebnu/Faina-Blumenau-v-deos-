@@ -142,6 +142,8 @@ Identidade visual: `src/brand/theme.ts`.
 
 - Sempre dentro de bloco de código (caixinha de copiar). Cada parágrafo numa ÚNICA linha (sem quebras no meio
   da frase); parágrafos separados por uma linha em branco.
+- NÃO descreva o que o vídeo mostra (o vídeo já mostra). 1ª linha: só o nome da espécie com o científico
+  (ex.: "🦔 Porco-espinho (Coendou spinosus)"), salvo resgates/casos em que o usuário pedir o relato.
 - Concisa: SÓ 2 informações — o que aconteceu + uma curiosidade ("❓ Você sabia?", sempre com ❓, nunca ✨).
   Sem dicas extras ("ao avistar fauna…"). Não repita o bairro no texto (já vai no 📍).
   Se for jovem, fale dos jovens. Nada de inventar diagnóstico.
