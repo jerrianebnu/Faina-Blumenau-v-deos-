@@ -1,0 +1,15 @@
+{
+  "estilo": "fauna",
+  "manchete": "Escola Agrícola: mesmo fora do ninho, os filhotes de bem-te-vi ainda dependem dos pais",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Escola Agrícola · Blumenau",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "",
+  "mancheteFonte": 40,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "cinema",
+  "cenas": [
+    {"arquivo": "video.mp4", "inicio": 0.0, "fim": 22.7}
+  ]
+}

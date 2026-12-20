@@ -1,0 +1,116 @@
+{
+  "projeto": "escola-agricola-2",
+  "geradoEm": "2026-12-20T23:50:16.863Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "video.mp4",
+      "duracao": 22.733333,
+      "largura": 576,
+      "altura": 1024,
+      "fps": 29.95601173020528,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.53,
+      "duracao": 4.53,
+      "nota": 47.6,
+      "metricas": {
+        "nitidez": 0.7,
+        "exposicao": 0.96,
+        "cor": 0.19,
+        "estabilidade": 0,
+        "blur": 4.08,
+        "luma": 122.1,
+        "saturacao": 10.6,
+        "variacao": 23.92
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 9.05,
+      "fim": 13.58,
+      "duracao": 4.53,
+      "nota": 46.4,
+      "metricas": {
+        "nitidez": 0.65,
+        "exposicao": 0.94,
+        "cor": 0.24,
+        "estabilidade": 0,
+        "blur": 4.43,
+        "luma": 124.2,
+        "saturacao": 13.1,
+        "variacao": 25.65
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 18.11,
+      "fim": 22.63,
+      "duracao": 4.53,
+      "nota": 46.3,
+      "metricas": {
+        "nitidez": 0.68,
+        "exposicao": 0.88,
+        "cor": 0.23,
+        "estabilidade": 0,
+        "blur": 4.21,
+        "luma": 129.9,
+        "saturacao": 12.9,
+        "variacao": 24.09
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 13.58,
+      "fim": 18.11,
+      "duracao": 4.53,
+      "nota": 44,
+      "metricas": {
+        "nitidez": 0.62,
+        "exposicao": 0.89,
+        "cor": 0.23,
+        "estabilidade": 0,
+        "blur": 4.68,
+        "luma": 128.7,
+        "saturacao": 12.6,
+        "variacao": 28.55
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 4.53,
+      "fim": 9.05,
+      "duracao": 4.53,
+      "nota": 42.7,
+      "metricas": {
+        "nitidez": 0.57,
+        "exposicao": 0.94,
+        "cor": 0.19,
+        "estabilidade": 0,
+        "blur": 4.98,
+        "luma": 124.2,
+        "saturacao": 10.5,
+        "variacao": 32.09
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "alvo": 22.5,
+  "total": 22.7,
+  "clipes": [
+    {
+      "arquivo": "work/escola-agricola-2/clipe-01.mp4",
+      "duracao": 22.7,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 0,
+        "fim": 22.7,
+        "nota": null
+      }
+    }
+  ]
+}
