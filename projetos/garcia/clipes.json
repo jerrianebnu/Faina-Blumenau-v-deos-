@@ -1,0 +1,42 @@
+{
+  "alvo": 23,
+  "total": 39,
+  "clipes": [
+    {
+      "arquivo": "work/garcia/clipe-01.mp4",
+      "duracao": 12,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 8,
+        "fim": 20,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/garcia/clipe-02.mp4",
+      "duracao": 13,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 25,
+        "fim": 38,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/garcia/clipe-03.mp4",
+      "duracao": 14,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 62,
+        "fim": 76,
+        "nota": null
+      }
+    }
+  ]
+}

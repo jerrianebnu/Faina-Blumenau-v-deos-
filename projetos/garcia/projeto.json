@@ -1,0 +1,18 @@
+{
+  "estilo": "fauna",
+  "manchete": "Garcia: viu um cachorro-do-mato? Observe de longe e segure seus cães",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Garcia · Blumenau",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "",
+  "transicao": 0.8,
+  "mancheteFonte": 40,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "cinema",
+  "cenas": [
+    {"arquivo": "video.mp4", "inicio": 8.0, "fim": 20.0},
+    {"arquivo": "video.mp4", "inicio": 25.0, "fim": 38.0},
+    {"arquivo": "video.mp4", "inicio": 62.0, "fim": 76.0}
+  ]
+}
