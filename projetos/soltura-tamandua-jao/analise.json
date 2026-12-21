@@ -1,6 +1,6 @@
 {
   "projeto": "soltura-tamandua-jao",
-  "geradoEm": "2026-12-21T22:37:13.536Z",
+  "geradoEm": "2026-12-21T23:02:45.280Z",
   "criterios": {
     "limiarCena": 0.3,
     "janela": 4,
@@ -284,6 +284,24 @@
       }
     },
     {
+      "arquivo": "nando.mp4",
+      "cena": 1,
+      "inicio": 16.63,
+      "fim": 20.79,
+      "duracao": 4.16,
+      "nota": 58.2,
+      "metricas": {
+        "nitidez": 0.65,
+        "exposicao": 0.91,
+        "cor": 0.24,
+        "estabilidade": 0.5,
+        "blur": 4.47,
+        "luma": 108.7,
+        "saturacao": 13.4,
+        "variacao": 10.96
+      }
+    },
+    {
       "arquivo": "v11.mov",
       "cena": 1,
       "inicio": 13.55,
@@ -307,16 +325,34 @@
       "inicio": 51.45,
       "fim": 55.6,
       "duracao": 4.15,
-      "nota": 57.2,
+      "nota": 57.5,
       "metricas": {
-        "nitidez": 0.68,
-        "exposicao": 0.95,
-        "cor": 0.45,
-        "estabilidade": 0.22,
-        "blur": 4.22,
-        "luma": 112.7,
-        "saturacao": 24.5,
-        "variacao": 17.21
+        "nitidez": 0.7,
+        "exposicao": 0.85,
+        "cor": 0.33,
+        "estabilidade": 0.39,
+        "blur": 4.13,
+        "luma": 133.1,
+        "saturacao": 18,
+        "variacao": 13.5
+      }
+    },
+    {
+      "arquivo": "nando.mp4",
+      "cena": 1,
+      "inicio": 20.79,
+      "fim": 24.94,
+      "duracao": 4.16,
+      "nota": 57.1,
+      "metricas": {
+        "nitidez": 0.65,
+        "exposicao": 0.92,
+        "cor": 0.25,
+        "estabilidade": 0.45,
+        "blur": 4.47,
+        "luma": 109.9,
+        "saturacao": 13.5,
+        "variacao": 12.15
       }
     },
     {
@@ -325,16 +361,16 @@
       "inicio": 35.27,
       "fim": 41.1,
       "duracao": 5.83,
-      "nota": 56.9,
+      "nota": 57,
       "metricas": {
-        "nitidez": 0.68,
-        "exposicao": 0.96,
-        "cor": 0.45,
-        "estabilidade": 0.2,
-        "blur": 4.23,
-        "luma": 113.7,
-        "saturacao": 24.6,
-        "variacao": 17.66
+        "nitidez": 0.7,
+        "exposicao": 0.84,
+        "cor": 0.33,
+        "estabilidade": 0.37,
+        "blur": 4.13,
+        "luma": 133.8,
+        "saturacao": 18.1,
+        "variacao": 13.89
       }
     },
     {
@@ -371,6 +407,24 @@
         "luma": 109.8,
         "saturacao": 13.5,
         "variacao": 12.83
+      }
+    },
+    {
+      "arquivo": "nando.mp4",
+      "cena": 1,
+      "inicio": 4.16,
+      "fim": 8.31,
+      "duracao": 4.16,
+      "nota": 54.9,
+      "metricas": {
+        "nitidez": 0.65,
+        "exposicao": 0.89,
+        "cor": 0.25,
+        "estabilidade": 0.37,
+        "blur": 4.43,
+        "luma": 106.8,
+        "saturacao": 13.8,
+        "variacao": 13.87
       }
     },
     {
@@ -428,6 +482,24 @@
       }
     },
     {
+      "arquivo": "nando.mp4",
+      "cena": 1,
+      "inicio": 24.94,
+      "fim": 29.1,
+      "duracao": 4.16,
+      "nota": 54.4,
+      "metricas": {
+        "nitidez": 0.64,
+        "exposicao": 0.92,
+        "cor": 0.25,
+        "estabilidade": 0.34,
+        "blur": 4.5,
+        "luma": 109.5,
+        "saturacao": 13.6,
+        "variacao": 14.43
+      }
+    },
+    {
       "arquivo": "v13.mp4",
       "cena": 1,
       "inicio": 8.83,
@@ -461,6 +533,24 @@
         "luma": 132.8,
         "saturacao": 16.8,
         "variacao": 16.25
+      }
+    },
+    {
+      "arquivo": "nando.mp4",
+      "cena": 1,
+      "inicio": 12.47,
+      "fim": 16.63,
+      "duracao": 4.16,
+      "nota": 53.9,
+      "metricas": {
+        "nitidez": 0.64,
+        "exposicao": 0.91,
+        "cor": 0.25,
+        "estabilidade": 0.33,
+        "blur": 4.53,
+        "luma": 109.1,
+        "saturacao": 13.8,
+        "variacao": 14.71
       }
     },
     {
@@ -533,6 +623,24 @@
         "luma": 112.2,
         "saturacao": 9,
         "variacao": 16
+      }
+    },
+    {
+      "arquivo": "nando.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.16,
+      "duracao": 4.16,
+      "nota": 53,
+      "metricas": {
+        "nitidez": 0.64,
+        "exposicao": 0.9,
+        "cor": 0.24,
+        "estabilidade": 0.31,
+        "blur": 4.49,
+        "luma": 107.6,
+        "saturacao": 13,
+        "variacao": 15.17
       }
     },
     {
@@ -698,42 +806,6 @@
       }
     },
     {
-      "arquivo": "nando.mp4",
-      "cena": 1,
-      "inicio": 16.63,
-      "fim": 20.79,
-      "duracao": 4.16,
-      "nota": 51.1,
-      "metricas": {
-        "nitidez": 0.64,
-        "exposicao": 0.63,
-        "cor": 0.32,
-        "estabilidade": 0.39,
-        "blur": 4.55,
-        "luma": 81.4,
-        "saturacao": 17.7,
-        "variacao": 13.48
-      }
-    },
-    {
-      "arquivo": "nando.mp4",
-      "cena": 2,
-      "inicio": 29.45,
-      "fim": 35.27,
-      "duracao": 5.82,
-      "nota": 50.7,
-      "metricas": {
-        "nitidez": 0.68,
-        "exposicao": 0.91,
-        "cor": 0.43,
-        "estabilidade": 0,
-        "blur": 4.22,
-        "luma": 109.2,
-        "saturacao": 23.6,
-        "variacao": 25.68
-      }
-    },
-    {
       "arquivo": "v08.mov",
       "cena": 1,
       "inicio": 4.55,
@@ -860,6 +932,24 @@
       }
     },
     {
+      "arquivo": "nando.mp4",
+      "cena": 2,
+      "inicio": 29.45,
+      "fim": 35.27,
+      "duracao": 5.82,
+      "nota": 50,
+      "metricas": {
+        "nitidez": 0.7,
+        "exposicao": 0.88,
+        "cor": 0.32,
+        "estabilidade": 0.07,
+        "blur": 4.13,
+        "luma": 130.2,
+        "saturacao": 17.4,
+        "variacao": 20.46
+      }
+    },
+    {
       "arquivo": "v04.mov",
       "cena": 1,
       "inicio": 12.5,
@@ -875,24 +965,6 @@
         "luma": 120.1,
         "saturacao": 15.7,
         "variacao": 25.85
-      }
-    },
-    {
-      "arquivo": "nando.mp4",
-      "cena": 1,
-      "inicio": 20.79,
-      "fim": 24.94,
-      "duracao": 4.16,
-      "nota": 49.7,
-      "metricas": {
-        "nitidez": 0.64,
-        "exposicao": 0.65,
-        "cor": 0.33,
-        "estabilidade": 0.32,
-        "blur": 4.55,
-        "luma": 82.9,
-        "saturacao": 18,
-        "variacao": 14.97
       }
     },
     {
@@ -1382,24 +1454,6 @@
       }
     },
     {
-      "arquivo": "nando.mp4",
-      "cena": 1,
-      "inicio": 4.16,
-      "fim": 8.31,
-      "duracao": 4.16,
-      "nota": 47.5,
-      "metricas": {
-        "nitidez": 0.65,
-        "exposicao": 0.62,
-        "cor": 0.32,
-        "estabilidade": 0.24,
-        "blur": 4.47,
-        "luma": 80.2,
-        "saturacao": 17.8,
-        "variacao": 16.74
-      }
-    },
-    {
       "arquivo": "saida.mov",
       "cena": 1,
       "inicio": 28.84,
@@ -1580,24 +1634,6 @@
       }
     },
     {
-      "arquivo": "nando.mp4",
-      "cena": 1,
-      "inicio": 24.94,
-      "fim": 29.1,
-      "duracao": 4.16,
-      "nota": 46.3,
-      "metricas": {
-        "nitidez": 0.63,
-        "exposicao": 0.64,
-        "cor": 0.33,
-        "estabilidade": 0.19,
-        "blur": 4.59,
-        "luma": 82.4,
-        "saturacao": 18.3,
-        "variacao": 17.82
-      }
-    },
-    {
       "arquivo": "v03.mov",
       "cena": 1,
       "inicio": 4.49,
@@ -1703,24 +1739,6 @@
         "luma": 104.4,
         "saturacao": 6.5,
         "variacao": 21.16
-      }
-    },
-    {
-      "arquivo": "nando.mp4",
-      "cena": 1,
-      "inicio": 12.47,
-      "fim": 16.63,
-      "duracao": 4.16,
-      "nota": 45.8,
-      "metricas": {
-        "nitidez": 0.63,
-        "exposicao": 0.64,
-        "cor": 0.33,
-        "estabilidade": 0.18,
-        "blur": 4.6,
-        "luma": 81.9,
-        "saturacao": 18.2,
-        "variacao": 18.1
       }
     },
     {
@@ -1850,24 +1868,6 @@
       }
     },
     {
-      "arquivo": "nando.mp4",
-      "cena": 1,
-      "inicio": 0,
-      "fim": 4.16,
-      "duracao": 4.16,
-      "nota": 45,
-      "metricas": {
-        "nitidez": 0.64,
-        "exposicao": 0.63,
-        "cor": 0.31,
-        "estabilidade": 0.16,
-        "blur": 4.55,
-        "luma": 81,
-        "saturacao": 16.9,
-        "variacao": 18.5
-      }
-    },
-    {
       "arquivo": "v15.mp4",
       "cena": 1,
       "inicio": 97.68,
@@ -1937,6 +1937,24 @@
         "luma": 113.3,
         "saturacao": 13.1,
         "variacao": 32.72
+      }
+    },
+    {
+      "arquivo": "nando.mp4",
+      "cena": 1,
+      "inicio": 8.31,
+      "fim": 12.47,
+      "duracao": 4.16,
+      "nota": 44.5,
+      "metricas": {
+        "nitidez": 0.62,
+        "exposicao": 0.9,
+        "cor": 0.25,
+        "estabilidade": 0,
+        "blur": 4.69,
+        "luma": 107.8,
+        "saturacao": 13.7,
+        "variacao": 22.73
       }
     },
     {
@@ -2333,24 +2351,6 @@
         "luma": 123.2,
         "saturacao": 6.4,
         "variacao": 42.25
-      }
-    },
-    {
-      "arquivo": "nando.mp4",
-      "cena": 1,
-      "inicio": 8.31,
-      "fim": 12.47,
-      "duracao": 4.16,
-      "nota": 40.3,
-      "metricas": {
-        "nitidez": 0.61,
-        "exposicao": 0.63,
-        "cor": 0.32,
-        "estabilidade": 0,
-        "blur": 4.75,
-        "luma": 80.8,
-        "saturacao": 17.8,
-        "variacao": 27.51
       }
     },
     {
