@@ -6,8 +6,8 @@
   "mancheteFonte": 40,
   "mancheteJanelas": [
     [
-      16.4,
-      124.2
+      18.9,
+      130.7
     ]
   ],
   "letreiros": [
@@ -27,21 +27,21 @@
       "tipo": "legenda",
       "texto": "No dia seguinte, recuperado, a soltura",
       "inicio": 11.3,
-      "fim": 16
+      "fim": 18.5
     },
     {
       "tipo": "nome",
       "texto": "Jerriane Gomes",
       "subtitulo": "Biólogo",
-      "inicio": 17,
-      "fim": 22
+      "inicio": 19.5,
+      "fim": 24.5
     },
     {
       "tipo": "nome",
       "texto": "Nando",
       "subtitulo": "Biólogo",
-      "inicio": 51.3,
-      "fim": 56.3
+      "inicio": 53.8,
+      "fim": 58.8
     }
   ],
   "logo": "brand/logo.png",
@@ -63,7 +63,7 @@
     {
       "volume": 0.4,
       "arquivo": "work/soltura-tamandua-jao/clipe-03.mp4",
-      "duracao": 6.5,
+      "duracao": 9,
       "zoom": "nenhum",
       "velocidade": 1
     },
@@ -87,7 +87,7 @@
     },
     {
       "arquivo": "work/soltura-tamandua-jao/clipe-07.mp4",
-      "duracao": 12,
+      "duracao": 16,
       "zoom": "nenhum",
       "velocidade": 1
     },

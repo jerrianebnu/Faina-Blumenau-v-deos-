@@ -1,6 +1,6 @@
 {
   "alvo": 22.5,
-  "total": 132.4,
+  "total": 138.9,
   "clipes": [
     {
       "arquivo": "work/soltura-tamandua-jao/clipe-01.mp4",
@@ -28,13 +28,13 @@
     },
     {
       "arquivo": "work/soltura-tamandua-jao/clipe-03.mp4",
-      "duracao": 6.5,
+      "duracao": 9,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "v06.mov",
-        "inicio": 0,
-        "fim": 6.5,
+        "arquivo": "caminhada.mov",
+        "inicio": 15.5,
+        "fim": 24.5,
         "nota": null
       }
     },
@@ -76,13 +76,13 @@
     },
     {
       "arquivo": "work/soltura-tamandua-jao/clipe-07.mp4",
-      "duracao": 12,
+      "duracao": 16,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "v02.mov",
+        "arquivo": "saida.mov",
         "inicio": 0,
-        "fim": 12,
+        "fim": 16,
         "nota": null
       }
     },
