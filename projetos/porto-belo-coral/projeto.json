@@ -1,9 +1,15 @@
 {
   "estilo": "fauna",
   "manchete": "Porto Belo: suas cores são aviso, não ameaça; respeite a coral-verdadeira",
-  "extras": {"especie": false, "legendas": false, "local": false},
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
   "local": "Araçá · Porto Belo",
-  "narracao": {"modo": "nenhuma"},
+  "narracao": {
+    "modo": "nenhuma"
+  },
   "trilha": "",
   "transicao": 1.0,
   "textosNoTopo": false,
@@ -13,9 +19,24 @@
   "estabilizar": false,
   "cor": "realce",
   "cenas": [
-    {"arquivo": "foto.mp4", "inicio": 0, "fim": 7.0, "volume": 0, "zoom": "vai-e-volta", "zoomIntensidade": 0.18, "zoomOrigem": "50% 45%"},
-    {"arquivo": "v1.mov", "inicio": 0, "fim": 9.0},
-    {"arquivo": "v1.mov", "inicio": 13.5, "fim": 19.3},
-    {"arquivo": "v2.mov", "inicio": 0, "fim": 10.5}
+    {
+      "arquivo": "foto.mp4",
+      "inicio": 0,
+      "fim": 7.0,
+      "volume": 0,
+      "zoom": "vai-e-volta",
+      "zoomIntensidade": 0.18,
+      "zoomOrigem": "50% 45%"
+    },
+    {
+      "arquivo": "v1.mov",
+      "inicio": 0,
+      "fim": 9.0
+    },
+    {
+      "arquivo": "v2.mov",
+      "inicio": 0,
+      "fim": 10.5
+    }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "alvo": 22.5,
+  "total": 26.5,
+  "clipes": [
+    {
+      "arquivo": "work/porto-belo-coral/clipe-01.mp4",
+      "duracao": 7,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto.mp4",
+        "inicio": 0,
+        "fim": 7,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/porto-belo-coral/clipe-02.mp4",
+      "duracao": 9,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v1.mov",
+        "inicio": 0,
+        "fim": 9,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/porto-belo-coral/clipe-03.mp4",
+      "duracao": 10.5,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v2.mov",
+        "inicio": 0,
+        "fim": 10.5,
+        "nota": null
+      }
+    }
+  ]
+}

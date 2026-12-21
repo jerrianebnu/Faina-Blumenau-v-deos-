@@ -1,0 +1,52 @@
+{
+  "estilo": "fauna",
+  "manchete": "Porto Belo: suas cores são aviso, não ameaça; respeite a coral-verdadeira",
+  "mancheteInicio": 0,
+  "fundoClaro": true,
+  "transicao": 1,
+  "mancheteFonte": 40,
+  "logo": "brand/originais/fauna-de-blumenau-verde.png",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/porto-belo-coral/clipe-01.mp4",
+      "duracao": 7,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "50% 45%",
+      "zoomIntensidade": 0.18,
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/porto-belo-coral/clipe-02.mp4",
+      "duracao": 9,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/porto-belo-coral/clipe-03.mp4",
+      "duracao": 10.5,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Araçá · Porto Belo",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

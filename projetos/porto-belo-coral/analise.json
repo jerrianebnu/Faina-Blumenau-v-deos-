@@ -1,0 +1,196 @@
+{
+  "projeto": "porto-belo-coral",
+  "geradoEm": "2026-12-21T00:26:34.318Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "foto.mp4",
+      "duracao": 7,
+      "largura": 810,
+      "altura": 1080,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "v1.mov",
+      "duracao": 19.411995,
+      "largura": 360,
+      "altura": 640,
+      "fps": 29.962,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "v2.mov",
+      "duracao": 16.068005,
+      "largura": 540,
+      "altura": 960,
+      "fps": 29.955,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "foto.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 6.9,
+      "duracao": 6.9,
+      "nota": 69.7,
+      "metricas": {
+        "nitidez": 0.77,
+        "exposicao": 0.75,
+        "cor": 0.36,
+        "estabilidade": 0.83,
+        "blur": 3.63,
+        "luma": 143.3,
+        "saturacao": 20,
+        "variacao": 3.81
+      }
+    },
+    {
+      "arquivo": "v2.mov",
+      "cena": 1,
+      "inicio": 5.32,
+      "fim": 10.65,
+      "duracao": 5.32,
+      "nota": 46.7,
+      "metricas": {
+        "nitidez": 0.74,
+        "exposicao": 0.81,
+        "cor": 0.22,
+        "estabilidade": 0,
+        "blur": 3.8,
+        "luma": 136.7,
+        "saturacao": 12.1,
+        "variacao": 25.44
+      }
+    },
+    {
+      "arquivo": "v1.mov",
+      "cena": 1,
+      "inicio": 4.83,
+      "fim": 9.66,
+      "duracao": 4.83,
+      "nota": 46.6,
+      "metricas": {
+        "nitidez": 0.67,
+        "exposicao": 0.69,
+        "cor": 0.24,
+        "estabilidade": 0.18,
+        "blur": 4.29,
+        "luma": 149.1,
+        "saturacao": 13.3,
+        "variacao": 18.09
+      }
+    },
+    {
+      "arquivo": "v1.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.83,
+      "duracao": 4.83,
+      "nota": 45.7,
+      "metricas": {
+        "nitidez": 0.67,
+        "exposicao": 0.73,
+        "cor": 0.25,
+        "estabilidade": 0.11,
+        "blur": 4.34,
+        "luma": 145.2,
+        "saturacao": 13.7,
+        "variacao": 19.53
+      }
+    },
+    {
+      "arquivo": "v2.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 5.32,
+      "duracao": 5.32,
+      "nota": 43.6,
+      "metricas": {
+        "nitidez": 0.7,
+        "exposicao": 0.58,
+        "cor": 0.21,
+        "estabilidade": 0.13,
+        "blur": 4.1,
+        "luma": 159.6,
+        "saturacao": 11.4,
+        "variacao": 19.07
+      }
+    },
+    {
+      "arquivo": "v1.mov",
+      "cena": 1,
+      "inicio": 14.48,
+      "fim": 19.31,
+      "duracao": 4.83,
+      "nota": 42.2,
+      "metricas": {
+        "nitidez": 0.59,
+        "exposicao": 0.76,
+        "cor": 0.31,
+        "estabilidade": 0,
+        "blur": 4.86,
+        "luma": 141.7,
+        "saturacao": 17.2,
+        "variacao": 29.5
+      }
+    },
+    {
+      "arquivo": "v1.mov",
+      "cena": 1,
+      "inicio": 9.66,
+      "fim": 14.48,
+      "duracao": 4.83,
+      "nota": 39.8,
+      "metricas": {
+        "nitidez": 0.51,
+        "exposicao": 0.75,
+        "cor": 0.34,
+        "estabilidade": 0,
+        "blur": 5.42,
+        "luma": 142.8,
+        "saturacao": 18.9,
+        "variacao": 23.26
+      }
+    },
+    {
+      "arquivo": "v2.mov",
+      "cena": 1,
+      "inicio": 10.65,
+      "fim": 15.97,
+      "duracao": 5.32,
+      "nota": 36.5,
+      "metricas": {
+        "nitidez": 0.67,
+        "exposicao": 0.49,
+        "cor": 0.17,
+        "estabilidade": 0,
+        "blur": 4.33,
+        "luma": 169.1,
+        "saturacao": 9.4,
+        "variacao": 24.57
+      }
+    }
+  ]
+}

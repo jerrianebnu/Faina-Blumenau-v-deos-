@@ -72,9 +72,10 @@ const GRADE_CINEMA =
 
 /** Preset "realce": cores mais vivas e nítidas (ex.: anéis da coral), sem mudar o tom real. Só quando pedido. */
 const GRADE_REALCE =
-  'eq=contrast=1.10:saturation=1.22,' +
-  'unsharp=5:5:0.5:5:5:0,' +
-  "curves=master='0/0.02 0.25/0.23 0.75/0.79 1/0.98'";
+  'eq=contrast=1.2:saturation=1.8:gamma=0.95,' +
+  'colorbalance=rm=0.05,' +
+  'unsharp=5:5:0.8:5:5:0,' +
+  "curves=master='0/0.0 0.25/0.20 0.75/0.81 1/1'";
 
 const GRADE_DOCUMENTARIO =
   'eq=contrast=1.04:saturation=1.05,' +
