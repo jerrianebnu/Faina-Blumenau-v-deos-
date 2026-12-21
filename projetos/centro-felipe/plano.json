@@ -1,0 +1,35 @@
+{
+  "estilo": "fauna",
+  "manchete": "Centro: viu um tamanduá na cidade? Não persiga, deixe-o seguir para a mata",
+  "mancheteInicio": 0,
+  "mancheteFonte": 40,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "arquivo": "work/centro-felipe/clipe-01.mp4",
+      "duracao": 24.2,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Centro · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

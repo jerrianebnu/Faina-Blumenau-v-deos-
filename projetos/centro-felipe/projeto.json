@@ -1,0 +1,15 @@
+{
+  "estilo": "fauna",
+  "manchete": "Centro: viu um tamanduá na cidade? Não persiga, deixe-o seguir para a mata",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Centro · Blumenau",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "",
+  "mancheteFonte": 40,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "cinema",
+  "cenas": [
+    {"arquivo": "video.mp4", "inicio": 0.0, "fim": 24.2}
+  ]
+}
