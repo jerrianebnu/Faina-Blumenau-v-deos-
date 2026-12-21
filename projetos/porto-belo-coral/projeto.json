@@ -14,7 +14,6 @@
   "transicao": 1.0,
   "textosNoTopo": false,
   "mancheteFonte": 40,
-  "fundoClaro": true,
   "enquadramento": "auto",
   "estabilizar": false,
   "cor": "realce",
@@ -38,5 +37,11 @@
       "inicio": 0,
       "fim": 10.5
     }
-  ]
+  ],
+  "logo": "",
+  "vinhetaTexto": [
+    "Fauna de",
+    "Bombinhas"
+  ],
+  "rodape": "brand/bombinhas/banner-guia-fauna.png"
 }
