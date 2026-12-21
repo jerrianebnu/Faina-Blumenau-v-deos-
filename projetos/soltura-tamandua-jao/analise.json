@@ -1,12 +1,25 @@
 {
   "projeto": "soltura-tamandua-jao",
-  "geradoEm": "2026-12-21T22:29:57.316Z",
+  "geradoEm": "2026-12-21T22:37:13.536Z",
   "criterios": {
     "limiarCena": 0.3,
     "janela": 4,
     "minimo": 1.6
   },
   "fontes": [
+    {
+      "arquivo": "caminhada.mov",
+      "duracao": 24.598333,
+      "largura": 720,
+      "altura": 1280,
+      "fps": 30.002032658039163,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
     {
       "arquivo": "nando.mp4",
       "duracao": 55.7,
@@ -23,6 +36,19 @@
         41.2,
         51.2
       ]
+    },
+    {
+      "arquivo": "saida.mov",
+      "duracao": 41.298333,
+      "largura": 720,
+      "altura": 1280,
+      "fps": 30.001210702611083,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
     },
     {
       "arquivo": "v01.mov",
@@ -726,6 +752,24 @@
       }
     },
     {
+      "arquivo": "saida.mov",
+      "cena": 1,
+      "inicio": 4.12,
+      "fim": 8.24,
+      "duracao": 4.12,
+      "nota": 50.3,
+      "metricas": {
+        "nitidez": 0.72,
+        "exposicao": 0.97,
+        "cor": 0.28,
+        "estabilidade": 0,
+        "blur": 3.94,
+        "luma": 121.2,
+        "saturacao": 15.6,
+        "variacao": 26.09
+      }
+    },
+    {
       "arquivo": "v02.mov",
       "cena": 1,
       "inicio": 4.12,
@@ -741,6 +785,24 @@
         "luma": 121.2,
         "saturacao": 15.6,
         "variacao": 26.09
+      }
+    },
+    {
+      "arquivo": "saida.mov",
+      "cena": 1,
+      "inicio": 8.24,
+      "fim": 12.36,
+      "duracao": 4.12,
+      "nota": 50.1,
+      "metricas": {
+        "nitidez": 0.72,
+        "exposicao": 0.96,
+        "cor": 0.29,
+        "estabilidade": 0,
+        "blur": 3.98,
+        "luma": 122.2,
+        "saturacao": 16.1,
+        "variacao": 30.44
       }
     },
     {
@@ -924,6 +986,42 @@
       }
     },
     {
+      "arquivo": "saida.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.12,
+      "duracao": 4.12,
+      "nota": 49.2,
+      "metricas": {
+        "nitidez": 0.7,
+        "exposicao": 0.97,
+        "cor": 0.27,
+        "estabilidade": 0,
+        "blur": 4.1,
+        "luma": 121.2,
+        "saturacao": 14.8,
+        "variacao": 34.63
+      }
+    },
+    {
+      "arquivo": "saida.mov",
+      "cena": 1,
+      "inicio": 37.08,
+      "fim": 41.2,
+      "duracao": 4.12,
+      "nota": 49.2,
+      "metricas": {
+        "nitidez": 0.72,
+        "exposicao": 0.93,
+        "cor": 0.26,
+        "estabilidade": 0,
+        "blur": 3.94,
+        "luma": 125,
+        "saturacao": 14.5,
+        "variacao": 24.42
+      }
+    },
+    {
       "arquivo": "v02.mov",
       "cena": 1,
       "inicio": 0,
@@ -1011,6 +1109,24 @@
         "luma": 111.3,
         "saturacao": 13.7,
         "variacao": 18.92
+      }
+    },
+    {
+      "arquivo": "saida.mov",
+      "cena": 1,
+      "inicio": 32.96,
+      "fim": 37.08,
+      "duracao": 4.12,
+      "nota": 48.8,
+      "metricas": {
+        "nitidez": 0.71,
+        "exposicao": 0.91,
+        "cor": 0.28,
+        "estabilidade": 0,
+        "blur": 4.01,
+        "luma": 126.6,
+        "saturacao": 15.3,
+        "variacao": 26.9
       }
     },
     {
@@ -1194,6 +1310,42 @@
       }
     },
     {
+      "arquivo": "saida.mov",
+      "cena": 1,
+      "inicio": 12.36,
+      "fim": 16.48,
+      "duracao": 4.12,
+      "nota": 47.6,
+      "metricas": {
+        "nitidez": 0.65,
+        "exposicao": 0.93,
+        "cor": 0.31,
+        "estabilidade": 0,
+        "blur": 4.45,
+        "luma": 124.8,
+        "saturacao": 17.2,
+        "variacao": 29.47
+      }
+    },
+    {
+      "arquivo": "saida.mov",
+      "cena": 1,
+      "inicio": 16.48,
+      "fim": 20.6,
+      "duracao": 4.12,
+      "nota": 47.6,
+      "metricas": {
+        "nitidez": 0.66,
+        "exposicao": 0.96,
+        "cor": 0.27,
+        "estabilidade": 0,
+        "blur": 4.4,
+        "luma": 122.2,
+        "saturacao": 15.1,
+        "variacao": 41.16
+      }
+    },
+    {
       "arquivo": "v02.mov",
       "cena": 1,
       "inicio": 12.36,
@@ -1248,6 +1400,24 @@
       }
     },
     {
+      "arquivo": "saida.mov",
+      "cena": 1,
+      "inicio": 28.84,
+      "fim": 32.96,
+      "duracao": 4.12,
+      "nota": 47.3,
+      "metricas": {
+        "nitidez": 0.67,
+        "exposicao": 0.9,
+        "cor": 0.29,
+        "estabilidade": 0,
+        "blur": 4.3,
+        "luma": 127.7,
+        "saturacao": 15.9,
+        "variacao": 30.5
+      }
+    },
+    {
       "arquivo": "v02.mov",
       "cena": 1,
       "inicio": 28.84,
@@ -1281,6 +1451,24 @@
         "luma": 110.7,
         "saturacao": 9.7,
         "variacao": 28.54
+      }
+    },
+    {
+      "arquivo": "saida.mov",
+      "cena": 1,
+      "inicio": 24.72,
+      "fim": 28.84,
+      "duracao": 4.12,
+      "nota": 46.8,
+      "metricas": {
+        "nitidez": 0.65,
+        "exposicao": 0.93,
+        "cor": 0.26,
+        "estabilidade": 0,
+        "blur": 4.43,
+        "luma": 124.5,
+        "saturacao": 14.4,
+        "variacao": 34.36
       }
     },
     {
@@ -1371,6 +1559,24 @@
         "luma": 110.4,
         "saturacao": 5.5,
         "variacao": 18.35
+      }
+    },
+    {
+      "arquivo": "caminhada.mov",
+      "cena": 1,
+      "inicio": 20.42,
+      "fim": 24.5,
+      "duracao": 4.08,
+      "nota": 46.3,
+      "metricas": {
+        "nitidez": 0.65,
+        "exposicao": 0.94,
+        "cor": 0.24,
+        "estabilidade": 0,
+        "blur": 4.48,
+        "luma": 112.4,
+        "saturacao": 13.3,
+        "variacao": 22.62
       }
     },
     {
@@ -1734,6 +1940,24 @@
       }
     },
     {
+      "arquivo": "saida.mov",
+      "cena": 1,
+      "inicio": 20.6,
+      "fim": 24.72,
+      "duracao": 4.12,
+      "nota": 44.4,
+      "metricas": {
+        "nitidez": 0.57,
+        "exposicao": 0.96,
+        "cor": 0.26,
+        "estabilidade": 0,
+        "blur": 5,
+        "luma": 122,
+        "saturacao": 14.4,
+        "variacao": 37.45
+      }
+    },
+    {
       "arquivo": "v02.mov",
       "cena": 1,
       "inicio": 20.6,
@@ -1749,6 +1973,42 @@
         "luma": 122,
         "saturacao": 14.4,
         "variacao": 37.45
+      }
+    },
+    {
+      "arquivo": "caminhada.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.08,
+      "duracao": 4.08,
+      "nota": 44.3,
+      "metricas": {
+        "nitidez": 0.58,
+        "exposicao": 0.98,
+        "cor": 0.21,
+        "estabilidade": 0,
+        "blur": 4.91,
+        "luma": 116.3,
+        "saturacao": 11.6,
+        "variacao": 30.57
+      }
+    },
+    {
+      "arquivo": "caminhada.mov",
+      "cena": 1,
+      "inicio": 4.08,
+      "fim": 8.17,
+      "duracao": 4.08,
+      "nota": 44.3,
+      "metricas": {
+        "nitidez": 0.6,
+        "exposicao": 0.98,
+        "cor": 0.2,
+        "estabilidade": 0,
+        "blur": 4.83,
+        "luma": 115.9,
+        "saturacao": 10.7,
+        "variacao": 30.12
       }
     },
     {
@@ -1896,6 +2156,24 @@
       }
     },
     {
+      "arquivo": "caminhada.mov",
+      "cena": 1,
+      "inicio": 8.17,
+      "fim": 12.25,
+      "duracao": 4.08,
+      "nota": 42.4,
+      "metricas": {
+        "nitidez": 0.55,
+        "exposicao": 0.95,
+        "cor": 0.21,
+        "estabilidade": 0,
+        "blur": 5.17,
+        "luma": 113.2,
+        "saturacao": 11.5,
+        "variacao": 32.83
+      }
+    },
+    {
       "arquivo": "v05.mov",
       "cena": 1,
       "inicio": 8.17,
@@ -1911,6 +2189,24 @@
         "luma": 113.2,
         "saturacao": 11.5,
         "variacao": 32.83
+      }
+    },
+    {
+      "arquivo": "caminhada.mov",
+      "cena": 1,
+      "inicio": 12.25,
+      "fim": 16.33,
+      "duracao": 4.08,
+      "nota": 42.2,
+      "metricas": {
+        "nitidez": 0.55,
+        "exposicao": 0.94,
+        "cor": 0.21,
+        "estabilidade": 0,
+        "blur": 5.16,
+        "luma": 111.9,
+        "saturacao": 11.5,
+        "variacao": 32.99
       }
     },
     {
@@ -2091,6 +2387,24 @@
         "luma": 85.2,
         "saturacao": 7.7,
         "variacao": 23.73
+      }
+    },
+    {
+      "arquivo": "caminhada.mov",
+      "cena": 1,
+      "inicio": 16.33,
+      "fim": 20.42,
+      "duracao": 4.08,
+      "nota": 39.2,
+      "metricas": {
+        "nitidez": 0.48,
+        "exposicao": 0.91,
+        "cor": 0.22,
+        "estabilidade": 0,
+        "blur": 5.67,
+        "luma": 109,
+        "saturacao": 11.9,
+        "variacao": 36.71
       }
     },
     {
