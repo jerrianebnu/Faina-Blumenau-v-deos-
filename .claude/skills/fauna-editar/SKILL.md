@@ -147,8 +147,9 @@ Identidade visual: `src/brand/theme.ts`.
 - NÃO descreva o que o vídeo mostra (o vídeo já mostra). 1ª linha: só o nome da espécie com o científico
   (ex.: "🦔 Porco-espinho (Coendou spinosus)"), salvo resgates/casos em que o usuário pedir o relato.
 - Concisa: SÓ 2 informações — o que aconteceu + uma curiosidade ("❓ Você sabia?", sempre com ❓, nunca ✨).
+  "❓ Você sabia?" fica SOZINHO na linha, seguido de uma linha em branco, e o texto vem no parágrafo seguinte.
   Sem dicas extras ("ao avistar fauna…"). Não repita o bairro no texto (já vai no 📍).
   Se for jovem, fale dos jovens. Nada de inventar diagnóstico.
-- Figurinhas no início dos parágrafos (🐦 🩺 💚 ❓ 🌙 🙏). Final: `📍 Bairro, Cidade` e `📸 @autor`.
+- Figurinhas no início dos parágrafos (🐦 🩺 💚 ❓ 🌙 🙏). Final: `📍 Bairro` (SÓ o bairro, sem a cidade; fora de Blumenau, a cidade) e `📸 @autor`.
 - Agradecimentos (quando houver): `🙏 Agradecimentos:` — primeiro o Programa de Resgate de Fauna Silvestre
   da SEMMAS (@prefeiturabnu), depois a equipe do @saasblu do @hev.furb com os @ da equipe.
