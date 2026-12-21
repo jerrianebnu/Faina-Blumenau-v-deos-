@@ -1,0 +1,17 @@
+{
+  "estilo": "fauna",
+  "manchete": "Bom Retiro: viu uma caninana? Ela não é peçonhenta, é inofensiva",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Bom Retiro · Blumenau",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "",
+  "transicao": 0.8,
+  "mancheteFonte": 40,
+  "enquadramento": "desfocado",
+  "estabilizar": false,
+  "cor": "cinema",
+  "cenas": [
+    {"arquivo": "video.mov", "inicio": 1.6, "fim": 6.3},
+    {"arquivo": "video.mov", "inicio": 1.6, "fim": 6.3, "velocidade": 0.5, "volume": 0}
+  ]
+}

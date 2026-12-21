@@ -1,0 +1,62 @@
+{
+  "projeto": "caninana-bomretiro",
+  "geradoEm": "2026-12-21T18:36:34.021Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "video.mov",
+      "duracao": 8.645,
+      "largura": 576,
+      "altura": 1024,
+      "fps": 29.959514170040485,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "video.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.27,
+      "duracao": 4.27,
+      "nota": 46.3,
+      "metricas": {
+        "nitidez": 0.73,
+        "exposicao": 0.9,
+        "cor": 0.14,
+        "estabilidade": 0,
+        "blur": 3.88,
+        "luma": 108,
+        "saturacao": 7.5,
+        "variacao": 34.64
+      }
+    },
+    {
+      "arquivo": "video.mov",
+      "cena": 1,
+      "inicio": 4.27,
+      "fim": 8.54,
+      "duracao": 4.27,
+      "nota": 35.1,
+      "metricas": {
+        "nitidez": 0.4,
+        "exposicao": 0.92,
+        "cor": 0.14,
+        "estabilidade": 0,
+        "blur": 6.23,
+        "luma": 126.4,
+        "saturacao": 7.9,
+        "variacao": 45.36
+      }
+    }
+  ]
+}

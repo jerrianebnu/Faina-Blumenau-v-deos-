@@ -1,0 +1,30 @@
+{
+  "alvo": 21,
+  "total": 9.4,
+  "clipes": [
+    {
+      "arquivo": "work/caninana-bomretiro/clipe-01.mp4",
+      "duracao": 4.7,
+      "zoom": "entrar",
+      "enquadramento": "desfocado",
+      "origem": {
+        "arquivo": "video.mov",
+        "inicio": 1.6,
+        "fim": 6.3,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/caninana-bomretiro/clipe-02.mp4",
+      "duracao": 4.7,
+      "zoom": "sair",
+      "enquadramento": "desfocado",
+      "origem": {
+        "arquivo": "video.mov",
+        "inicio": 1.6,
+        "fim": 6.3,
+        "nota": null
+      }
+    }
+  ]
+}
