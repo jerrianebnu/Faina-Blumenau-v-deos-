@@ -83,7 +83,8 @@
     {
       "arquivo": "nando.mp4",
       "inicio": 0.0,
-      "fim": 55.7
+      "fim": 55.7,
+      "cor": "cinema"
     },
     {
       "arquivo": "v03.mov",
