@@ -6,6 +6,7 @@ import {AbsoluteFill, Img, interpolate, Sequence, staticFile, type CalculateMeta
 import {carregarFontes} from './brand/fonts';
 import {estiloFauna, tempos} from './brand/theme';
 import {Cena} from './components/Cena';
+import {Letreiro} from './components/fauna/Letreiro';
 import {MancheteFaixas} from './components/fauna/MancheteFaixas';
 import {VinhetaCaixa} from './components/fauna/VinhetaCaixa';
 import type {FaunaDocProps} from './schema';
@@ -139,6 +140,16 @@ export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
             </Sequence>
           ))
         : null}
+      {(props.letreiros ?? []).map((l, i) => (
+        <Sequence
+          key={`letreiro-${i}`}
+          name={`${l.tipo === 'nome' ? 'Nome' : 'Legenda'}: ${l.texto}`}
+          from={Math.round(l.inicio * fps)}
+          durationInFrames={Math.max(1, Math.round((l.fim - l.inicio) * fps))}
+        >
+          <Letreiro tipo={l.tipo} texto={l.texto} subtitulo={l.subtitulo} />
+        </Sequence>
+      ))}
       <Sequence name="Vinheta de encerramento" from={fimMeio} durationInFrames={t.encerramento}>
         <VinhetaCaixa manterAteOFim deslocamento={props.vinhetaDeslocamento ?? 0} fundoClaro={props.fundoClaro ?? false} texto={props.vinhetaTexto} noTopo={noTopoEm(fimMeio)} />
       </Sequence>

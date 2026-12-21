@@ -1,0 +1,31 @@
+{
+  "estilo": "fauna",
+  "manchete": "Sítio Jaó-do-Sul: um dia após o ataque de cães, tamanduá volta para a mata",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Sítio Jaó-do-Sul · Blumenau",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "",
+  "transicao": 0.8,
+  "mancheteFonte": 40,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "cinema-forte",
+  "mancheteJanelas": [[16.4, 124.2]],
+  "letreiros": [
+    {"tipo": "legenda", "texto": "19 de dezembro: tamanduá atacado por cães é resgatado", "inicio": 2.3, "fim": 5.6},
+    {"tipo": "legenda", "texto": "Levado para atendimento no Hospital Escola Veterinário da FURB", "inicio": 6.0, "fim": 10.8},
+    {"tipo": "legenda", "texto": "No dia seguinte, recuperado, a soltura", "inicio": 11.3, "fim": 16.0},
+    {"tipo": "nome", "texto": "Jerriane Gomes", "subtitulo": "Biólogo", "inicio": 17.0, "fim": 22.0},
+    {"tipo": "nome", "texto": "Nando", "subtitulo": "Biólogo", "inicio": 51.3, "fim": 56.3}
+  ],
+  "cenas": [
+    {"arquivo": "v15.mp4", "inicio": 3.0, "fim": 9.0, "volume": 0.4},
+    {"arquivo": "v14.mov", "inicio": 0.0, "fim": 6.0, "volume": 0.4},
+    {"arquivo": "v06.mov", "inicio": 0.0, "fim": 6.5, "volume": 0.4},
+    {"arquivo": "v13.mp4", "inicio": 0.0, "fim": 35.2},
+    {"arquivo": "nando.mp4", "inicio": 0.0, "fim": 55.7},
+    {"arquivo": "v03.mov", "inicio": 3.0, "fim": 9.0},
+    {"arquivo": "v02.mov", "inicio": 0.0, "fim": 12.0},
+    {"arquivo": "v10.mov", "inicio": 0.0, "fim": 5.0}
+  ]
+}

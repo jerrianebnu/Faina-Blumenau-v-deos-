@@ -1,0 +1,121 @@
+{
+  "estilo": "fauna",
+  "manchete": "Sítio Jaó-do-Sul: um dia após o ataque de cães, tamanduá volta para a mata",
+  "mancheteInicio": 0,
+  "transicao": 0.8,
+  "mancheteFonte": 40,
+  "mancheteJanelas": [
+    [
+      16.4,
+      124.2
+    ]
+  ],
+  "letreiros": [
+    {
+      "tipo": "legenda",
+      "texto": "19 de dezembro: tamanduá atacado por cães é resgatado",
+      "inicio": 2.3,
+      "fim": 5.6
+    },
+    {
+      "tipo": "legenda",
+      "texto": "Levado para atendimento no Hospital Escola Veterinário da FURB",
+      "inicio": 6,
+      "fim": 10.8
+    },
+    {
+      "tipo": "legenda",
+      "texto": "No dia seguinte, recuperado, a soltura",
+      "inicio": 11.3,
+      "fim": 16
+    },
+    {
+      "tipo": "nome",
+      "texto": "Jerriane Gomes",
+      "subtitulo": "Biólogo",
+      "inicio": 17,
+      "fim": 22
+    },
+    {
+      "tipo": "nome",
+      "texto": "Nando",
+      "subtitulo": "Biólogo",
+      "inicio": 51.3,
+      "fim": 56.3
+    }
+  ],
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "volume": 0.4,
+      "arquivo": "work/soltura-tamandua-jao/clipe-01.mp4",
+      "duracao": 6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0.4,
+      "arquivo": "work/soltura-tamandua-jao/clipe-02.mp4",
+      "duracao": 6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0.4,
+      "arquivo": "work/soltura-tamandua-jao/clipe-03.mp4",
+      "duracao": 6.5,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/soltura-tamandua-jao/clipe-04.mp4",
+      "duracao": 35.2,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/soltura-tamandua-jao/clipe-05.mp4",
+      "duracao": 55.7,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/soltura-tamandua-jao/clipe-06.mp4",
+      "duracao": 6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/soltura-tamandua-jao/clipe-07.mp4",
+      "duracao": 12,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/soltura-tamandua-jao/clipe-08.mp4",
+      "duracao": 5,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Sítio Jaó-do-Sul · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

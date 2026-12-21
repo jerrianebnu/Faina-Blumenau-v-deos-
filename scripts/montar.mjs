@@ -55,6 +55,7 @@ export const montar = (slug) => {
     ...(p.somVinheta ? {somVinheta: p.somVinheta, volumeSomVinheta: p.volumeSomVinheta ?? 0.6} : {}),
     ...(p.vinhetaDeslocamento ? {vinhetaDeslocamento: p.vinhetaDeslocamento} : {}),
     ...(p.mancheteJanelas ? {mancheteJanelas: p.mancheteJanelas} : {}),
+    ...(p.letreiros ? {letreiros: p.letreiros} : {}),
     ...(p.volumeSobVoz !== undefined ? {volumeSobVoz: p.volumeSobVoz} : {}),
     // Logo oficial: só se o arquivo existir (nunca é recriado/gerado).
     // Fundo claro → versão verde oficial do logo (mais contraste); senão a creme.

@@ -60,6 +60,18 @@ export const faunaDocSchema = z.object({
   vinhetaDeslocamento: z.number().min(0).max(250).optional(),
   /** Janelas [inicio, fim] (s) em que a manchete + logo aparecem; vazio = padrão. */
   mancheteJanelas: z.array(z.tuple([z.number(), z.number()])).optional(),
+  /** Letreiros com tempo: "legenda" (frase de contexto, aparece e some) ou "nome" (nome + função de quem fala). */
+  letreiros: z
+    .array(
+      z.object({
+        tipo: z.enum(['legenda', 'nome']),
+        texto: z.string(),
+        subtitulo: z.string().optional(),
+        inicio: z.number().min(0),
+        fim: z.number().min(0),
+      }),
+    )
+    .optional(),
   /** Volume do som ambiente enquanto a narração/voz toca. */
   volumeSobVoz: z.number().min(0).max(1).optional(),
   /** Logo oficial em public/ (PNG transparente) ou vazio. */

@@ -1,0 +1,102 @@
+{
+  "alvo": 22.5,
+  "total": 132.4,
+  "clipes": [
+    {
+      "arquivo": "work/soltura-tamandua-jao/clipe-01.mp4",
+      "duracao": 6,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v15.mp4",
+        "inicio": 3,
+        "fim": 9,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/soltura-tamandua-jao/clipe-02.mp4",
+      "duracao": 6,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v14.mov",
+        "inicio": 0,
+        "fim": 6,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/soltura-tamandua-jao/clipe-03.mp4",
+      "duracao": 6.5,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v06.mov",
+        "inicio": 0,
+        "fim": 6.5,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/soltura-tamandua-jao/clipe-04.mp4",
+      "duracao": 35.2,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v13.mp4",
+        "inicio": 0,
+        "fim": 35.2,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/soltura-tamandua-jao/clipe-05.mp4",
+      "duracao": 55.7,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "nando.mp4",
+        "inicio": 0,
+        "fim": 55.7,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/soltura-tamandua-jao/clipe-06.mp4",
+      "duracao": 6,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v03.mov",
+        "inicio": 3,
+        "fim": 9,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/soltura-tamandua-jao/clipe-07.mp4",
+      "duracao": 12,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v02.mov",
+        "inicio": 0,
+        "fim": 12,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/soltura-tamandua-jao/clipe-08.mp4",
+      "duracao": 5,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v10.mov",
+        "inicio": 0,
+        "fim": 5,
+        "nota": null
+      }
+    }
+  ]
+}

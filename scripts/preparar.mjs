@@ -70,6 +70,17 @@ const GRADE_CINEMA =
   "curves=master='0/0.06 0.25/0.24 0.5/0.5 0.75/0.77 1/0.94'," +
   'vignette=angle=PI/6';
 
+/**
+ * Preset "cinema-forte": o mesmo visual Prefeitura/Secom, mais marcado — sombras frias, pele/realces
+ * quentes, contraste alto, preto denso e vinheta mais presente. Pedido como "cinema bem forte".
+ */
+const GRADE_CINEMA_FORTE =
+  'colorbalance=rs=-0.1:gs=0.02:bs=0.12:rm=0.05:bm=-0.05:rh=0.1:gh=0.03:bh=-0.1,' +
+  'eq=contrast=1.18:saturation=0.9:gamma=0.97,' +
+  "curves=master='0/0.04 0.2/0.16 0.5/0.5 0.8/0.84 1/0.95'," +
+  'unsharp=5:5:0.4:5:5:0,' +
+  'vignette=angle=PI/5';
+
 /** Preset "realce": cores mais vivas e nítidas (ex.: anéis da coral), sem mudar o tom real. Só quando pedido. */
 const GRADE_REALCE =
   'eq=contrast=1.2:saturation=1.8:gamma=0.95,' +
@@ -156,6 +167,8 @@ const prepararTrecho = async ({origem, trecho, destino, modo, estabilizar, cor, 
           ? GRADE_REALCE + ','
           : cor === 'cinema'
           ? GRADE_CINEMA + ','
+          : cor === 'cinema-forte'
+          ? GRADE_CINEMA_FORTE + ','
           : cor === 'documental'
           ? GRADE_DOCUMENTAL + ','
           : cor === 'quente-sutil'
