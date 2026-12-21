@@ -70,6 +70,12 @@ const GRADE_CINEMA =
   "curves=master='0/0.06 0.25/0.24 0.5/0.5 0.75/0.77 1/0.94'," +
   'vignette=angle=PI/6';
 
+/** Preset "realce": cores mais vivas e nítidas (ex.: anéis da coral), sem mudar o tom real. Só quando pedido. */
+const GRADE_REALCE =
+  'eq=contrast=1.10:saturation=1.22,' +
+  'unsharp=5:5:0.5:5:5:0,' +
+  "curves=master='0/0.02 0.25/0.23 0.75/0.79 1/0.98'";
+
 const GRADE_DOCUMENTARIO =
   'eq=contrast=1.04:saturation=1.05,' +
   "curves=master='0/0.01 0.25/0.235 0.75/0.765 1/0.99'";
@@ -145,7 +151,9 @@ const prepararTrecho = async ({origem, trecho, destino, modo, estabilizar, cor, 
       ? GRADE_DOCUMENTARIO + ','
       : cor === 'quente'
         ? GRADE_QUENTE + ','
-        : cor === 'cinema'
+        : cor === 'realce'
+          ? GRADE_REALCE + ','
+          : cor === 'cinema'
           ? GRADE_CINEMA + ','
           : cor === 'documental'
           ? GRADE_DOCUMENTAL + ','
