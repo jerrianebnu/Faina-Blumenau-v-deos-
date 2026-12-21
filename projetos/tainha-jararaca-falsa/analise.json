@@ -1,0 +1,106 @@
+{
+  "projeto": "tainha-jararaca-falsa",
+  "geradoEm": "2026-12-21T19:55:17.951Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "foto1.mp4",
+      "duracao": 8,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "foto2.mp4",
+      "duracao": 8,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "foto3.mp4",
+      "duracao": 8,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "foto2.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 7.9,
+      "duracao": 7.9,
+      "nota": 74.7,
+      "metricas": {
+        "nitidez": 0.74,
+        "exposicao": 0.86,
+        "cor": 0.33,
+        "estabilidade": 1,
+        "blur": 3.81,
+        "luma": 104,
+        "saturacao": 18.1,
+        "variacao": 0
+      }
+    },
+    {
+      "arquivo": "foto3.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 7.9,
+      "duracao": 7.9,
+      "nota": 73.2,
+      "metricas": {
+        "nitidez": 0.68,
+        "exposicao": 0.85,
+        "cor": 0.39,
+        "estabilidade": 0.98,
+        "blur": 4.23,
+        "luma": 133.4,
+        "saturacao": 21.6,
+        "variacao": 0.38
+      }
+    },
+    {
+      "arquivo": "foto1.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 7.9,
+      "duracao": 7.9,
+      "nota": 72.8,
+      "metricas": {
+        "nitidez": 0.58,
+        "exposicao": 0.93,
+        "cor": 0.44,
+        "estabilidade": 1,
+        "blur": 4.91,
+        "luma": 110.7,
+        "saturacao": 24.1,
+        "variacao": 0
+      }
+    }
+  ]
+}

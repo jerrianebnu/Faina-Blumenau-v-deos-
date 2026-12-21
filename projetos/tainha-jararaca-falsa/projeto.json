@@ -1,0 +1,24 @@
+{
+  "estilo": "fauna",
+  "manchete": "Praia da Tainha: achou uma pele de serpente? É a troca natural; a dona já seguiu seu caminho",
+  "logo": "",
+  "vinhetaTexto": ["Fauna de", "Bombinhas"],
+  "rodape": "brand/bombinhas/banner-guia-fauna.png",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Praia da Tainha · Bombinhas",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "",
+  "transicao": 0.8,
+  "mancheteFonte": 40,
+  "enquadramento": "cortar",
+  "estabilizar": false,
+  "cor": "cinema",
+  "cenas": [
+    {"arquivo": "foto1.mp4", "inicio": 0, "fim": 5.5, "zoom": "entrar", "zoomIntensidade": 0.15, "volume": 0},
+    {"arquivo": "foto2.mp4", "inicio": 0, "fim": 5, "zoom": "vai-e-volta", "zoomIntensidade": 0.3, "volume": 0},
+    {"arquivo": "foto3.mp4", "inicio": 0, "fim": 5, "zoom": "entrar", "zoomIntensidade": 0.3, "volume": 0},
+    {"arquivo": "foto1.mp4", "inicio": 0, "fim": 4.5, "zoom": "vai-e-volta", "zoomOrigem": "50% 30%", "zoomIntensidade": 0.2, "volume": 0},
+    {"arquivo": "foto2.mp4", "inicio": 0, "fim": 4.5, "zoom": "sair", "zoomIntensidade": 0.3, "volume": 0},
+    {"arquivo": "foto1.mp4", "inicio": 0, "fim": 5, "zoom": "sair", "zoomIntensidade": 0.15, "volume": 0}
+  ]
+}

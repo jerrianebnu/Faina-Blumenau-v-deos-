@@ -1,0 +1,84 @@
+{
+  "estilo": "fauna",
+  "manchete": "Praia da Tainha: achou uma pele de serpente? É a troca natural; a dona já seguiu seu caminho",
+  "mancheteInicio": 0,
+  "vinhetaTexto": [
+    "Fauna de",
+    "Bombinhas"
+  ],
+  "rodape": "brand/bombinhas/banner-guia-fauna.png",
+  "transicao": 0.8,
+  "mancheteFonte": 40,
+  "logo": "",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/tainha-jararaca-falsa/clipe-01.mp4",
+      "duracao": 5.5,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.15,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/tainha-jararaca-falsa/clipe-02.mp4",
+      "duracao": 5,
+      "zoom": "vai-e-volta",
+      "zoomIntensidade": 0.3,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/tainha-jararaca-falsa/clipe-03.mp4",
+      "duracao": 5,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.3,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/tainha-jararaca-falsa/clipe-04.mp4",
+      "duracao": 4.5,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "50% 30%",
+      "zoomIntensidade": 0.2,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/tainha-jararaca-falsa/clipe-05.mp4",
+      "duracao": 4.5,
+      "zoom": "sair",
+      "zoomIntensidade": 0.3,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/tainha-jararaca-falsa/clipe-06.mp4",
+      "duracao": 5,
+      "zoom": "sair",
+      "zoomIntensidade": 0.15,
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Praia da Tainha · Bombinhas",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

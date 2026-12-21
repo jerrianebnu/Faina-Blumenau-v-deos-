@@ -1,0 +1,78 @@
+{
+  "alvo": 21.5,
+  "total": 29.5,
+  "clipes": [
+    {
+      "arquivo": "work/tainha-jararaca-falsa/clipe-01.mp4",
+      "duracao": 5.5,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto1.mp4",
+        "inicio": 0,
+        "fim": 5.5,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/tainha-jararaca-falsa/clipe-02.mp4",
+      "duracao": 5,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto2.mp4",
+        "inicio": 0,
+        "fim": 5,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/tainha-jararaca-falsa/clipe-03.mp4",
+      "duracao": 5,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto3.mp4",
+        "inicio": 0,
+        "fim": 5,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/tainha-jararaca-falsa/clipe-04.mp4",
+      "duracao": 4.5,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto1.mp4",
+        "inicio": 0,
+        "fim": 4.5,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/tainha-jararaca-falsa/clipe-05.mp4",
+      "duracao": 4.5,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto2.mp4",
+        "inicio": 0,
+        "fim": 4.5,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/tainha-jararaca-falsa/clipe-06.mp4",
+      "duracao": 5,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto1.mp4",
+        "inicio": 0,
+        "fim": 5,
+        "nota": null
+      }
+    }
+  ]
+}
