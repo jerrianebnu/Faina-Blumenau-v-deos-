@@ -1,0 +1,80 @@
+{
+  "projeto": "mariscal-coral",
+  "geradoEm": "2026-12-22T01:15:38.411Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "foto.mp4",
+      "duracao": 14,
+      "largura": 612,
+      "altura": 816,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "foto.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.63,
+      "duracao": 4.63,
+      "nota": 74.1,
+      "metricas": {
+        "nitidez": 0.79,
+        "exposicao": 0.89,
+        "cor": 0.19,
+        "estabilidade": 1,
+        "blur": 3.5,
+        "luma": 129.5,
+        "saturacao": 10.6,
+        "variacao": 0
+      }
+    },
+    {
+      "arquivo": "foto.mp4",
+      "cena": 1,
+      "inicio": 9.27,
+      "fim": 13.9,
+      "duracao": 4.63,
+      "nota": 74.1,
+      "metricas": {
+        "nitidez": 0.78,
+        "exposicao": 0.89,
+        "cor": 0.19,
+        "estabilidade": 1,
+        "blur": 3.51,
+        "luma": 129.5,
+        "saturacao": 10.7,
+        "variacao": 0
+      }
+    },
+    {
+      "arquivo": "foto.mp4",
+      "cena": 1,
+      "inicio": 4.63,
+      "fim": 9.27,
+      "duracao": 4.63,
+      "nota": 74,
+      "metricas": {
+        "nitidez": 0.79,
+        "exposicao": 0.89,
+        "cor": 0.19,
+        "estabilidade": 1,
+        "blur": 3.5,
+        "luma": 129.5,
+        "saturacao": 10.7,
+        "variacao": 0.05
+      }
+    }
+  ]
+}

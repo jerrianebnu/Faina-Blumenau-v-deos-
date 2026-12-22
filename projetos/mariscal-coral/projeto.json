@@ -1,0 +1,19 @@
+{
+  "estilo": "fauna",
+  "manchete": "Mariscal: coral-verdadeira não se mata; ela tem seu papel na natureza",
+  "logo": "",
+  "vinhetaTexto": ["Fauna de", "Bombinhas"],
+  "rodape": "brand/bombinhas/banner-guia-fauna.png",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Mariscal · Bombinhas",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "",
+  "mancheteFonte": 40,
+  "textosNoTopo": true,
+  "enquadramento": "cortar",
+  "estabilizar": false,
+  "cor": "realce",
+  "cenas": [
+    {"arquivo": "foto.mp4", "inicio": 0, "fim": 13.0, "zoom": "vai-e-volta", "zoomOrigem": "52% 52%", "zoomIntensidade": 0.25, "volume": 0}
+  ]
+}
