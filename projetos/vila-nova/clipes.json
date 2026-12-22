@@ -1,0 +1,42 @@
+{
+  "alvo": 22.5,
+  "total": 32.8,
+  "clipes": [
+    {
+      "arquivo": "work/vila-nova/clipe-01.mp4",
+      "duracao": 5.3,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v2.mp4",
+        "inicio": 3.5,
+        "fim": 8.8,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/vila-nova/clipe-02.mp4",
+      "duracao": 11.1,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v2.mp4",
+        "inicio": 18.5,
+        "fim": 29.6,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/vila-nova/clipe-03.mp4",
+      "duracao": 16.4,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v1.mp4",
+        "inicio": 21,
+        "fim": 37.4,
+        "nota": null
+      }
+    }
+  ]
+}

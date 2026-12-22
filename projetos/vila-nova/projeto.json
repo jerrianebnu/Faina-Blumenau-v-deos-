@@ -1,0 +1,19 @@
+{
+  "estilo": "fauna",
+  "manchete": "Vila Nova: porco-espinho perto da mata segue sozinho; em risco de atropelamento ou cães, chame a Polícia Militar Ambiental",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Vila Nova · Blumenau",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.5,
+  "transicao": 0.8,
+  "mancheteFonte": 36,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "cinema",
+  "cenas": [
+    {"arquivo": "v2.mp4", "inicio": 3.5, "fim": 8.8},
+    {"arquivo": "v2.mp4", "inicio": 18.5, "fim": 29.6},
+    {"arquivo": "v1.mp4", "inicio": 21.0, "fim": 37.4}
+  ]
+}
