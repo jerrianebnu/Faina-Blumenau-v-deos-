@@ -1,0 +1,100 @@
+{
+  "projeto": "prainha",
+  "geradoEm": "2026-12-22T11:36:01.444Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "video.mp4",
+      "duracao": 19.488022,
+      "largura": 720,
+      "altura": 1280,
+      "fps": 58.343529529819456,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": [
+        0.0008
+      ]
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 4.85,
+      "fim": 9.69,
+      "duracao": 4.85,
+      "nota": 48.7,
+      "metricas": {
+        "nitidez": 0.74,
+        "exposicao": 0.85,
+        "cor": 0.07,
+        "estabilidade": 0.18,
+        "blur": 3.85,
+        "luma": 133,
+        "saturacao": 4.1,
+        "variacao": 18.09
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 14.54,
+      "fim": 19.39,
+      "duracao": 4.85,
+      "nota": 48.3,
+      "metricas": {
+        "nitidez": 0.77,
+        "exposicao": 0.89,
+        "cor": 0.17,
+        "estabilidade": 0,
+        "blur": 3.58,
+        "luma": 128.6,
+        "saturacao": 9.3,
+        "variacao": 24.53
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 9.69,
+      "fim": 14.54,
+      "duracao": 4.85,
+      "nota": 47.3,
+      "metricas": {
+        "nitidez": 0.75,
+        "exposicao": 0.94,
+        "cor": 0.11,
+        "estabilidade": 0,
+        "blur": 3.75,
+        "luma": 123.7,
+        "saturacao": 6,
+        "variacao": 23.1
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.85,
+      "duracao": 4.85,
+      "nota": 43.1,
+      "metricas": {
+        "nitidez": 0.73,
+        "exposicao": 0.8,
+        "cor": 0.08,
+        "estabilidade": 0,
+        "blur": 3.88,
+        "luma": 138,
+        "saturacao": 4.3,
+        "variacao": 22.65
+      }
+    }
+  ]
+}

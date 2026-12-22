@@ -1,0 +1,15 @@
+{
+  "estilo": "fauna",
+  "manchete": "Prainha: rio limpo e margem preservada; eis todo o luxo que a capivara deseja",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Prainha · Blumenau",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "",
+  "mancheteFonte": 40,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "cinema",
+  "cenas": [
+    {"arquivo": "video.mp4", "inicio": 1.1, "fim": 19.4}
+  ]
+}

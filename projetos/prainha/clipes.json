@@ -1,0 +1,18 @@
+{
+  "alvo": 21.5,
+  "total": 18.3,
+  "clipes": [
+    {
+      "arquivo": "work/prainha/clipe-01.mp4",
+      "duracao": 18.3,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 1.1,
+        "fim": 19.4,
+        "nota": null
+      }
+    }
+  ]
+}
