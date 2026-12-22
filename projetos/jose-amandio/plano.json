@@ -1,0 +1,41 @@
+{
+  "estilo": "fauna",
+  "manchete": "José Amândio: a rua cruzou o caminho das capivaras; cabe a nós frear",
+  "mancheteInicio": 0,
+  "vinhetaTexto": [
+    "Fauna de",
+    "Bombinhas"
+  ],
+  "rodape": "brand/bombinhas/banner-guia-fauna.png",
+  "mancheteFonte": 40,
+  "logo": "",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/jose-amandio/clipe-01.mp4",
+      "duracao": 18.7,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "José Amândio · Bombinhas",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

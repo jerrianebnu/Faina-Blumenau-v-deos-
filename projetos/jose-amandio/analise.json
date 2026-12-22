@@ -1,0 +1,116 @@
+{
+  "projeto": "jose-amandio",
+  "geradoEm": "2026-12-22T12:12:18.945Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "video.mov",
+      "duracao": 21.92,
+      "largura": 296,
+      "altura": 640,
+      "fps": 29.916,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "video.mov",
+      "cena": 1,
+      "inicio": 17.46,
+      "fim": 21.82,
+      "duracao": 4.36,
+      "nota": 36.5,
+      "metricas": {
+        "nitidez": 0.32,
+        "exposicao": 0.79,
+        "cor": 0.18,
+        "estabilidade": 0.24,
+        "blur": 6.76,
+        "luma": 96.5,
+        "saturacao": 9.9,
+        "variacao": 16.7
+      }
+    },
+    {
+      "arquivo": "video.mov",
+      "cena": 1,
+      "inicio": 4.36,
+      "fim": 8.73,
+      "duracao": 4.36,
+      "nota": 32.8,
+      "metricas": {
+        "nitidez": 0.34,
+        "exposicao": 0.54,
+        "cor": 0.14,
+        "estabilidade": 0.29,
+        "blur": 6.6,
+        "luma": 71.9,
+        "saturacao": 7.5,
+        "variacao": 15.55
+      }
+    },
+    {
+      "arquivo": "video.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.36,
+      "duracao": 4.36,
+      "nota": 28.2,
+      "metricas": {
+        "nitidez": 0.24,
+        "exposicao": 0.6,
+        "cor": 0.17,
+        "estabilidade": 0.17,
+        "blur": 7.3,
+        "luma": 77.6,
+        "saturacao": 9.5,
+        "variacao": 18.19
+      }
+    },
+    {
+      "arquivo": "video.mov",
+      "cena": 1,
+      "inicio": 13.09,
+      "fim": 17.46,
+      "duracao": 4.36,
+      "nota": 19.3,
+      "metricas": {
+        "nitidez": 0.02,
+        "exposicao": 0.68,
+        "cor": 0.09,
+        "estabilidade": 0.12,
+        "blur": 8.86,
+        "luma": 86.4,
+        "saturacao": 4.8,
+        "variacao": 19.25
+      }
+    },
+    {
+      "arquivo": "video.mov",
+      "cena": 1,
+      "inicio": 8.73,
+      "fim": 13.09,
+      "duracao": 4.36,
+      "nota": 18.7,
+      "metricas": {
+        "nitidez": 0.11,
+        "exposicao": 0.64,
+        "cor": 0.1,
+        "estabilidade": 0,
+        "blur": 8.23,
+        "luma": 81.7,
+        "saturacao": 5.7,
+        "variacao": 22.38
+      }
+    }
+  ]
+}
