@@ -1,16 +1,16 @@
 {
   "alvo": 22.5,
-  "total": 18.7,
+  "total": 21.9,
   "clipes": [
     {
       "arquivo": "work/jose-amandio/clipe-01.mp4",
-      "duracao": 18.7,
+      "duracao": 21.9,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "video.mov",
-        "inicio": 3,
-        "fim": 21.7,
+        "inicio": 0,
+        "fim": 21.9,
         "nota": null
       }
     }
