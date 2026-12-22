@@ -1,0 +1,22 @@
+{
+  "estilo": "fauna",
+  "manchete": "Mariscal: tamanduá na calçada? Não persiga; afaste cães e deixe-o seguir",
+  "logo": "",
+  "vinhetaTexto": ["Fauna de", "Bombinhas"],
+  "rodape": "brand/bombinhas/banner-guia-fauna.png",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Mariscal · Bombinhas",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.5,
+  "transicao": 0.8,
+  "mancheteFonte": 40,
+  "textosNoTopo": true,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "cinema",
+  "cenas": [
+    {"arquivo": "video.mov", "inicio": 1.2, "fim": 8.0, "volume": 0},
+    {"arquivo": "video.mov", "inicio": 13.6, "fim": 21.4, "volume": 0}
+  ]
+}

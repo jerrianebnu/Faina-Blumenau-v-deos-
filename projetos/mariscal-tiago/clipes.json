@@ -1,0 +1,30 @@
+{
+  "alvo": 22.5,
+  "total": 14.6,
+  "clipes": [
+    {
+      "arquivo": "work/mariscal-tiago/clipe-01.mp4",
+      "duracao": 6.8,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mov",
+        "inicio": 1.2,
+        "fim": 8,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/mariscal-tiago/clipe-02.mp4",
+      "duracao": 7.8,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mov",
+        "inicio": 13.6,
+        "fim": 21.4,
+        "nota": null
+      }
+    }
+  ]
+}
