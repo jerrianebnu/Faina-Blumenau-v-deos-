@@ -1,0 +1,111 @@
+{
+  "estilo": "fauna",
+  "manchete": "Salto Weissbach: presa em cola de rato, a dormideira foi tratada no Hospital Escola Veterinário da FURB e voltou à mata",
+  "mancheteInicio": 0,
+  "transicao": 0.8,
+  "mancheteFonte": 36,
+  "mancheteJanelas": [
+    [
+      16.4,
+      53.8
+    ]
+  ],
+  "letreiros": [
+    {
+      "tipo": "legenda",
+      "texto": "15 de dezembro: dormideira presa em cola de rato é resgatada pelo Programa de Resgate de Fauna Silvestre da SEMMAS",
+      "inicio": 2.4,
+      "fim": 6.5
+    },
+    {
+      "tipo": "legenda",
+      "texto": "Tratada no Hospital Escola Veterinário da FURB",
+      "inicio": 6.8,
+      "fim": 10.5
+    },
+    {
+      "tipo": "legenda",
+      "texto": "17 de dezembro: recebeu alta e foi levada para a soltura em uma área segura",
+      "inicio": 10.8,
+      "fim": 15.8
+    },
+    {
+      "tipo": "legenda",
+      "texto": "Agradecimentos:\nPrograma de Resgate de Fauna Silvestre da SEMMAS\nEquipe do SAASBLU do HEV-FURB\nBruno Taffarel Rosa, pelo acionamento do resgate",
+      "inicio": 54.3,
+      "fim": 61.7
+    }
+  ],
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/dormideira-cola/clipe-01.mp4",
+      "duracao": 11,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "45% 40%",
+      "zoomIntensidade": 0.15,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/dormideira-cola/clipe-02.mp4",
+      "duracao": 6,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.3,
+      "velocidade": 1
+    },
+    {
+      "volume": 0.6,
+      "arquivo": "work/dormideira-cola/clipe-03.mp4",
+      "duracao": 9.5,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0.6,
+      "arquivo": "work/dormideira-cola/clipe-04.mp4",
+      "duracao": 4.7,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/dormideira-cola/clipe-05.mp4",
+      "duracao": 8,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/dormideira-cola/clipe-06.mp4",
+      "duracao": 8,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/dormideira-cola/clipe-07.mp4",
+      "duracao": 22,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Salto Weissbach · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

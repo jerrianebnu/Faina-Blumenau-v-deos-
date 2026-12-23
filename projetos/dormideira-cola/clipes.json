@@ -1,0 +1,90 @@
+{
+  "alvo": 22,
+  "total": 69.2,
+  "clipes": [
+    {
+      "arquivo": "work/dormideira-cola/clipe-01.mp4",
+      "duracao": 11,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "cola.mp4",
+        "inicio": 0,
+        "fim": 11,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/dormideira-cola/clipe-02.mp4",
+      "duracao": 6,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "caixa.mp4",
+        "inicio": 0,
+        "fim": 6,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/dormideira-cola/clipe-03.mp4",
+      "duracao": 9.5,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v4.mov",
+        "inicio": 0,
+        "fim": 9.5,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/dormideira-cola/clipe-04.mp4",
+      "duracao": 4.7,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v2.mov",
+        "inicio": 2.5,
+        "fim": 7.2,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/dormideira-cola/clipe-05.mp4",
+      "duracao": 8,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v5.mov",
+        "inicio": 1,
+        "fim": 9,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/dormideira-cola/clipe-06.mp4",
+      "duracao": 8,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v6.mov",
+        "inicio": 1,
+        "fim": 9,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/dormideira-cola/clipe-07.mp4",
+      "duracao": 22,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v8.mp4",
+        "inicio": 5,
+        "fim": 27,
+        "nota": null
+      }
+    }
+  ]
+}
