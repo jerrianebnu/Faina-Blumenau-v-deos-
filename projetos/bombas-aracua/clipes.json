@@ -1,0 +1,66 @@
+{
+  "alvo": 22.5,
+  "total": 30.5,
+  "clipes": [
+    {
+      "arquivo": "work/bombas-aracua/clipe-01.mp4",
+      "duracao": 5,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto1.mp4",
+        "inicio": 0,
+        "fim": 5,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/bombas-aracua/clipe-02.mp4",
+      "duracao": 5,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "foto2.mp4",
+        "inicio": 0,
+        "fim": 5,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/bombas-aracua/clipe-03.mp4",
+      "duracao": 6,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 0.5,
+        "fim": 6.5,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/bombas-aracua/clipe-04.mp4",
+      "duracao": 8,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 16,
+        "fim": 24,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/bombas-aracua/clipe-05.mp4",
+      "duracao": 6.5,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 35,
+        "fim": 41.5,
+        "nota": null
+      }
+    }
+  ]
+}

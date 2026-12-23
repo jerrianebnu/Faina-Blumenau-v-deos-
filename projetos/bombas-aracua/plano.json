@@ -1,0 +1,71 @@
+{
+  "estilo": "fauna",
+  "manchete": "Bombas: calor forte? O aracuã também foge do sol; plante árvores nativas",
+  "mancheteInicio": 0,
+  "vinhetaTexto": [
+    "Fauna de",
+    "Bombinhas"
+  ],
+  "rodape": "brand/bombinhas/banner-guia-fauna.png",
+  "transicao": 0.8,
+  "mancheteFonte": 40,
+  "logo": "",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/bombas-aracua/clipe-01.mp4",
+      "duracao": 5,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "50% 35%",
+      "zoomIntensidade": 0.15,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/bombas-aracua/clipe-02.mp4",
+      "duracao": 5,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "55% 45%",
+      "zoomIntensidade": 0.15,
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/bombas-aracua/clipe-03.mp4",
+      "duracao": 6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/bombas-aracua/clipe-04.mp4",
+      "duracao": 8,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/bombas-aracua/clipe-05.mp4",
+      "duracao": 6.5,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Bombas · Bombinhas",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

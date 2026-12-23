@@ -1,0 +1,23 @@
+{
+  "estilo": "fauna",
+  "manchete": "Bombas: calor forte? O aracuã também foge do sol; plante árvores nativas",
+  "logo": "",
+  "vinhetaTexto": ["Fauna de", "Bombinhas"],
+  "rodape": "brand/bombinhas/banner-guia-fauna.png",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Bombas · Bombinhas",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "",
+  "transicao": 0.8,
+  "mancheteFonte": 40,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "cinema",
+  "cenas": [
+    {"arquivo": "foto1.mp4", "inicio": 0, "fim": 5.0, "zoom": "vai-e-volta", "zoomOrigem": "50% 35%", "zoomIntensidade": 0.15, "volume": 0},
+    {"arquivo": "foto2.mp4", "inicio": 0, "fim": 5.0, "zoom": "vai-e-volta", "zoomOrigem": "55% 45%", "zoomIntensidade": 0.15, "volume": 0},
+    {"arquivo": "video.mp4", "inicio": 0.5, "fim": 6.5},
+    {"arquivo": "video.mp4", "inicio": 16.0, "fim": 24.0},
+    {"arquivo": "video.mp4", "inicio": 35.0, "fim": 41.5}
+  ]
+}
