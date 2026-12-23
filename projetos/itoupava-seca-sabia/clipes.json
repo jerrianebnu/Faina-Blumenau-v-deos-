@@ -1,0 +1,30 @@
+{
+  "alvo": 22.5,
+  "total": 37.3,
+  "clipes": [
+    {
+      "arquivo": "work/itoupava-seca-sabia/clipe-01.mp4",
+      "duracao": 6.4,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v1.mov",
+        "inicio": 0.8,
+        "fim": 7.2,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/itoupava-seca-sabia/clipe-02.mp4",
+      "duracao": 30.9,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v2-claro.mp4",
+        "inicio": 0,
+        "fim": 30.9,
+        "nota": null
+      }
+    }
+  ]
+}

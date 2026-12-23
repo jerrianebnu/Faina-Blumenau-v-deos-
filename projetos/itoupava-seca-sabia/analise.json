@@ -1,0 +1,340 @@
+{
+  "projeto": "itoupava-seca-sabia",
+  "geradoEm": "2026-12-23T12:49:21.622Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "v1.mov",
+      "duracao": 10.771667,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 54.57920792079208,
+      "temAudio": true,
+      "codec": "hevc",
+      "transferencia": "arib-std-b67",
+      "hdr": true,
+      "bits": 10,
+      "cortes": []
+    },
+    {
+      "arquivo": "v2-claro.mp4",
+      "duracao": 31,
+      "largura": 720,
+      "altura": 1280,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "v2.mp4",
+      "duracao": 30.996667,
+      "largura": 720,
+      "altura": 1280,
+      "fps": 30.00322615334982,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "v1.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 5.34,
+      "duracao": 5.34,
+      "nota": 59.3,
+      "metricas": {
+        "nitidez": 0.56,
+        "exposicao": 0.98,
+        "cor": 0.18,
+        "estabilidade": 0.66,
+        "blur": 5.08,
+        "luma": 116.1,
+        "saturacao": 9.9,
+        "variacao": 7.54
+      }
+    },
+    {
+      "arquivo": "v1.mov",
+      "cena": 1,
+      "inicio": 5.34,
+      "fim": 10.67,
+      "duracao": 5.34,
+      "nota": 58.4,
+      "metricas": {
+        "nitidez": 0.62,
+        "exposicao": 0.98,
+        "cor": 0.16,
+        "estabilidade": 0.55,
+        "blur": 4.64,
+        "luma": 116.1,
+        "saturacao": 8.7,
+        "variacao": 9.83
+      }
+    },
+    {
+      "arquivo": "v2-claro.mp4",
+      "cena": 1,
+      "inicio": 8.83,
+      "fim": 13.24,
+      "duracao": 4.41,
+      "nota": 54,
+      "metricas": {
+        "nitidez": 0.7,
+        "exposicao": 0.57,
+        "cor": 0.08,
+        "estabilidade": 0.67,
+        "blur": 4.13,
+        "luma": 75.2,
+        "saturacao": 4.3,
+        "variacao": 7.32
+      }
+    },
+    {
+      "arquivo": "v2-claro.mp4",
+      "cena": 1,
+      "inicio": 22.07,
+      "fim": 26.49,
+      "duracao": 4.41,
+      "nota": 53.7,
+      "metricas": {
+        "nitidez": 0.69,
+        "exposicao": 0.56,
+        "cor": 0.09,
+        "estabilidade": 0.65,
+        "blur": 4.14,
+        "luma": 74,
+        "saturacao": 5.2,
+        "variacao": 7.61
+      }
+    },
+    {
+      "arquivo": "v2-claro.mp4",
+      "cena": 1,
+      "inicio": 26.49,
+      "fim": 30.9,
+      "duracao": 4.41,
+      "nota": 53.3,
+      "metricas": {
+        "nitidez": 0.69,
+        "exposicao": 0.59,
+        "cor": 0.09,
+        "estabilidade": 0.63,
+        "blur": 4.2,
+        "luma": 76.5,
+        "saturacao": 4.9,
+        "variacao": 8.07
+      }
+    },
+    {
+      "arquivo": "v2-claro.mp4",
+      "cena": 1,
+      "inicio": 17.66,
+      "fim": 22.07,
+      "duracao": 4.41,
+      "nota": 52.5,
+      "metricas": {
+        "nitidez": 0.68,
+        "exposicao": 0.6,
+        "cor": 0.09,
+        "estabilidade": 0.59,
+        "blur": 4.24,
+        "luma": 78.3,
+        "saturacao": 5,
+        "variacao": 8.97
+      }
+    },
+    {
+      "arquivo": "v2-claro.mp4",
+      "cena": 1,
+      "inicio": 13.24,
+      "fim": 17.66,
+      "duracao": 4.41,
+      "nota": 52.2,
+      "metricas": {
+        "nitidez": 0.68,
+        "exposicao": 0.6,
+        "cor": 0.08,
+        "estabilidade": 0.59,
+        "blur": 4.23,
+        "luma": 78.3,
+        "saturacao": 4.3,
+        "variacao": 9
+      }
+    },
+    {
+      "arquivo": "v2.mp4",
+      "cena": 1,
+      "inicio": 8.83,
+      "fim": 13.24,
+      "duracao": 4.41,
+      "nota": 50,
+      "metricas": {
+        "nitidez": 0.72,
+        "exposicao": 0.28,
+        "cor": 0.08,
+        "estabilidade": 0.7,
+        "blur": 3.95,
+        "luma": 46.1,
+        "saturacao": 4.2,
+        "variacao": 6.56
+      }
+    },
+    {
+      "arquivo": "v2.mp4",
+      "cena": 1,
+      "inicio": 22.07,
+      "fim": 26.48,
+      "duracao": 4.41,
+      "nota": 49.3,
+      "metricas": {
+        "nitidez": 0.71,
+        "exposicao": 0.27,
+        "cor": 0.09,
+        "estabilidade": 0.68,
+        "blur": 4,
+        "luma": 45.4,
+        "saturacao": 5.2,
+        "variacao": 7.11
+      }
+    },
+    {
+      "arquivo": "v2-claro.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.41,
+      "duracao": 4.41,
+      "nota": 49,
+      "metricas": {
+        "nitidez": 0.67,
+        "exposicao": 0.57,
+        "cor": 0.09,
+        "estabilidade": 0.5,
+        "blur": 4.34,
+        "luma": 74.8,
+        "saturacao": 4.7,
+        "variacao": 10.92
+      }
+    },
+    {
+      "arquivo": "v2.mp4",
+      "cena": 1,
+      "inicio": 26.48,
+      "fim": 30.9,
+      "duracao": 4.41,
+      "nota": 49,
+      "metricas": {
+        "nitidez": 0.7,
+        "exposicao": 0.3,
+        "cor": 0.09,
+        "estabilidade": 0.66,
+        "blur": 4.07,
+        "luma": 48,
+        "saturacao": 4.9,
+        "variacao": 7.47
+      }
+    },
+    {
+      "arquivo": "v2.mp4",
+      "cena": 1,
+      "inicio": 17.66,
+      "fim": 22.07,
+      "duracao": 4.41,
+      "nota": 48.1,
+      "metricas": {
+        "nitidez": 0.7,
+        "exposicao": 0.32,
+        "cor": 0.09,
+        "estabilidade": 0.62,
+        "blur": 4.12,
+        "luma": 49.7,
+        "saturacao": 5,
+        "variacao": 8.31
+      }
+    },
+    {
+      "arquivo": "v2.mp4",
+      "cena": 1,
+      "inicio": 13.24,
+      "fim": 17.66,
+      "duracao": 4.41,
+      "nota": 47.5,
+      "metricas": {
+        "nitidez": 0.7,
+        "exposicao": 0.31,
+        "cor": 0.08,
+        "estabilidade": 0.6,
+        "blur": 4.08,
+        "luma": 49.3,
+        "saturacao": 4.3,
+        "variacao": 8.75
+      }
+    },
+    {
+      "arquivo": "v2-claro.mp4",
+      "cena": 1,
+      "inicio": 4.41,
+      "fim": 8.83,
+      "duracao": 4.41,
+      "nota": 46.1,
+      "metricas": {
+        "nitidez": 0.61,
+        "exposicao": 0.58,
+        "cor": 0.09,
+        "estabilidade": 0.44,
+        "blur": 4.7,
+        "luma": 76.4,
+        "saturacao": 4.9,
+        "variacao": 12.26
+      }
+    },
+    {
+      "arquivo": "v2.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.41,
+      "duracao": 4.41,
+      "nota": 44.9,
+      "metricas": {
+        "nitidez": 0.69,
+        "exposicao": 0.28,
+        "cor": 0.09,
+        "estabilidade": 0.54,
+        "blur": 4.19,
+        "luma": 46,
+        "saturacao": 4.8,
+        "variacao": 10.05
+      }
+    },
+    {
+      "arquivo": "v2.mp4",
+      "cena": 1,
+      "inicio": 4.41,
+      "fim": 8.83,
+      "duracao": 4.41,
+      "nota": 41.8,
+      "metricas": {
+        "nitidez": 0.64,
+        "exposicao": 0.29,
+        "cor": 0.09,
+        "estabilidade": 0.47,
+        "blur": 4.51,
+        "luma": 47.1,
+        "saturacao": 4.9,
+        "variacao": 11.66
+      }
+    }
+  ]
+}

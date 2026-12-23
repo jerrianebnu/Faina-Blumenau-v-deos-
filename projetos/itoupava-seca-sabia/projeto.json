@@ -1,0 +1,19 @@
+{
+  "estilo": "fauna",
+  "manchete": "Itoupava Seca: o sabiá-laranjeira escolheu a casa; cabe aos moradores dar sossego ao ninho",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Itoupava Seca · Blumenau",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "",
+  "transicao": 0.8,
+  "mancheteFonte": 40,
+  "textosNoTopo": true,
+  "textosNoTopoAte": 6.0,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "cinema",
+  "cenas": [
+    {"arquivo": "v1.mov", "inicio": 0.8, "fim": 7.2, "volume": 0},
+    {"arquivo": "v2-claro.mp4", "inicio": 0.0, "fim": 30.9}
+  ]
+}
