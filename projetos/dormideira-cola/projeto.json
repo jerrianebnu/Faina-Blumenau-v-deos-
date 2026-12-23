@@ -1,0 +1,29 @@
+{
+  "estilo": "fauna",
+  "manchete": "Salto Weissbach: presa em cola de rato, a dormideira foi tratada no Hospital Escola Veterinário da FURB e voltou à mata",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Salto Weissbach · Blumenau",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "",
+  "transicao": 0.8,
+  "mancheteFonte": 36,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "cinema",
+  "mancheteJanelas": [[16.4, 53.8]],
+  "letreiros": [
+    {"tipo": "legenda", "texto": "15 de dezembro: dormideira presa em cola de rato é resgatada pelo Programa de Resgate de Fauna Silvestre da SEMMAS", "inicio": 2.4, "fim": 6.5},
+    {"tipo": "legenda", "texto": "Tratada no Hospital Escola Veterinário da FURB", "inicio": 6.8, "fim": 10.5},
+    {"tipo": "legenda", "texto": "17 de dezembro: recebeu alta e foi levada para a soltura em uma área segura", "inicio": 10.8, "fim": 15.8},
+    {"tipo": "legenda", "texto": "Agradecimentos:\nPrograma de Resgate de Fauna Silvestre da SEMMAS\nEquipe do SAASBLU do HEV-FURB\nBruno Taffarel Rosa, pelo acionamento do resgate", "inicio": 54.3, "fim": 61.7}
+  ],
+  "cenas": [
+    {"arquivo": "cola.mp4", "inicio": 0, "fim": 11.0, "zoom": "vai-e-volta", "zoomOrigem": "45% 40%", "zoomIntensidade": 0.15, "volume": 0},
+    {"arquivo": "caixa.mp4", "inicio": 0, "fim": 6.0, "zoom": "entrar", "zoomIntensidade": 0.3, "volume": 0},
+    {"arquivo": "v4.mov", "inicio": 0.0, "fim": 9.5, "volume": 0.6},
+    {"arquivo": "v2.mov", "inicio": 2.5, "fim": 7.2, "volume": 0.6},
+    {"arquivo": "v5.mov", "inicio": 1.0, "fim": 9.0},
+    {"arquivo": "v6.mov", "inicio": 1.0, "fim": 9.0},
+    {"arquivo": "v8.mp4", "inicio": 5.0, "fim": 27.0}
+  ]
+}

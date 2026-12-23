@@ -83,6 +83,8 @@ export const Letreiro: React.FC<{tipo: 'legenda' | 'nome'; texto: string; subtit
             boxDecorationBreak: 'clone',
             WebkitBoxDecorationBreak: 'clone',
             borderRadius: 6,
+            // "\n" no texto quebra a linha (ex.: agradecimentos em lista).
+            whiteSpace: 'pre-line',
           }}
         >
           {texto}
