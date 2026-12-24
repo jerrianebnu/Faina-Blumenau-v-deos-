@@ -1,12 +1,25 @@
 {
   "projeto": "testo-salto-atropelamento",
-  "geradoEm": "2026-12-24T21:40:16.829Z",
+  "geradoEm": "2026-12-24T21:57:51.609Z",
   "criterios": {
     "limiarCena": 0.3,
     "janela": 4,
     "minimo": 1.6
   },
   "fontes": [
+    {
+      "arquivo": "aviso.mp4",
+      "duracao": 7,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
     {
       "arquivo": "foto.mp4",
       "duracao": 11,
@@ -116,6 +129,24 @@
       }
     },
     {
+      "arquivo": "streetview.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.2,
+      "duracao": 4.2,
+      "nota": 64.3,
+      "metricas": {
+        "nitidez": 0.63,
+        "exposicao": 0.99,
+        "cor": 0.13,
+        "estabilidade": 0.8,
+        "blur": 4.59,
+        "luma": 116.8,
+        "saturacao": 6.9,
+        "variacao": 4.41
+      }
+    },
+    {
       "arquivo": "tela.mp4",
       "cena": 1,
       "inicio": 0,
@@ -131,24 +162,6 @@
         "luma": 116.7,
         "saturacao": 7.6,
         "variacao": 6.5
-      }
-    },
-    {
-      "arquivo": "streetview.mp4",
-      "cena": 1,
-      "inicio": 0,
-      "fim": 4.2,
-      "duracao": 4.2,
-      "nota": 63.4,
-      "metricas": {
-        "nitidez": 0.67,
-        "exposicao": 1,
-        "cor": 0.13,
-        "estabilidade": 0.7,
-        "blur": 4.31,
-        "luma": 117.6,
-        "saturacao": 7.4,
-        "variacao": 6.69
       }
     },
     {
@@ -172,19 +185,19 @@
     {
       "arquivo": "streetview.mp4",
       "cena": 1,
-      "inicio": 25.18,
-      "fim": 29.37,
+      "inicio": 16.78,
+      "fim": 20.98,
       "duracao": 4.2,
-      "nota": 62.8,
+      "nota": 60.5,
       "metricas": {
-        "nitidez": 0.68,
-        "exposicao": 0.85,
-        "cor": 0.12,
-        "estabilidade": 0.79,
-        "blur": 4.26,
-        "luma": 103.5,
-        "saturacao": 6.5,
-        "variacao": 4.66
+        "nitidez": 0.62,
+        "exposicao": 0.88,
+        "cor": 0.13,
+        "estabilidade": 0.75,
+        "blur": 4.67,
+        "luma": 106.4,
+        "saturacao": 7.1,
+        "variacao": 5.6
       }
     },
     {
@@ -226,37 +239,19 @@
     {
       "arquivo": "streetview.mp4",
       "cena": 1,
-      "inicio": 29.37,
-      "fim": 33.57,
+      "inicio": 25.18,
+      "fim": 29.37,
       "duracao": 4.2,
       "nota": 58.1,
       "metricas": {
-        "nitidez": 0.69,
-        "exposicao": 0.82,
-        "cor": 0.12,
-        "estabilidade": 0.6,
-        "blur": 4.17,
-        "luma": 100.2,
-        "saturacao": 6.6,
-        "variacao": 8.7
-      }
-    },
-    {
-      "arquivo": "streetview.mp4",
-      "cena": 1,
-      "inicio": 16.78,
-      "fim": 20.98,
-      "duracao": 4.2,
-      "nota": 58,
-      "metricas": {
-        "nitidez": 0.63,
-        "exposicao": 0.98,
-        "cor": 0.1,
-        "estabilidade": 0.58,
-        "blur": 4.62,
-        "luma": 120.2,
-        "saturacao": 5.4,
-        "variacao": 9.17
+        "nitidez": 0.65,
+        "exposicao": 0.59,
+        "cor": 0.16,
+        "estabilidade": 0.81,
+        "blur": 4.43,
+        "luma": 76.5,
+        "saturacao": 8.7,
+        "variacao": 4.08
       }
     },
     {
@@ -278,21 +273,21 @@
       }
     },
     {
-      "arquivo": "streetview.mp4",
+      "arquivo": "aviso.mp4",
       "cena": 1,
-      "inicio": 12.59,
-      "fim": 16.78,
-      "duracao": 4.2,
-      "nota": 57.1,
+      "inicio": 0,
+      "fim": 6.9,
+      "duracao": 6.9,
+      "nota": 55.3,
       "metricas": {
-        "nitidez": 0.63,
-        "exposicao": 0.93,
-        "cor": 0.08,
-        "estabilidade": 0.59,
-        "blur": 4.59,
-        "luma": 111.3,
-        "saturacao": 4.5,
-        "variacao": 9.02
+        "nitidez": 0.69,
+        "exposicao": 0.2,
+        "cor": 0.11,
+        "estabilidade": 1,
+        "blur": 4.16,
+        "luma": 38,
+        "saturacao": 5.8,
+        "variacao": 0
       }
     },
     {
@@ -316,19 +311,55 @@
     {
       "arquivo": "streetview.mp4",
       "cena": 1,
+      "inicio": 12.59,
+      "fim": 16.78,
+      "duracao": 4.2,
+      "nota": 54,
+      "metricas": {
+        "nitidez": 0.63,
+        "exposicao": 0.81,
+        "cor": 0.1,
+        "estabilidade": 0.56,
+        "blur": 4.61,
+        "luma": 98.6,
+        "saturacao": 5.4,
+        "variacao": 9.67
+      }
+    },
+    {
+      "arquivo": "streetview.mp4",
+      "cena": 1,
+      "inicio": 29.37,
+      "fim": 33.57,
+      "duracao": 4.2,
+      "nota": 51.5,
+      "metricas": {
+        "nitidez": 0.66,
+        "exposicao": 0.52,
+        "cor": 0.17,
+        "estabilidade": 0.59,
+        "blur": 4.39,
+        "luma": 69.9,
+        "saturacao": 9.3,
+        "variacao": 9.02
+      }
+    },
+    {
+      "arquivo": "streetview.mp4",
+      "cena": 1,
       "inicio": 4.2,
       "fim": 8.39,
       "duracao": 4.2,
-      "nota": 54.5,
+      "nota": 50.2,
       "metricas": {
-        "nitidez": 0.67,
-        "exposicao": 0.83,
-        "cor": 0.1,
-        "estabilidade": 0.49,
-        "blur": 4.31,
-        "luma": 134.6,
-        "saturacao": 5.6,
-        "variacao": 11.15
+        "nitidez": 0.58,
+        "exposicao": 0.71,
+        "cor": 0.09,
+        "estabilidade": 0.56,
+        "blur": 4.97,
+        "luma": 146.9,
+        "saturacao": 4.8,
+        "variacao": 9.61
       }
     },
     {
@@ -355,16 +386,16 @@
       "inicio": 20.98,
       "fim": 25.18,
       "duracao": 4.2,
-      "nota": 49.3,
+      "nota": 49,
       "metricas": {
         "nitidez": 0.65,
-        "exposicao": 0.91,
-        "cor": 0.11,
-        "estabilidade": 0.24,
+        "exposicao": 0.78,
+        "cor": 0.14,
+        "estabilidade": 0.31,
         "blur": 4.43,
-        "luma": 109.1,
-        "saturacao": 5.9,
-        "variacao": 16.65
+        "luma": 96.3,
+        "saturacao": 7.7,
+        "variacao": 15.21
       }
     },
     {
@@ -391,16 +422,16 @@
       "inicio": 8.39,
       "fim": 12.59,
       "duracao": 4.2,
-      "nota": 47.9,
+      "nota": 41.7,
       "metricas": {
-        "nitidez": 0.6,
-        "exposicao": 0.99,
-        "cor": 0.1,
-        "estabilidade": 0.19,
-        "blur": 4.77,
-        "luma": 118.9,
-        "saturacao": 5.7,
-        "variacao": 17.73
+        "nitidez": 0.56,
+        "exposicao": 0.96,
+        "cor": 0.14,
+        "estabilidade": 0,
+        "blur": 5.06,
+        "luma": 121.7,
+        "saturacao": 7.4,
+        "variacao": 21.91
       }
     }
   ]

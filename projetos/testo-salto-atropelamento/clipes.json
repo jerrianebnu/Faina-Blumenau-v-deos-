@@ -1,11 +1,23 @@
 {
   "alvo": 22.5,
-  "total": 29.5,
+  "total": 36,
   "clipes": [
     {
       "arquivo": "work/testo-salto-atropelamento/clipe-01.mp4",
-      "duracao": 4.5,
+      "duracao": 6.5,
       "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "aviso.mp4",
+        "inicio": 0,
+        "fim": 6.5,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/testo-salto-atropelamento/clipe-02.mp4",
+      "duracao": 4.5,
+      "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "foto.mp4",
@@ -15,9 +27,9 @@
       }
     },
     {
-      "arquivo": "work/testo-salto-atropelamento/clipe-02.mp4",
+      "arquivo": "work/testo-salto-atropelamento/clipe-03.mp4",
       "duracao": 6,
-      "zoom": "sair",
+      "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "foto.mp4",
@@ -27,9 +39,9 @@
       }
     },
     {
-      "arquivo": "work/testo-salto-atropelamento/clipe-03.mp4",
+      "arquivo": "work/testo-salto-atropelamento/clipe-04.mp4",
       "duracao": 7,
-      "zoom": "entrar",
+      "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "streetview.mp4",
@@ -39,9 +51,9 @@
       }
     },
     {
-      "arquivo": "work/testo-salto-atropelamento/clipe-04.mp4",
+      "arquivo": "work/testo-salto-atropelamento/clipe-05.mp4",
       "duracao": 6,
-      "zoom": "sair",
+      "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "streetview.mp4",
@@ -51,9 +63,9 @@
       }
     },
     {
-      "arquivo": "work/testo-salto-atropelamento/clipe-05.mp4",
+      "arquivo": "work/testo-salto-atropelamento/clipe-06.mp4",
       "duracao": 6,
-      "zoom": "entrar",
+      "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "mapa.mp4",

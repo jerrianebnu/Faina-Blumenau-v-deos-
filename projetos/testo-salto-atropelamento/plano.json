@@ -1,21 +1,34 @@
 {
   "estilo": "fauna",
-  "manchete": "Testo Salto: a mata segue do outro lado da rua, e o tamanduá não sabe que o asfalto mata",
+  "manchete": "Testo Salto: a mata segue do outro lado da estrada, e o tamanduá não sabe que o asfalto mata",
   "mancheteInicio": 0,
-  "transicao": 0.8,
+  "transicao": 1.5,
   "mancheteFonte": 40,
+  "mancheteJanelas": [
+    [
+      6.2,
+      99
+    ]
+  ],
   "logo": "brand/logo.png",
   "clipes": [
     {
       "volume": 0,
       "arquivo": "work/testo-salto-atropelamento/clipe-01.mp4",
-      "duracao": 4.5,
+      "duracao": 6.5,
       "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
       "arquivo": "work/testo-salto-atropelamento/clipe-02.mp4",
+      "duracao": 4.5,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/testo-salto-atropelamento/clipe-03.mp4",
       "duracao": 6,
       "zoom": "nenhum",
       "zoomPontos": [
@@ -42,21 +55,21 @@
     },
     {
       "volume": 0,
-      "arquivo": "work/testo-salto-atropelamento/clipe-03.mp4",
+      "arquivo": "work/testo-salto-atropelamento/clipe-04.mp4",
       "duracao": 7,
       "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
-      "arquivo": "work/testo-salto-atropelamento/clipe-04.mp4",
+      "arquivo": "work/testo-salto-atropelamento/clipe-05.mp4",
       "duracao": 6,
       "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
-      "arquivo": "work/testo-salto-atropelamento/clipe-05.mp4",
+      "arquivo": "work/testo-salto-atropelamento/clipe-06.mp4",
       "duracao": 6,
       "zoom": "entrar",
       "zoomOrigem": "50% 32%",
