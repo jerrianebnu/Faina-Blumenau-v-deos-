@@ -1,0 +1,66 @@
+{
+  "alvo": 36.5,
+  "total": 38.8,
+  "clipes": [
+    {
+      "arquivo": "work/passo-manso-coral/clipe-01.mp4",
+      "duracao": 9.7,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_4520.mov",
+        "inicio": 0,
+        "fim": 9.7,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/passo-manso-coral/clipe-02.mp4",
+      "duracao": 4.2,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_4521.mov",
+        "inicio": 0,
+        "fim": 4.2,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/passo-manso-coral/clipe-03.mp4",
+      "duracao": 6.2,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_4518.mov",
+        "inicio": 0,
+        "fim": 6.2,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/passo-manso-coral/clipe-04.mp4",
+      "duracao": 8.5,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_4519.mov",
+        "inicio": 0,
+        "fim": 8.5,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/passo-manso-coral/clipe-05.mp4",
+      "duracao": 10.2,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "IMG_4524.mov",
+        "inicio": 0,
+        "fim": 10.2,
+        "nota": null
+      }
+    }
+  ]
+}

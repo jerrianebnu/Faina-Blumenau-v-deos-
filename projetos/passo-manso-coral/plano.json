@@ -1,0 +1,93 @@
+{
+  "estilo": "fauna",
+  "manchete": "Passo Manso: a coral-verdadeira não ataca nem dá bote; mantenha distância",
+  "mancheteInicio": 0,
+  "transicao": 0.8,
+  "mancheteFonte": 40,
+  "mancheteJanelas": [
+    [
+      15.8,
+      33
+    ]
+  ],
+  "letreiros": [
+    {
+      "tipo": "legenda",
+      "estilo": "faixa",
+      "texto": "A coral-verdadeira não ataca e não dá bote",
+      "inicio": 2.4,
+      "fim": 6
+    },
+    {
+      "tipo": "legenda",
+      "estilo": "faixa",
+      "texto": "Quando se sente ameaçada, faz movimentos rápidos e irregulares, esconde a cabeça e ergue a cauda para confundir o predador",
+      "inicio": 6.3,
+      "fim": 11.2
+    },
+    {
+      "tipo": "legenda",
+      "estilo": "faixa",
+      "texto": "Os acidentes acontecem quase sempre quando alguém tenta pegá-la",
+      "inicio": 11.5,
+      "fim": 15.5
+    }
+  ],
+  "volumeSobVoz": 0.2,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "arquivo": "work/passo-manso-coral/clipe-01.mp4",
+      "duracao": 9.7,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/passo-manso-coral/clipe-02.mp4",
+      "duracao": 4.2,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0.3,
+      "arquivo": "work/passo-manso-coral/clipe-03.mp4",
+      "duracao": 6.2,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/passo-manso-coral/clipe-04.mp4",
+      "duracao": 8.5,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0.4,
+      "arquivo": "work/passo-manso-coral/clipe-05.mp4",
+      "duracao": 10.2,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Passo Manso · Blumenau",
+  "narracao": "work/passo-manso-coral/narracao.m4a",
+  "narracaoInicio": 17.5,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 0.3,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

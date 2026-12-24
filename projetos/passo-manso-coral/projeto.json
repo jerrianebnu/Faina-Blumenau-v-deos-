@@ -1,28 +1,78 @@
 {
   "estilo": "fauna",
   "manchete": "Passo Manso: a coral-verdadeira não ataca nem dá bote; mantenha distância",
-  "extras": {"especie": false, "legendas": false, "local": false},
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
   "local": "Passo Manso · Blumenau",
-  "narracao": {"modo": "arquivo", "arquivo": "narracao.wav", "transcrever": false},
-  "narracaoInicio": 17.5,
-  "volumeSobVoz": 0.2,
+  "narracao": {
+    "modo": "nenhuma"
+  },
   "trilha": "",
   "transicao": 0.8,
   "mancheteFonte": 40,
   "enquadramento": "auto",
   "estabilizar": false,
   "cor": "cinema",
-  "mancheteJanelas": [[15.8, 33.0]],
+  "mancheteJanelas": [
+    [
+      15.8,
+      33.0
+    ]
+  ],
   "letreiros": [
-    {"tipo": "legenda", "estilo": "faixa", "texto": "A coral-verdadeira não ataca e não dá bote", "inicio": 2.4, "fim": 6.0},
-    {"tipo": "legenda", "estilo": "faixa", "texto": "Quando se sente ameaçada, faz movimentos rápidos e irregulares, esconde a cabeça e ergue a cauda para confundir o predador", "inicio": 6.3, "fim": 11.2},
-    {"tipo": "legenda", "estilo": "faixa", "texto": "Os acidentes acontecem quase sempre quando alguém tenta pegá-la", "inicio": 11.5, "fim": 15.5}
+    {
+      "tipo": "legenda",
+      "estilo": "faixa",
+      "texto": "A coral-verdadeira não ataca e não dá bote",
+      "inicio": 2.4,
+      "fim": 6.0
+    },
+    {
+      "tipo": "legenda",
+      "estilo": "faixa",
+      "texto": "Quando se sente ameaçada, faz movimentos rápidos e irregulares, esconde a cabeça e ergue a cauda para confundir o predador",
+      "inicio": 6.3,
+      "fim": 11.2
+    },
+    {
+      "tipo": "legenda",
+      "estilo": "faixa",
+      "texto": "Os acidentes acontecem quase sempre quando alguém tenta pegá-la",
+      "inicio": 11.5,
+      "fim": 15.5
+    }
   ],
   "cenas": [
-    {"arquivo": "IMG_4520.mov", "inicio": 0.0, "fim": 9.7},
-    {"arquivo": "IMG_4521.mov", "inicio": 0.0, "fim": 4.2},
-    {"arquivo": "IMG_4518.mov", "inicio": 0.0, "fim": 6.2, "volume": 0.3},
-    {"arquivo": "IMG_4519.mov", "inicio": 0.0, "fim": 8.5, "volume": 0},
-    {"arquivo": "IMG_4524.mov", "inicio": 0.0, "fim": 10.2, "volume": 0.4}
+    {
+      "arquivo": "IMG_4520.mov",
+      "inicio": 0.0,
+      "fim": 9.7
+    },
+    {
+      "arquivo": "IMG_4521.mov",
+      "inicio": 0.0,
+      "fim": 4.2
+    },
+    {
+      "arquivo": "IMG_4518.mov",
+      "inicio": 0.0,
+      "fim": 6.2,
+      "volume": 0.3
+    },
+    {
+      "arquivo": "IMG_4519.mov",
+      "inicio": 0.0,
+      "fim": 8.5,
+      "volume": 0
+    },
+    {
+      "arquivo": "IMG_4524.mov",
+      "inicio": 0.0,
+      "fim": 10.2,
+      "volume": 0.4
+    }
   ]
 }
