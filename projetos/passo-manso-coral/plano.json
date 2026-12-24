@@ -1,34 +1,34 @@
 {
   "estilo": "fauna",
-  "manchete": "Passo Manso: a coral-verdadeira não ataca nem dá bote; mantenha distância",
+  "manchete": "Passo Manso: movimentos da coral-verdadeira são uma estratégia de defesa",
   "mancheteInicio": 0,
   "transicao": 0.8,
   "mancheteFonte": 40,
   "mancheteJanelas": [
     [
       15.8,
-      33
+      39.4
     ]
   ],
   "letreiros": [
     {
       "tipo": "legenda",
       "estilo": "faixa",
-      "texto": "A coral-verdadeira não ataca e não dá bote",
+      "texto": "A coral-verdadeira não procura atacar pessoas. Diante de uma ameaça, geralmente tenta fugir.",
       "inicio": 2.4,
       "fim": 6
     },
     {
       "tipo": "legenda",
       "estilo": "faixa",
-      "texto": "Quando se sente ameaçada, faz movimentos rápidos e irregulares, esconde a cabeça e ergue a cauda para confundir o predador",
+      "texto": "Quando se sente ameaçada, pode realizar movimentos rápidos e irregulares, esconder a cabeça e erguer a cauda para confundir o predador.",
       "inicio": 6.3,
       "fim": 11.2
     },
     {
       "tipo": "legenda",
       "estilo": "faixa",
-      "texto": "Os acidentes acontecem quase sempre quando alguém tenta pegá-la",
+      "texto": "Quando encurralada ou manuseada, pode morder para se defender.",
       "inicio": 11.5,
       "fim": 15.5
     }
@@ -65,6 +65,20 @@
       "volume": 0.4,
       "arquivo": "work/passo-manso-coral/clipe-05.mp4",
       "duracao": 10.2,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/passo-manso-coral/clipe-06.mp4",
+      "duracao": 3.2,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/passo-manso-coral/clipe-07.mp4",
+      "duracao": 4.8,
       "zoom": "nenhum",
       "velocidade": 1
     }
