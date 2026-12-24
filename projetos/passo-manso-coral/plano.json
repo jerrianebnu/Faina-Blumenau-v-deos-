@@ -6,7 +6,7 @@
   "mancheteFonte": 40,
   "mancheteJanelas": [
     [
-      15.8,
+      21.3,
       39.4
     ]
   ],
@@ -16,28 +16,28 @@
       "estilo": "faixa",
       "texto": "A coral-verdadeira não procura atacar pessoas. Diante de uma ameaça, geralmente tenta fugir.",
       "inicio": 2.4,
-      "fim": 5.8
+      "fim": 7.2
     },
     {
       "tipo": "legenda",
       "estilo": "faixa",
       "texto": "Quando se sente ameaçada, pode realizar movimentos rápidos e irregulares,",
-      "inicio": 6,
-      "fim": 8.8
-    },
-    {
-      "tipo": "legenda",
-      "estilo": "faixa",
-      "texto": "esconder a cabeça e erguer a cauda para confundir o predador.",
-      "inicio": 9,
+      "inicio": 7.4,
       "fim": 11.8
     },
     {
       "tipo": "legenda",
       "estilo": "faixa",
-      "texto": "Quando encurralada ou manuseada, pode morder para se defender.",
+      "texto": "esconder a cabeça e erguer a cauda para confundir o predador.",
       "inicio": 12,
-      "fim": 15.5
+      "fim": 16.4
+    },
+    {
+      "tipo": "legenda",
+      "estilo": "faixa",
+      "texto": "Quando encurralada ou manuseada, pode morder para se defender.",
+      "inicio": 16.6,
+      "fim": 21
     }
   ],
   "logo": "brand/logo.png",
