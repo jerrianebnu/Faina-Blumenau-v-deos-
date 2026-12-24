@@ -1,0 +1,21 @@
+{
+  "estilo": "fauna",
+  "manchete": "Testo Salto: a mata segue do outro lado da rua, e o tamanduá não sabe que o asfalto mata",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Testo Salto · Blumenau",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.5,
+  "transicao": 0.8,
+  "mancheteFonte": 40,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "cinema",
+  "cenas": [
+    {"arquivo": "foto.mp4", "inicio": 0, "fim": 4.5, "volume": 0},
+    {"arquivo": "foto.mp4", "inicio": 4.5, "fim": 10.5, "volume": 0, "zoomPontos": [[4.5, 1, 42, 43], [7.5, 2.2, 42, 43], [10.5, 2.3, 42, 43]]},
+    {"arquivo": "streetview.mp4", "inicio": 2.0, "fim": 9.0, "volume": 0},
+    {"arquivo": "streetview.mp4", "inicio": 14.0, "fim": 20.0, "volume": 0},
+    {"arquivo": "mapa.mp4", "inicio": 0, "fim": 6.0, "volume": 0, "zoom": "entrar", "zoomOrigem": "50% 32%"}
+  ]
+}

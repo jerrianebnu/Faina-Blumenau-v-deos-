@@ -1,0 +1,86 @@
+{
+  "estilo": "fauna",
+  "manchete": "Testo Salto: a mata segue do outro lado da rua, e o tamanduá não sabe que o asfalto mata",
+  "mancheteInicio": 0,
+  "transicao": 0.8,
+  "mancheteFonte": 40,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/testo-salto-atropelamento/clipe-01.mp4",
+      "duracao": 4.5,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/testo-salto-atropelamento/clipe-02.mp4",
+      "duracao": 6,
+      "zoom": "nenhum",
+      "zoomPontos": [
+        [
+          0,
+          1,
+          42,
+          43
+        ],
+        [
+          3,
+          2.2,
+          42,
+          43
+        ],
+        [
+          6,
+          2.3,
+          42,
+          43
+        ]
+      ],
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/testo-salto-atropelamento/clipe-03.mp4",
+      "duracao": 7,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/testo-salto-atropelamento/clipe-04.mp4",
+      "duracao": 6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/testo-salto-atropelamento/clipe-05.mp4",
+      "duracao": 6,
+      "zoom": "entrar",
+      "zoomOrigem": "50% 32%",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Testo Salto · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.5,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}
