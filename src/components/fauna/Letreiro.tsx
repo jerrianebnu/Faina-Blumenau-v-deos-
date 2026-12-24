@@ -12,10 +12,11 @@ const suave = Easing.bezier(0.16, 1, 0.3, 1);
  * - "nome": identificação de quem fala (nome + função), no alto à esquerda,
  *   com o mesmo bloco verde da manchete.
  */
-export const Letreiro: React.FC<{tipo: 'legenda' | 'nome'; texto: string; subtitulo?: string}> = ({
+export const Letreiro: React.FC<{tipo: 'legenda' | 'nome'; texto: string; subtitulo?: string; estilo?: 'suave' | 'faixa'}> = ({
   tipo,
   texto,
   subtitulo,
+  estilo = 'suave',
 }) => {
   const frame = useCurrentFrame();
   const {fps, durationInFrames} = useVideoConfig();
@@ -52,6 +53,48 @@ export const Letreiro: React.FC<{tipo: 'legenda' | 'nome'; texto: string; subtit
                 {subtitulo}
               </div>
             ) : null}
+          </div>
+        </div>
+      </AbsoluteFill>
+    );
+  }
+
+  // "faixa": legenda educativa grande — letras pretas em negrito sobre faixa branca, bloco verde à esquerda.
+  if (estilo === 'faixa') {
+    return (
+      <AbsoluteFill style={{justifyContent: 'flex-end'}}>
+        <div
+          style={{
+            position: 'relative',
+            marginBottom: 380,
+            marginLeft: 36,
+            marginRight: 50,
+            opacity: opacidade,
+            translate: `0 ${interpolate(entrada, [0, 1], [30, 0])}px`,
+          }}
+        >
+          <div style={{position: 'absolute', left: 0, top: -16, bottom: -14, width: 26, backgroundColor: estiloFauna.verdeBloco}} />
+          <div
+            style={{
+              marginLeft: 26,
+              fontFamily: estiloFauna.fonteManchete,
+              fontWeight: 800,
+              fontSize: 60,
+              lineHeight: '104px',
+              color: estiloFauna.textoManchete,
+            }}
+          >
+            <span
+              style={{
+                backgroundColor: estiloFauna.faixa,
+                padding: '12px 26px 14px',
+                boxDecorationBreak: 'clone',
+                WebkitBoxDecorationBreak: 'clone',
+                whiteSpace: 'pre-line',
+              }}
+            >
+              {texto}
+            </span>
           </div>
         </div>
       </AbsoluteFill>

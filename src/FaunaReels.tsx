@@ -147,7 +147,7 @@ export const FaunaReels: React.FC<FaunaDocProps> = (props) => {
           from={Math.round(l.inicio * fps)}
           durationInFrames={Math.max(1, Math.round((l.fim - l.inicio) * fps))}
         >
-          <Letreiro tipo={l.tipo} texto={l.texto} subtitulo={l.subtitulo} />
+          <Letreiro tipo={l.tipo} texto={l.texto} subtitulo={l.subtitulo} estilo={l.estilo} />
         </Sequence>
       ))}
       <Sequence name="Vinheta de encerramento" from={fimMeio} durationInFrames={t.encerramento}>
