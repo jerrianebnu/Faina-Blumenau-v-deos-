@@ -1,0 +1,18 @@
+{
+  "alvo": 23,
+  "total": 55.7,
+  "clipes": [
+    {
+      "arquivo": "work/repost-sapo-ferreiro/clipe-01.mp4",
+      "duracao": 55.7,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 0,
+        "fim": 55.7,
+        "nota": null
+      }
+    }
+  ]
+}

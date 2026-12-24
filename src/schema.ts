@@ -64,7 +64,7 @@ export const faunaDocSchema = z.object({
   letreiros: z
     .array(
       z.object({
-        tipo: z.enum(['legenda', 'nome']),
+        tipo: z.enum(['legenda', 'nome', 'repost']),
         texto: z.string(),
         subtitulo: z.string().optional(),
         /** "suave" (padrão): faixa escura translúcida; "faixa": grande, preta sobre branco (legendas educativas). */

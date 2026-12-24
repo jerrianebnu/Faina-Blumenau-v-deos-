@@ -12,7 +12,7 @@ const suave = Easing.bezier(0.16, 1, 0.3, 1);
  * - "nome": identificação de quem fala (nome + função), no alto à esquerda,
  *   com o mesmo bloco verde da manchete.
  */
-export const Letreiro: React.FC<{tipo: 'legenda' | 'nome'; texto: string; subtitulo?: string; estilo?: 'suave' | 'faixa'}> = ({
+export const Letreiro: React.FC<{tipo: 'legenda' | 'nome' | 'repost'; texto: string; subtitulo?: string; estilo?: 'suave' | 'faixa'}> = ({
   tipo,
   texto,
   subtitulo,
@@ -23,6 +23,41 @@ export const Letreiro: React.FC<{tipo: 'legenda' | 'nome'; texto: string; subtit
   const entrada = interpolate(frame, [0, 0.6 * fps], [0, 1], {...clamp, easing: suave});
   const saida = interpolate(frame, [durationInFrames - 0.5 * fps, durationInFrames], [1, 0], clamp);
   const opacidade = Math.min(entrada, saida);
+
+  // "repost": figurinha de crédito (ícone de repost + @autor) no alto, centralizada.
+  if (tipo === 'repost') {
+    const escala = interpolate(frame, [0, 0.5 * fps], [0.6, 1], {...clamp, easing: Easing.out(Easing.back(2))});
+    return (
+      <AbsoluteFill style={{alignItems: 'center'}}>
+        <div
+          style={{
+            marginTop: 330,
+            display: 'flex',
+            alignItems: 'center',
+            gap: 22,
+            backgroundColor: '#ffffff',
+            borderRadius: 999,
+            padding: '20px 44px 20px 30px',
+            boxShadow: '0 10px 30px rgba(0,0,0,0.35)',
+            opacity: opacidade,
+            scale: String(escala),
+            rotate: '-3deg',
+          }}
+        >
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke={estiloFauna.verdeBloco} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M17 2l4 4-4 4" />
+            <path d="M3 11V9a3 3 0 0 1 3-3h15" />
+            <path d="M7 22l-4-4 4-4" />
+            <path d="M21 13v2a3 3 0 0 1-3 3H3" />
+          </svg>
+          <div style={{fontFamily: estiloFauna.fonteManchete, lineHeight: 1.05}}>
+            <div style={{fontSize: 34, fontWeight: 800, color: estiloFauna.verdeBloco, letterSpacing: 2}}>REPOST</div>
+            <div style={{fontSize: 52, fontWeight: 800, color: '#111'}}>{texto}</div>
+          </div>
+        </div>
+      </AbsoluteFill>
+    );
+  }
 
   if (tipo === 'nome') {
     return (
