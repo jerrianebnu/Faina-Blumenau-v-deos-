@@ -1,20 +1,26 @@
 {
   "estilo": "fauna",
   "manchete": "Bertioga-SP: sapo-ferreiro, o gladiador do brejo que luta com um espinho na mão",
-  "extras": {"especie": false, "legendas": false, "local": false},
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
   "local": "Bertioga · SP",
-  "narracao": {"modo": "nenhuma"},
-  "trilha": "brand/trilha-ambiente.m4a",
-  "volumeTrilha": 0.5,
+  "narracao": {
+    "modo": "nenhuma"
+  },
+  "trilha": "",
   "transicao": 0.8,
   "mancheteFonte": 40,
   "enquadramento": "auto",
   "estabilizar": false,
   "cor": "cinema",
-  "letreiros": [
-    {"tipo": "repost", "texto": "@vue_guimaraes", "inicio": 2.2, "fim": 7.0}
-  ],
   "cenas": [
-    {"arquivo": "video.mp4", "inicio": 0.0, "fim": 55.7, "volume": 0}
+    {
+      "arquivo": "video.mp4",
+      "inicio": 0.0,
+      "fim": 55.7
+    }
   ]
 }

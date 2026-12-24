@@ -4,18 +4,9 @@
   "mancheteInicio": 0,
   "transicao": 0.8,
   "mancheteFonte": 40,
-  "letreiros": [
-    {
-      "tipo": "repost",
-      "texto": "@vue_guimaraes",
-      "inicio": 2.2,
-      "fim": 7
-    }
-  ],
   "logo": "brand/logo.png",
   "clipes": [
     {
-      "volume": 0,
       "arquivo": "work/repost-sapo-ferreiro/clipe-01.mp4",
       "duracao": 55.7,
       "zoom": "nenhum",
@@ -36,8 +27,8 @@
   "local": "Bertioga · SP",
   "narracao": "",
   "narracaoInicio": 0.8,
-  "trilha": "brand/trilha-ambiente.m4a",
-  "volumeTrilha": 0.5,
+  "trilha": "",
+  "volumeTrilha": 0.35,
   "volumeAmbiente": 1,
   "legendas": [],
   "credito": "",
