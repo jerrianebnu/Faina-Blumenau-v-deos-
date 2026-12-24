@@ -33,7 +33,6 @@
       "fim": 15.5
     }
   ],
-  "volumeSobVoz": 0.2,
   "logo": "brand/logo.png",
   "clipes": [
     {
@@ -82,11 +81,11 @@
     "detalhe": ""
   },
   "local": "Passo Manso · Blumenau",
-  "narracao": "work/passo-manso-coral/narracao.m4a",
-  "narracaoInicio": 17.5,
+  "narracao": "",
+  "narracaoInicio": 0.8,
   "trilha": "",
   "volumeTrilha": 0.35,
-  "volumeAmbiente": 0.3,
+  "volumeAmbiente": 1,
   "legendas": [],
   "credito": "",
   "assinatura": ""
