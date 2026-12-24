@@ -28,20 +28,27 @@
       "estilo": "faixa",
       "texto": "A coral-verdadeira não procura atacar pessoas. Diante de uma ameaça, geralmente tenta fugir.",
       "inicio": 2.4,
-      "fim": 6.0
+      "fim": 5.8
     },
     {
       "tipo": "legenda",
       "estilo": "faixa",
-      "texto": "Quando se sente ameaçada, pode realizar movimentos rápidos e irregulares, esconder a cabeça e erguer a cauda para confundir o predador.",
-      "inicio": 6.3,
-      "fim": 11.2
+      "texto": "Quando se sente ameaçada, pode realizar movimentos rápidos e irregulares,",
+      "inicio": 6.0,
+      "fim": 8.8
+    },
+    {
+      "tipo": "legenda",
+      "estilo": "faixa",
+      "texto": "esconder a cabeça e erguer a cauda para confundir o predador.",
+      "inicio": 9.0,
+      "fim": 11.8
     },
     {
       "tipo": "legenda",
       "estilo": "faixa",
       "texto": "Quando encurralada ou manuseada, pode morder para se defender.",
-      "inicio": 11.5,
+      "inicio": 12.0,
       "fim": 15.5
     }
   ],

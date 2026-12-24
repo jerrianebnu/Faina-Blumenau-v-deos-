@@ -66,9 +66,9 @@ export const Letreiro: React.FC<{tipo: 'legenda' | 'nome'; texto: string; subtit
         <div
           style={{
             position: 'relative',
-            marginBottom: 380,
+            marginBottom: 330,
             marginLeft: 36,
-            marginRight: 50,
+            marginRight: 60,
             opacity: opacidade,
             translate: `0 ${interpolate(entrada, [0, 1], [30, 0])}px`,
           }}
@@ -79,8 +79,8 @@ export const Letreiro: React.FC<{tipo: 'legenda' | 'nome'; texto: string; subtit
               marginLeft: 26,
               fontFamily: estiloFauna.fonteManchete,
               fontWeight: 800,
-              fontSize: 60,
-              lineHeight: '104px',
+              fontSize: 46,
+              lineHeight: '82px',
               color: estiloFauna.textoManchete,
             }}
           >
