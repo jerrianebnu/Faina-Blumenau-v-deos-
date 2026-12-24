@@ -14,7 +14,7 @@
     {
       "tipo": "legenda",
       "estilo": "faixa",
-      "texto": "A coral-verdadeira não procura atacar pessoas. Diante de uma ameaça, geralmente tenta fugir.",
+      "texto": "A coral-verdadeira não ataca e não dá bote. Diante de uma ameaça, geralmente tenta fugir.",
       "inicio": 2.4,
       "fim": 7.2
     },
@@ -35,7 +35,7 @@
     {
       "tipo": "legenda",
       "estilo": "faixa",
-      "texto": "Quando encurralada ou manuseada, pode morder para se defender.",
+      "texto": "Ela só pode morder se for manuseada ou encurralada.",
       "inicio": 16.6,
       "fim": 21
     }
