@@ -1,0 +1,36 @@
+{
+  "estilo": "fauna",
+  "manchete": "Bom Retiro: o jerivá alimenta o esquilo, e o esquilo planta novos jerivás",
+  "mancheteInicio": 0,
+  "transicao": 0.8,
+  "mancheteFonte": 40,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "arquivo": "work/bom-retiro-giovani/clipe-01.mp4",
+      "duracao": 35.1,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Bom Retiro · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

@@ -1,0 +1,18 @@
+{
+  "alvo": 22.5,
+  "total": 35.1,
+  "clipes": [
+    {
+      "arquivo": "work/bom-retiro-giovani/clipe-01.mp4",
+      "duracao": 35.1,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 0,
+        "fim": 35.1,
+        "nota": null
+      }
+    }
+  ]
+}
