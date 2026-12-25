@@ -1,9 +1,9 @@
 {
   "estilo": "fauna",
-  "manchete": "Bateias, Gaspar: o teiú perdeu um membro; na ferida, moscas deixam larvas que podem matá-lo; acione a PMA",
+  "manchete": "Bateias, Gaspar: o teiú perdeu um membro, e moscas podem deixar na ferida larvas capazes de matá-lo; acione a PMA",
   "mancheteInicio": 0,
   "transicao": 0.8,
-  "mancheteFonte": 38,
+  "mancheteFonte": 36,
   "logo": "brand/logo.png",
   "clipes": [
     {
@@ -20,8 +20,9 @@
     },
     {
       "arquivo": "work/teiu-gabriel/clipe-03.mp4",
-      "duracao": 3.2,
-      "zoom": "nenhum",
+      "duracao": 11,
+      "zoom": "entrar",
+      "zoomOrigem": "50% 40%",
       "velocidade": 0.5
     }
   ],
