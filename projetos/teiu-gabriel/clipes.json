@@ -1,0 +1,42 @@
+{
+  "alvo": 23,
+  "total": 21.2,
+  "clipes": [
+    {
+      "arquivo": "work/teiu-gabriel/clipe-01.mp4",
+      "duracao": 5.7,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "quintal.mp4",
+        "inicio": 0,
+        "fim": 5.7,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/teiu-gabriel/clipe-02.mp4",
+      "duracao": 12.3,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "carro.mp4",
+        "inicio": 0,
+        "fim": 12.3,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/teiu-gabriel/clipe-03.mp4",
+      "duracao": 3.2,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "carro.mp4",
+        "inicio": 1.3,
+        "fim": 4.5,
+        "nota": null
+      }
+    }
+  ]
+}

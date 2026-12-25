@@ -1,0 +1,48 @@
+{
+  "estilo": "fauna",
+  "manchete": "Bateias, Gaspar: o teiú perdeu um membro; na ferida, moscas deixam larvas que podem matá-lo; acione a PMA",
+  "mancheteInicio": 0,
+  "transicao": 0.8,
+  "mancheteFonte": 38,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "arquivo": "work/teiu-gabriel/clipe-01.mp4",
+      "duracao": 5.7,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/teiu-gabriel/clipe-02.mp4",
+      "duracao": 12.3,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/teiu-gabriel/clipe-03.mp4",
+      "duracao": 3.2,
+      "zoom": "nenhum",
+      "velocidade": 0.5
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Bateias · Gaspar",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

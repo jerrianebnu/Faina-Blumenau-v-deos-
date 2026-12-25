@@ -1,0 +1,209 @@
+{
+  "projeto": "teiu-gabriel",
+  "geradoEm": "2026-12-25T17:55:09.527Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "IMG_3876.mov",
+      "duracao": 5.7017,
+      "largura": 2160,
+      "altura": 3840,
+      "fps": 29.982466393921683,
+      "temAudio": true,
+      "codec": "hevc",
+      "transferencia": "arib-std-b67",
+      "hdr": true,
+      "bits": 10,
+      "cortes": []
+    },
+    {
+      "arquivo": "IMG_3877.mp4",
+      "duracao": 12.34,
+      "largura": 720,
+      "altura": 1280,
+      "fps": 29.983792544570502,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "carro.mp4",
+      "duracao": 12.350998,
+      "largura": 720,
+      "altura": 1280,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "quintal.mp4",
+      "duracao": 5.716,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "IMG_3877.mp4",
+      "cena": 1,
+      "inicio": 8.16,
+      "fim": 12.24,
+      "duracao": 4.08,
+      "nota": 58.8,
+      "metricas": {
+        "nitidez": 0.68,
+        "exposicao": 0.83,
+        "cor": 0.1,
+        "estabilidade": 0.66,
+        "blur": 4.22,
+        "luma": 100.6,
+        "saturacao": 5.5,
+        "variacao": 7.56
+      }
+    },
+    {
+      "arquivo": "carro.mp4",
+      "cena": 1,
+      "inicio": 8.17,
+      "fim": 12.25,
+      "duracao": 4.08,
+      "nota": 58.7,
+      "metricas": {
+        "nitidez": 0.68,
+        "exposicao": 0.83,
+        "cor": 0.1,
+        "estabilidade": 0.66,
+        "blur": 4.25,
+        "luma": 100.6,
+        "saturacao": 5.5,
+        "variacao": 7.53
+      }
+    },
+    {
+      "arquivo": "IMG_3877.mp4",
+      "cena": 1,
+      "inicio": 4.08,
+      "fim": 8.16,
+      "duracao": 4.08,
+      "nota": 53.3,
+      "metricas": {
+        "nitidez": 0.63,
+        "exposicao": 0.88,
+        "cor": 0.1,
+        "estabilidade": 0.46,
+        "blur": 4.57,
+        "luma": 106,
+        "saturacao": 5.6,
+        "variacao": 11.93
+      }
+    },
+    {
+      "arquivo": "carro.mp4",
+      "cena": 1,
+      "inicio": 4.08,
+      "fim": 8.17,
+      "duracao": 4.08,
+      "nota": 53.1,
+      "metricas": {
+        "nitidez": 0.63,
+        "exposicao": 0.88,
+        "cor": 0.1,
+        "estabilidade": 0.46,
+        "blur": 4.6,
+        "luma": 106.1,
+        "saturacao": 5.6,
+        "variacao": 11.9
+      }
+    },
+    {
+      "arquivo": "IMG_3877.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.08,
+      "duracao": 4.08,
+      "nota": 46.5,
+      "metricas": {
+        "nitidez": 0.7,
+        "exposicao": 0.86,
+        "cor": 0.06,
+        "estabilidade": 0.14,
+        "blur": 4.12,
+        "luma": 131.8,
+        "saturacao": 3.5,
+        "variacao": 18.91
+      }
+    },
+    {
+      "arquivo": "carro.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.08,
+      "duracao": 4.08,
+      "nota": 46.4,
+      "metricas": {
+        "nitidez": 0.69,
+        "exposicao": 0.86,
+        "cor": 0.06,
+        "estabilidade": 0.14,
+        "blur": 4.14,
+        "luma": 131.8,
+        "saturacao": 3.5,
+        "variacao": 18.84
+      }
+    },
+    {
+      "arquivo": "quintal.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 5.62,
+      "duracao": 5.62,
+      "nota": 40.3,
+      "metricas": {
+        "nitidez": 0.59,
+        "exposicao": 0.75,
+        "cor": 0.23,
+        "estabilidade": 0,
+        "blur": 4.87,
+        "luma": 142.7,
+        "saturacao": 12.7,
+        "variacao": 31.2
+      }
+    },
+    {
+      "arquivo": "IMG_3876.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 5.6,
+      "duracao": 5.6,
+      "nota": 39.8,
+      "metricas": {
+        "nitidez": 0.59,
+        "exposicao": 0.75,
+        "cor": 0.21,
+        "estabilidade": 0,
+        "blur": 4.86,
+        "luma": 143.3,
+        "saturacao": 11.4,
+        "variacao": 31.98
+      }
+    }
+  ]
+}
