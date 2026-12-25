@@ -1,0 +1,44 @@
+{
+  "projeto": "alto-bau-andorinhao",
+  "geradoEm": "2026-12-25T03:51:31.855Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "video.mp4",
+      "duracao": 5.235791,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30.007055922710506,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 5.14,
+      "duracao": 5.14,
+      "nota": 53.1,
+      "metricas": {
+        "nitidez": 0.83,
+        "exposicao": 0.79,
+        "cor": 0.14,
+        "estabilidade": 0.22,
+        "blur": 3.19,
+        "luma": 96.7,
+        "saturacao": 7.7,
+        "variacao": 17.13
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "estilo": "fauna",
+  "manchete": "Alto Baú, Ilhota: andorinhões fazem ninho em chaminés; na época dos filhotes, evite acender ou limpar",
+  "mancheteInicio": 0,
+  "transicao": 0.8,
+  "mancheteFonte": 38,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "arquivo": "work/alto-bau-andorinhao/clipe-01.mp4",
+      "duracao": 5.2,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/alto-bau-andorinhao/clipe-02.mp4",
+      "duracao": 5.2,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/alto-bau-andorinhao/clipe-03.mp4",
+      "duracao": 5.2,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Alto Baú · Ilhota",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

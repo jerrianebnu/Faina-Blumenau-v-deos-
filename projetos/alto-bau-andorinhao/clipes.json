@@ -1,0 +1,42 @@
+{
+  "alvo": 20.5,
+  "total": 15.600000000000001,
+  "clipes": [
+    {
+      "arquivo": "work/alto-bau-andorinhao/clipe-01.mp4",
+      "duracao": 5.2,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 0,
+        "fim": 5.2,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/alto-bau-andorinhao/clipe-02.mp4",
+      "duracao": 5.2,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 0,
+        "fim": 5.2,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/alto-bau-andorinhao/clipe-03.mp4",
+      "duracao": 5.2,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 0,
+        "fim": 5.2,
+        "nota": null
+      }
+    }
+  ]
+}
