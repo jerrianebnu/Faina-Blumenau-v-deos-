@@ -1,0 +1,106 @@
+{
+  "projeto": "escola-agricola-sapo-chifre",
+  "geradoEm": "2026-12-26T14:15:16.639Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "foto.mp4",
+      "duracao": 7,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "inteira.mp4",
+      "duracao": 7,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "zoom.mp4",
+      "duracao": 7,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "inteira.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 6.9,
+      "duracao": 6.9,
+      "nota": 71.8,
+      "metricas": {
+        "nitidez": 0.69,
+        "exposicao": 0.92,
+        "cor": 0.21,
+        "estabilidade": 1,
+        "blur": 4.2,
+        "luma": 125.6,
+        "saturacao": 11.7,
+        "variacao": 0
+      }
+    },
+    {
+      "arquivo": "zoom.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 6.9,
+      "duracao": 6.9,
+      "nota": 71.5,
+      "metricas": {
+        "nitidez": 0.72,
+        "exposicao": 0.78,
+        "cor": 0.28,
+        "estabilidade": 1,
+        "blur": 3.96,
+        "luma": 139.8,
+        "saturacao": 15.6,
+        "variacao": 0
+      }
+    },
+    {
+      "arquivo": "foto.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 6.9,
+      "duracao": 6.9,
+      "nota": 68.6,
+      "metricas": {
+        "nitidez": 0.65,
+        "exposicao": 0.8,
+        "cor": 0.24,
+        "estabilidade": 1,
+        "blur": 4.44,
+        "luma": 138.1,
+        "saturacao": 13.2,
+        "variacao": 0
+      }
+    }
+  ]
+}

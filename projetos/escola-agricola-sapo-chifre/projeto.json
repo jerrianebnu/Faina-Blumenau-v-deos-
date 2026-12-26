@@ -1,0 +1,48 @@
+{
+  "estilo": "fauna",
+  "manchete": "Escola Agrícola: inofensivo, o sapo-de-chifre ajuda a controlar insetos; não o machuque",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "local": "Escola Agrícola · Blumenau",
+  "narracao": {
+    "modo": "nenhuma"
+  },
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.5,
+  "transicao": 1.0,
+  "mancheteFonte": 40,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "cinema",
+  "cenas": [
+    {
+      "arquivo": "zoom.mp4",
+      "inicio": 0,
+      "fim": 6.0,
+      "volume": 0,
+      "zoomPontos": [
+        [
+          0,
+          1.0,
+          50,
+          40
+        ],
+        [
+          6,
+          1.12,
+          50,
+          40
+        ]
+      ]
+    },
+    {
+      "arquivo": "inteira.mp4",
+      "inicio": 0,
+      "fim": 6.0,
+      "volume": 0
+    }
+  ]
+}
