@@ -1,0 +1,106 @@
+{
+  "projeto": "velha-benedito",
+  "geradoEm": "2026-12-26T00:20:06.821Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "f1.mp4",
+      "duracao": 7,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "f2.mp4",
+      "duracao": 7,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "f3.mp4",
+      "duracao": 7,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "f1.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 6.9,
+      "duracao": 6.9,
+      "nota": 64.2,
+      "metricas": {
+        "nitidez": 0.56,
+        "exposicao": 0.88,
+        "cor": 0.11,
+        "estabilidade": 1,
+        "blur": 5.11,
+        "luma": 130.2,
+        "saturacao": 6.1,
+        "variacao": 0
+      }
+    },
+    {
+      "arquivo": "f3.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 6.9,
+      "duracao": 6.9,
+      "nota": 53.8,
+      "metricas": {
+        "nitidez": 0.27,
+        "exposicao": 0.8,
+        "cor": 0.17,
+        "estabilidade": 1,
+        "blur": 7.09,
+        "luma": 138.2,
+        "saturacao": 9.1,
+        "variacao": 0
+      }
+    },
+    {
+      "arquivo": "f2.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 6.9,
+      "duracao": 6.9,
+      "nota": 52.6,
+      "metricas": {
+        "nitidez": 0.26,
+        "exposicao": 0.78,
+        "cor": 0.15,
+        "estabilidade": 1,
+        "blur": 7.21,
+        "luma": 139.6,
+        "saturacao": 8.3,
+        "variacao": 0
+      }
+    }
+  ]
+}

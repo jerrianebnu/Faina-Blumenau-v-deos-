@@ -1,0 +1,59 @@
+{
+  "estilo": "fauna",
+  "manchete": "Velha: visita de cortesia; o curioso macho só pediu que as vidraças ganhem adesivos, para que nenhum amigo as tome por céu",
+  "mancheteInicio": 0,
+  "transicao": 1,
+  "textosNoTopo": true,
+  "mancheteFonte": 36,
+  "textosNoTopoAte": 5.5,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/velha-benedito/clipe-01.mp4",
+      "duracao": 5.5,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "54% 45%",
+      "zoomIntensidade": 0.15,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/velha-benedito/clipe-02.mp4",
+      "duracao": 5.5,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "30% 47%",
+      "zoomIntensidade": 0.15,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/velha-benedito/clipe-03.mp4",
+      "duracao": 6,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "36% 52%",
+      "zoomIntensidade": 0.15,
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Velha · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.5,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}
