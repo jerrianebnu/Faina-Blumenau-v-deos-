@@ -1,6 +1,6 @@
 {
   "estilo": "fauna",
-  "manchete": "Velha: visita de cortesia; o curioso macho só pediu que as vidraças ganhem adesivos, para que nenhum amigo as tome por céu",
+  "manchete": "Velha: sem protocolo nem audiência marcada, o benedito-de-testa-amarela foi ao Ministério Público levar as demandas da fauna silvestre",
   "extras": {
     "especie": false,
     "legendas": false,
@@ -13,7 +13,7 @@
   "trilha": "brand/trilha-ambiente.m4a",
   "volumeTrilha": 0.5,
   "transicao": 1.0,
-  "mancheteFonte": 36,
+  "mancheteFonte": 34,
   "enquadramento": "auto",
   "estabilizar": false,
   "cor": "realce",
