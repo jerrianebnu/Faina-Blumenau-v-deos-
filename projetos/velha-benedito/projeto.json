@@ -1,9 +1,15 @@
 {
   "estilo": "fauna",
   "manchete": "Velha: visita de cortesia; o curioso macho só pediu que as vidraças ganhem adesivos, para que nenhum amigo as tome por céu",
-  "extras": {"especie": false, "legendas": false, "local": false},
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
   "local": "Velha · Blumenau",
-  "narracao": {"modo": "nenhuma"},
+  "narracao": {
+    "modo": "nenhuma"
+  },
   "trilha": "brand/trilha-ambiente.m4a",
   "volumeTrilha": 0.5,
   "transicao": 1.0,
@@ -11,11 +17,33 @@
   "enquadramento": "auto",
   "estabilizar": false,
   "cor": "realce",
-  "textosNoTopo": true,
-  "textosNoTopoAte": 5.5,
   "cenas": [
-    {"arquivo": "f1.mp4", "inicio": 0, "fim": 5.5, "zoom": "vai-e-volta", "zoomOrigem": "54% 45%", "zoomIntensidade": 0.15, "volume": 0},
-    {"arquivo": "f2.mp4", "inicio": 0, "fim": 5.5, "zoom": "vai-e-volta", "zoomOrigem": "30% 47%", "zoomIntensidade": 0.15, "volume": 0},
-    {"arquivo": "f3.mp4", "inicio": 0, "fim": 6.0, "zoom": "vai-e-volta", "zoomOrigem": "36% 52%", "zoomIntensidade": 0.15, "volume": 0}
+    {
+      "arquivo": "f1.mp4",
+      "inicio": 0,
+      "fim": 5.5,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "54% 45%",
+      "zoomIntensidade": 0.15,
+      "volume": 0
+    },
+    {
+      "arquivo": "f2.mp4",
+      "inicio": 0,
+      "fim": 5.5,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "30% 47%",
+      "zoomIntensidade": 0.15,
+      "volume": 0
+    },
+    {
+      "arquivo": "f3.mp4",
+      "inicio": 0,
+      "fim": 6.0,
+      "zoom": "vai-e-volta",
+      "zoomOrigem": "36% 52%",
+      "zoomIntensidade": 0.15,
+      "volume": 0
+    }
   ]
 }
