@@ -1,12 +1,25 @@
 {
   "projeto": "escola-agricola-sapo-chifre",
-  "geradoEm": "2026-12-26T14:15:16.639Z",
+  "geradoEm": "2026-12-26T14:46:52.079Z",
   "criterios": {
     "limiarCena": 0.3,
     "janela": 4,
     "minimo": 1.6
   },
   "fontes": [
+    {
+      "arquivo": "espelhada.mp4",
+      "duracao": 20,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
     {
       "arquivo": "foto.mp4",
       "duracao": 7,
@@ -49,6 +62,24 @@
   ],
   "candidatos": [
     {
+      "arquivo": "espelhada.mp4",
+      "cena": 1,
+      "inicio": 9.95,
+      "fim": 14.92,
+      "duracao": 4.97,
+      "nota": 71.8,
+      "metricas": {
+        "nitidez": 0.69,
+        "exposicao": 0.92,
+        "cor": 0.21,
+        "estabilidade": 1,
+        "blur": 4.19,
+        "luma": 125.6,
+        "saturacao": 11.7,
+        "variacao": 0
+      }
+    },
+    {
       "arquivo": "inteira.mp4",
       "cena": 1,
       "inicio": 0,
@@ -67,6 +98,42 @@
       }
     },
     {
+      "arquivo": "espelhada.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.97,
+      "duracao": 4.97,
+      "nota": 71.7,
+      "metricas": {
+        "nitidez": 0.69,
+        "exposicao": 0.92,
+        "cor": 0.21,
+        "estabilidade": 1,
+        "blur": 4.2,
+        "luma": 125.6,
+        "saturacao": 11.7,
+        "variacao": 0
+      }
+    },
+    {
+      "arquivo": "espelhada.mp4",
+      "cena": 1,
+      "inicio": 4.97,
+      "fim": 9.95,
+      "duracao": 4.97,
+      "nota": 71.5,
+      "metricas": {
+        "nitidez": 0.69,
+        "exposicao": 0.92,
+        "cor": 0.21,
+        "estabilidade": 0.99,
+        "blur": 4.2,
+        "luma": 125.6,
+        "saturacao": 11.7,
+        "variacao": 0.26
+      }
+    },
+    {
       "arquivo": "zoom.mp4",
       "cena": 1,
       "inicio": 0,
@@ -82,6 +149,24 @@
         "luma": 139.8,
         "saturacao": 15.6,
         "variacao": 0
+      }
+    },
+    {
+      "arquivo": "espelhada.mp4",
+      "cena": 1,
+      "inicio": 14.92,
+      "fim": 19.9,
+      "duracao": 4.97,
+      "nota": 71.2,
+      "metricas": {
+        "nitidez": 0.69,
+        "exposicao": 0.92,
+        "cor": 0.21,
+        "estabilidade": 0.98,
+        "blur": 4.19,
+        "luma": 125.6,
+        "saturacao": 11.7,
+        "variacao": 0.49
       }
     },
     {
