@@ -1,16 +1,28 @@
 {
   "alvo": 22.5,
-  "total": 19,
+  "total": 22,
   "clipes": [
     {
       "arquivo": "work/escola-agricola-sapo-chifre/clipe-01.mp4",
-      "duracao": 19,
+      "duracao": 11,
       "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "inteira.mp4",
+        "inicio": 0,
+        "fim": 11,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/escola-agricola-sapo-chifre/clipe-02.mp4",
+      "duracao": 11,
+      "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "espelhada.mp4",
         "inicio": 0,
-        "fim": 19,
+        "fim": 11,
         "nota": null
       }
     }

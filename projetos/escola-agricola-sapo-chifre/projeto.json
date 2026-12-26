@@ -12,16 +12,16 @@
   },
   "trilha": "brand/trilha-ambiente.m4a",
   "volumeTrilha": 0.5,
-  "transicao": 1.0,
+  "transicao": 1.5,
   "mancheteFonte": 40,
   "enquadramento": "auto",
   "estabilizar": false,
   "cor": "cinema",
   "cenas": [
     {
-      "arquivo": "espelhada.mp4",
+      "arquivo": "inteira.mp4",
       "inicio": 0,
-      "fim": 19.0,
+      "fim": 11.0,
       "volume": 0,
       "zoomPontos": [
         [
@@ -31,31 +31,51 @@
           52.8
         ],
         [
-          3.5,
+          3,
           1.0,
           50,
           52.8
         ],
         [
-          9.5,
+          8.5,
           2.2,
           50,
           52.8
         ],
         [
-          12.5,
+          11,
+          2.2,
+          50,
+          52.8
+        ]
+      ]
+    },
+    {
+      "arquivo": "espelhada.mp4",
+      "inicio": 0,
+      "fim": 11.0,
+      "volume": 0,
+      "zoomPontos": [
+        [
+          0,
           2.2,
           50,
           52.8
         ],
         [
-          17.5,
+          2.5,
+          2.2,
+          50,
+          52.8
+        ],
+        [
+          8,
           1.0,
           50,
           52.8
         ],
         [
-          19,
+          11,
           1.0,
           50,
           52.8

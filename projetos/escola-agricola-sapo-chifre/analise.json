@@ -1,6 +1,6 @@
 {
   "projeto": "escola-agricola-sapo-chifre",
-  "geradoEm": "2026-12-26T14:46:52.079Z",
+  "geradoEm": "2026-12-26T14:51:03.569Z",
   "criterios": {
     "limiarCena": 0.3,
     "janela": 4,
@@ -35,7 +35,7 @@
     },
     {
       "arquivo": "inteira.mp4",
-      "duracao": 7,
+      "duracao": 12,
       "largura": 1080,
       "altura": 1920,
       "fps": 30,
@@ -83,8 +83,8 @@
       "arquivo": "inteira.mp4",
       "cena": 1,
       "inicio": 0,
-      "fim": 6.9,
-      "duracao": 6.9,
+      "fim": 5.95,
+      "duracao": 5.95,
       "nota": 71.8,
       "metricas": {
         "nitidez": 0.69,
@@ -167,6 +167,24 @@
         "luma": 125.6,
         "saturacao": 11.7,
         "variacao": 0.49
+      }
+    },
+    {
+      "arquivo": "inteira.mp4",
+      "cena": 1,
+      "inicio": 5.95,
+      "fim": 11.9,
+      "duracao": 5.95,
+      "nota": 70.3,
+      "metricas": {
+        "nitidez": 0.69,
+        "exposicao": 0.92,
+        "cor": 0.21,
+        "estabilidade": 0.94,
+        "blur": 4.2,
+        "luma": 125.6,
+        "saturacao": 11.7,
+        "variacao": 1.29
       }
     },
     {
