@@ -1,25 +1,12 @@
 {
   "projeto": "centro-gilsant",
-  "geradoEm": "2026-12-27T12:15:15.428Z",
+  "geradoEm": "2026-12-27T12:21:44.184Z",
   "criterios": {
     "limiarCena": 0.3,
     "janela": 4,
     "minimo": 1.6
   },
   "fontes": [
-    {
-      "arquivo": "subido.mp4",
-      "duracao": 29.733333,
-      "largura": 1080,
-      "altura": 1920,
-      "fps": 30,
-      "temAudio": true,
-      "codec": "h264",
-      "transferencia": "bt709",
-      "hdr": false,
-      "bits": 8,
-      "cortes": []
-    },
     {
       "arquivo": "video.mp4",
       "duracao": 29.729856,
@@ -35,60 +22,6 @@
     }
   ],
   "candidatos": [
-    {
-      "arquivo": "subido.mp4",
-      "cena": 1,
-      "inicio": 8.47,
-      "fim": 12.7,
-      "duracao": 4.23,
-      "nota": 55,
-      "metricas": {
-        "nitidez": 0.79,
-        "exposicao": 0.54,
-        "cor": 0.61,
-        "estabilidade": 0.18,
-        "blur": 3.48,
-        "luma": 164,
-        "saturacao": 33.3,
-        "variacao": 18.05
-      }
-    },
-    {
-      "arquivo": "subido.mp4",
-      "cena": 1,
-      "inicio": 0,
-      "fim": 4.23,
-      "duracao": 4.23,
-      "nota": 52.2,
-      "metricas": {
-        "nitidez": 0.79,
-        "exposicao": 0.56,
-        "cor": 0.67,
-        "estabilidade": 0,
-        "blur": 3.44,
-        "luma": 162.4,
-        "saturacao": 36.7,
-        "variacao": 27.94
-      }
-    },
-    {
-      "arquivo": "subido.mp4",
-      "cena": 1,
-      "inicio": 21.17,
-      "fim": 25.4,
-      "duracao": 4.23,
-      "nota": 50.8,
-      "metricas": {
-        "nitidez": 0.79,
-        "exposicao": 0.55,
-        "cor": 0.61,
-        "estabilidade": 0,
-        "blur": 3.5,
-        "luma": 162.7,
-        "saturacao": 33.8,
-        "variacao": 25.82
-      }
-    },
     {
       "arquivo": "video.mp4",
       "cena": 1,
@@ -108,24 +41,6 @@
       }
     },
     {
-      "arquivo": "subido.mp4",
-      "cena": 1,
-      "inicio": 12.7,
-      "fim": 16.93,
-      "duracao": 4.23,
-      "nota": 50.3,
-      "metricas": {
-        "nitidez": 0.78,
-        "exposicao": 0.54,
-        "cor": 0.61,
-        "estabilidade": 0,
-        "blur": 3.52,
-        "luma": 164.2,
-        "saturacao": 33.5,
-        "variacao": 31.29
-      }
-    },
-    {
       "arquivo": "video.mp4",
       "cena": 1,
       "inicio": 8.47,
@@ -141,24 +56,6 @@
         "luma": 166.8,
         "saturacao": 32.8,
         "variacao": 21.71
-      }
-    },
-    {
-      "arquivo": "subido.mp4",
-      "cena": 1,
-      "inicio": 4.23,
-      "fim": 8.47,
-      "duracao": 4.23,
-      "nota": 49.8,
-      "metricas": {
-        "nitidez": 0.77,
-        "exposicao": 0.53,
-        "cor": 0.61,
-        "estabilidade": 0,
-        "blur": 3.62,
-        "luma": 165,
-        "saturacao": 33.8,
-        "variacao": 26.61
       }
     },
     {
@@ -198,24 +95,6 @@
       }
     },
     {
-      "arquivo": "subido.mp4",
-      "cena": 1,
-      "inicio": 16.93,
-      "fim": 21.17,
-      "duracao": 4.23,
-      "nota": 48.5,
-      "metricas": {
-        "nitidez": 0.69,
-        "exposicao": 0.56,
-        "cor": 0.66,
-        "estabilidade": 0,
-        "blur": 4.17,
-        "luma": 161.5,
-        "saturacao": 36,
-        "variacao": 28.61
-      }
-    },
-    {
       "arquivo": "video.mp4",
       "cena": 1,
       "inicio": 21.16,
@@ -249,24 +128,6 @@
         "luma": 164.3,
         "saturacao": 34.1,
         "variacao": 31.93
-      }
-    },
-    {
-      "arquivo": "subido.mp4",
-      "cena": 1,
-      "inicio": 25.4,
-      "fim": 29.63,
-      "duracao": 4.23,
-      "nota": 46.4,
-      "metricas": {
-        "nitidez": 0.7,
-        "exposicao": 0.86,
-        "cor": 0.23,
-        "estabilidade": 0,
-        "blur": 4.09,
-        "luma": 132.1,
-        "saturacao": 12.7,
-        "variacao": 24.13
       }
     },
     {

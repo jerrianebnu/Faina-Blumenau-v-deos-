@@ -8,7 +8,7 @@
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "subido.mp4",
+        "arquivo": "video.mp4",
         "inicio": 0,
         "fim": 29.6,
         "nota": null
