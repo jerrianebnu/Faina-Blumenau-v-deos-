@@ -1,0 +1,43 @@
+{
+  "estilo": "fauna",
+  "manchete": "Centro: na margem do Itajaí-Açu, o chupim faz da capivara seu restaurante",
+  "mancheteInicio": 0,
+  "transicao": 0.8,
+  "mancheteFonte": 40,
+  "mancheteJanelas": [
+    [
+      2.5,
+      23.8
+    ]
+  ],
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/centro-gilsant/clipe-01.mp4",
+      "duracao": 29.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Centro · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.5,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

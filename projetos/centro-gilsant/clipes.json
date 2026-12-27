@@ -1,0 +1,18 @@
+{
+  "alvo": 23,
+  "total": 29.6,
+  "clipes": [
+    {
+      "arquivo": "work/centro-gilsant/clipe-01.mp4",
+      "duracao": 29.6,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "subido.mp4",
+        "inicio": 0,
+        "fim": 29.6,
+        "nota": null
+      }
+    }
+  ]
+}
