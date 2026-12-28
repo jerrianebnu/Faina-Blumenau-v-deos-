@@ -1,0 +1,53 @@
+{
+  "estilo": "fauna",
+  "manchete": "Salto do Norte: não corte a embaúba; ela é restaurante de tucanos e de muitos outros animais",
+  "mancheteInicio": 0,
+  "transicao": 1,
+  "textosNoTopo": true,
+  "mancheteFonte": 40,
+  "textosNoTopoAte": 11.4,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/salto-norte-leticia/clipe-01.mp4",
+      "duracao": 12.2,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/salto-norte-leticia/clipe-02.mp4",
+      "duracao": 16.7,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/salto-norte-leticia/clipe-03.mp4",
+      "duracao": 15.4,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Salto do Norte · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.5,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}
