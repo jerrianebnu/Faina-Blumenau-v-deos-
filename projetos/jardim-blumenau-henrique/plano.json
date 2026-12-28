@@ -1,0 +1,92 @@
+{
+  "estilo": "fauna",
+  "manchete": "Jardim Blumenau: o gavião chegou sem convite, e a passarinhada da vizinhança não tardou em lhe mostrar a saída",
+  "mancheteInicio": 0,
+  "transicao": 1,
+  "mancheteFonte": 36,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "arquivo": "work/jardim-blumenau-henrique/clipe-01.mp4",
+      "duracao": 11.5,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "arquivo": "work/jardim-blumenau-henrique/clipe-02.mp4",
+      "duracao": 7,
+      "zoom": "nenhum",
+      "zoomPontos": [
+        [
+          0,
+          1,
+          66.7,
+          33
+        ],
+        [
+          1,
+          1.9,
+          60.4,
+          41.3
+        ],
+        [
+          2,
+          1.9,
+          52.9,
+          48.3
+        ],
+        [
+          3,
+          1.9,
+          45.8,
+          54.7
+        ],
+        [
+          4,
+          1.9,
+          34.4,
+          54.7
+        ],
+        [
+          5,
+          1.9,
+          22.9,
+          54.7
+        ],
+        [
+          6,
+          1.9,
+          15.8,
+          50.7
+        ],
+        [
+          7,
+          1.3,
+          15.8,
+          50.7
+        ]
+      ],
+      "velocidade": 0.5
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Jardim Blumenau · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

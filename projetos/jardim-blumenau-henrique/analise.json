@@ -1,0 +1,98 @@
+{
+  "projeto": "jardim-blumenau-henrique",
+  "geradoEm": "2026-12-28T01:07:58.020Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "video.mp4",
+      "duracao": 17.577506,
+      "largura": 480,
+      "altura": 848,
+      "fps": 29.9771602588504,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.37,
+      "duracao": 4.37,
+      "nota": 46.1,
+      "metricas": {
+        "nitidez": 0.7,
+        "exposicao": 0.91,
+        "cor": 0.17,
+        "estabilidade": 0,
+        "blur": 4.12,
+        "luma": 126.7,
+        "saturacao": 9.6,
+        "variacao": 33.93
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 4.37,
+      "fim": 8.74,
+      "duracao": 4.37,
+      "nota": 44.9,
+      "metricas": {
+        "nitidez": 0.73,
+        "exposicao": 0.84,
+        "cor": 0.12,
+        "estabilidade": 0,
+        "blur": 3.87,
+        "luma": 133.9,
+        "saturacao": 6.6,
+        "variacao": 25.86
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 13.11,
+      "fim": 17.48,
+      "duracao": 4.37,
+      "nota": 41.2,
+      "metricas": {
+        "nitidez": 0.66,
+        "exposicao": 0.75,
+        "cor": 0.16,
+        "estabilidade": 0,
+        "blur": 4.37,
+        "luma": 143.5,
+        "saturacao": 8.6,
+        "variacao": 30.91
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 8.74,
+      "fim": 13.11,
+      "duracao": 4.37,
+      "nota": 39.1,
+      "metricas": {
+        "nitidez": 0.66,
+        "exposicao": 0.69,
+        "cor": 0.1,
+        "estabilidade": 0,
+        "blur": 4.36,
+        "luma": 148.6,
+        "saturacao": 5.6,
+        "variacao": 28.87
+      }
+    }
+  ]
+}

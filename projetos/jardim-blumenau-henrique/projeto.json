@@ -1,0 +1,82 @@
+{
+  "estilo": "fauna",
+  "manchete": "Jardim Blumenau: o gavião chegou sem convite, e a passarinhada da vizinhança não tardou em lhe mostrar a saída",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "local": "Jardim Blumenau · Blumenau",
+  "narracao": {
+    "modo": "nenhuma"
+  },
+  "trilha": "",
+  "transicao": 1.0,
+  "mancheteFonte": 36,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "natural",
+  "cenas": [
+    {
+      "arquivo": "video.mp4",
+      "inicio": 1.5,
+      "fim": 13.0
+    },
+    {
+      "arquivo": "video.mp4",
+      "inicio": 2.0,
+      "fim": 9.0,
+      "velocidade": 0.5,
+      "zoomPontos": [
+        [
+          2,
+          1.0,
+          66.7,
+          33.0
+        ],
+        [
+          3,
+          1.9,
+          60.4,
+          41.3
+        ],
+        [
+          4,
+          1.9,
+          52.9,
+          48.3
+        ],
+        [
+          5,
+          1.9,
+          45.8,
+          54.7
+        ],
+        [
+          6,
+          1.9,
+          34.4,
+          54.7
+        ],
+        [
+          7,
+          1.9,
+          22.9,
+          54.7
+        ],
+        [
+          8,
+          1.9,
+          15.8,
+          50.7
+        ],
+        [
+          9,
+          1.3,
+          15.8,
+          50.7
+        ]
+      ]
+    }
+  ]
+}
