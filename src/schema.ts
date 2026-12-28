@@ -51,6 +51,8 @@ export const faunaDocSchema = z.object({
   textosNoTopo: z.boolean().optional(),
   /** Tamanho da letra da manchete (px); padrão 46. */
   mancheteFonte: z.number().min(24).max(70).optional(),
+  /** Distância da manchete até a base da tela (px); padrão 300. */
+  mancheteBaixo: z.number().min(120).max(900).optional(),
   /** Segundo do vídeo final a partir do qual os textos voltam para baixo. */
   textosNoTopoAte: z.number().optional(),
   /** Som curto ("pop") nas entradas da vinheta, do logo/manchete e do encerramento. Vazio = sem som. */

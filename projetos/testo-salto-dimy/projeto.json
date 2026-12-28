@@ -1,0 +1,28 @@
+{
+  "estilo": "fauna",
+  "manchete": "Testo Salto: o cachorro-do-mato aprende depressa onde a comida é fácil, e é na beira da estrada que essa lição costuma lhe sair mais cara; não alimente",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "local": "Testo Salto · Blumenau",
+  "narracao": {
+    "modo": "nenhuma"
+  },
+  "trilha": "",
+  "transicao": 1.0,
+  "mancheteFonte": 34,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "cinema",
+  "cenas": [
+    {
+      "arquivo": "video.mp4",
+      "inicio": 0.0,
+      "fim": 12.2
+    }
+  ],
+  "logo": "",
+  "mancheteBaixo": 190
+}
