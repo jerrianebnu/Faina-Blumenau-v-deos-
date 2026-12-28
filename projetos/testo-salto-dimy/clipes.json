@@ -1,6 +1,6 @@
 {
   "alvo": 23,
-  "total": 12.2,
+  "total": 19.5,
   "clipes": [
     {
       "arquivo": "work/testo-salto-dimy/clipe-01.mp4",
@@ -11,6 +11,18 @@
         "arquivo": "video.mp4",
         "inicio": 0,
         "fim": 12.2,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/testo-salto-dimy/clipe-02.mp4",
+      "duracao": 7.3,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 0.3,
+        "fim": 7.6,
         "nota": null
       }
     }
