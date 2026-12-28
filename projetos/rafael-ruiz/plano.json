@@ -1,0 +1,41 @@
+{
+  "estilo": "fauna",
+  "manchete": "Bombinhas: a cobra-cipó não é peçonhenta e é inofensiva; deixe-a seguir seu caminho",
+  "mancheteInicio": 0,
+  "vinhetaTexto": [
+    "Fauna de",
+    "Bombinhas"
+  ],
+  "rodape": "brand/bombinhas/banner-guia-fauna.png",
+  "transicao": 1,
+  "mancheteFonte": 40,
+  "logo": "",
+  "clipes": [
+    {
+      "arquivo": "work/rafael-ruiz/clipe-01.mp4",
+      "duracao": 20.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Bombinhas",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

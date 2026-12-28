@@ -1,0 +1,219 @@
+{
+  "projeto": "rafael-ruiz",
+  "geradoEm": "2026-12-28T18:41:58.470Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "video.mov",
+      "duracao": 20.693,
+      "largura": 720,
+      "altura": 1280,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "video.mp4",
+      "duracao": 20.693,
+      "largura": 720,
+      "altura": 1280,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "video.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.12,
+      "duracao": 4.12,
+      "nota": 47.1,
+      "metricas": {
+        "nitidez": 0.67,
+        "exposicao": 0.94,
+        "cor": 0.25,
+        "estabilidade": 0,
+        "blur": 4.31,
+        "luma": 124.3,
+        "saturacao": 13.6,
+        "variacao": 31.77
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.12,
+      "duracao": 4.12,
+      "nota": 46.8,
+      "metricas": {
+        "nitidez": 0.66,
+        "exposicao": 0.94,
+        "cor": 0.25,
+        "estabilidade": 0,
+        "blur": 4.36,
+        "luma": 124.4,
+        "saturacao": 13.6,
+        "variacao": 31.71
+      }
+    },
+    {
+      "arquivo": "video.mov",
+      "cena": 1,
+      "inicio": 4.12,
+      "fim": 8.24,
+      "duracao": 4.12,
+      "nota": 44.8,
+      "metricas": {
+        "nitidez": 0.61,
+        "exposicao": 0.93,
+        "cor": 0.24,
+        "estabilidade": 0,
+        "blur": 4.72,
+        "luma": 125.1,
+        "saturacao": 13.3,
+        "variacao": 33.12
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 4.12,
+      "fim": 8.24,
+      "duracao": 4.12,
+      "nota": 44.6,
+      "metricas": {
+        "nitidez": 0.61,
+        "exposicao": 0.93,
+        "cor": 0.24,
+        "estabilidade": 0,
+        "blur": 4.76,
+        "luma": 125.2,
+        "saturacao": 13.2,
+        "variacao": 33.08
+      }
+    },
+    {
+      "arquivo": "video.mov",
+      "cena": 1,
+      "inicio": 8.24,
+      "fim": 12.36,
+      "duracao": 4.12,
+      "nota": 44.1,
+      "metricas": {
+        "nitidez": 0.61,
+        "exposicao": 0.91,
+        "cor": 0.23,
+        "estabilidade": 0,
+        "blur": 4.75,
+        "luma": 127.1,
+        "saturacao": 12.9,
+        "variacao": 30.4
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 8.24,
+      "fim": 12.36,
+      "duracao": 4.12,
+      "nota": 43.8,
+      "metricas": {
+        "nitidez": 0.6,
+        "exposicao": 0.91,
+        "cor": 0.23,
+        "estabilidade": 0,
+        "blur": 4.8,
+        "luma": 127.2,
+        "saturacao": 12.9,
+        "variacao": 30.37
+      }
+    },
+    {
+      "arquivo": "video.mov",
+      "cena": 1,
+      "inicio": 16.47,
+      "fim": 20.59,
+      "duracao": 4.12,
+      "nota": 42.2,
+      "metricas": {
+        "nitidez": 0.57,
+        "exposicao": 0.93,
+        "cor": 0.19,
+        "estabilidade": 0,
+        "blur": 5.02,
+        "luma": 124.9,
+        "saturacao": 10.2,
+        "variacao": 27.2
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 16.47,
+      "fim": 20.59,
+      "duracao": 4.12,
+      "nota": 42.1,
+      "metricas": {
+        "nitidez": 0.57,
+        "exposicao": 0.93,
+        "cor": 0.19,
+        "estabilidade": 0,
+        "blur": 5.03,
+        "luma": 125,
+        "saturacao": 10.2,
+        "variacao": 27.15
+      }
+    },
+    {
+      "arquivo": "video.mov",
+      "cena": 1,
+      "inicio": 12.36,
+      "fim": 16.47,
+      "duracao": 4.12,
+      "nota": 40.9,
+      "metricas": {
+        "nitidez": 0.52,
+        "exposicao": 0.94,
+        "cor": 0.19,
+        "estabilidade": 0,
+        "blur": 5.36,
+        "luma": 123.8,
+        "saturacao": 10.6,
+        "variacao": 34.93
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 12.36,
+      "fim": 16.47,
+      "duracao": 4.12,
+      "nota": 40.8,
+      "metricas": {
+        "nitidez": 0.52,
+        "exposicao": 0.94,
+        "cor": 0.19,
+        "estabilidade": 0,
+        "blur": 5.38,
+        "luma": 123.8,
+        "saturacao": 10.6,
+        "variacao": 34.88
+      }
+    }
+  ]
+}
