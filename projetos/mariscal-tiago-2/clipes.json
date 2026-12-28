@@ -1,0 +1,18 @@
+{
+  "alvo": 23,
+  "total": 47.5,
+  "clipes": [
+    {
+      "arquivo": "work/mariscal-tiago-2/clipe-01.mp4",
+      "duracao": 47.5,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "limpo.mp4",
+        "inicio": 12.5,
+        "fim": 60,
+        "nota": null
+      }
+    }
+  ]
+}
