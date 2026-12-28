@@ -1,6 +1,6 @@
 {
   "alvo": 22,
-  "total": 18.5,
+  "total": 22.5,
   "clipes": [
     {
       "arquivo": "work/jardim-blumenau-henrique/clipe-01.mp4",
@@ -16,13 +16,13 @@
     },
     {
       "arquivo": "work/jardim-blumenau-henrique/clipe-02.mp4",
-      "duracao": 7,
+      "duracao": 11,
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "video.mp4",
         "inicio": 2,
-        "fim": 9,
+        "fim": 13,
         "nota": null
       }
     }
