@@ -2,11 +2,20 @@
   "estilo": "fauna",
   "manchete": "Mariscal: a lontra passou pela praia, e o quero-quero, dono do pedaço, tratou de escoltá-la para fora",
   "logo": "",
-  "vinhetaTexto": ["Fauna de", "Bombinhas"],
+  "vinhetaTexto": [
+    "Fauna de",
+    "Bombinhas"
+  ],
   "rodape": "brand/bombinhas/banner-guia-fauna.png",
-  "extras": {"especie": false, "legendas": false, "local": false},
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
   "local": "Mariscal · Bombinhas",
-  "narracao": {"modo": "nenhuma"},
+  "narracao": {
+    "modo": "nenhuma"
+  },
   "trilha": "",
   "transicao": 0.8,
   "mancheteFonte": 38,
@@ -14,6 +23,10 @@
   "estabilizar": false,
   "cor": "cinema",
   "cenas": [
-    {"arquivo": "limpo.mp4", "inicio": 12.5, "fim": 60.0}
+    {
+      "arquivo": "limpo2.mp4",
+      "inicio": 0.0,
+      "fim": 60.0
+    }
   ]
 }
