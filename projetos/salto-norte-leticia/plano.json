@@ -3,29 +3,27 @@
   "manchete": "Salto do Norte: não corte a embaúba; ela é restaurante de tucanos e de muitos outros animais",
   "mancheteInicio": 0,
   "transicao": 1,
-  "textosNoTopo": true,
   "mancheteFonte": 40,
-  "textosNoTopoAte": 11.4,
   "logo": "brand/logo.png",
   "clipes": [
     {
       "volume": 0,
       "arquivo": "work/salto-norte-leticia/clipe-01.mp4",
-      "duracao": 12.2,
+      "duracao": 5.8,
       "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
       "arquivo": "work/salto-norte-leticia/clipe-02.mp4",
-      "duracao": 16.7,
+      "duracao": 13,
       "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
       "arquivo": "work/salto-norte-leticia/clipe-03.mp4",
-      "duracao": 15.4,
+      "duracao": 12.4,
       "zoom": "nenhum",
       "velocidade": 1
     }

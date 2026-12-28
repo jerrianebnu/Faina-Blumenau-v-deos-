@@ -1,39 +1,39 @@
 {
   "alvo": 22.5,
-  "total": 44.3,
+  "total": 31.200000000000003,
   "clipes": [
     {
       "arquivo": "work/salto-norte-leticia/clipe-01.mp4",
-      "duracao": 12.2,
+      "duracao": 5.8,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "IMG_7570.mp4",
-        "inicio": 0,
-        "fim": 12.2,
+        "inicio": 2,
+        "fim": 7.8,
         "nota": null
       }
     },
     {
       "arquivo": "work/salto-norte-leticia/clipe-02.mp4",
-      "duracao": 16.7,
+      "duracao": 13,
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "IMG_7567.mp4",
-        "inicio": 1.5,
-        "fim": 18.2,
+        "inicio": 2.5,
+        "fim": 15.5,
         "nota": null
       }
     },
     {
       "arquivo": "work/salto-norte-leticia/clipe-03.mp4",
-      "duracao": 15.4,
+      "duracao": 12.4,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "IMG_7573.mp4",
-        "inicio": 0,
+        "inicio": 3,
         "fim": 15.4,
         "nota": null
       }

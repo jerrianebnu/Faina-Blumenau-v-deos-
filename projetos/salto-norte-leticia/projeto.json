@@ -20,23 +20,21 @@
   "cenas": [
     {
       "arquivo": "IMG_7570.mp4",
-      "inicio": 0.0,
-      "fim": 12.2,
+      "inicio": 2.0,
+      "fim": 7.8,
       "volume": 0
     },
     {
       "arquivo": "IMG_7567.mp4",
-      "inicio": 1.5,
-      "fim": 18.2,
+      "inicio": 2.5,
+      "fim": 15.5,
       "volume": 0
     },
     {
       "arquivo": "IMG_7573.mp4",
-      "inicio": 0.0,
+      "inicio": 3.0,
       "fim": 15.4,
       "volume": 0
     }
-  ],
-  "textosNoTopo": true,
-  "textosNoTopoAte": 11.4
+  ]
 }
