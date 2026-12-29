@@ -1,0 +1,47 @@
+{
+  "estilo": "fauna",
+  "manchete": "Mariscal: a roupa rajada denuncia a pouca idade; o nome, o ofício; o carrapateiro livra bois e capivaras dos carrapatos",
+  "logo": "",
+  "vinhetaTexto": [
+    "Fauna de",
+    "Bombinhas"
+  ],
+  "rodape": "brand/bombinhas/banner-guia-fauna.png",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "local": "Mariscal · Bombinhas",
+  "narracao": {
+    "modo": "nenhuma"
+  },
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.5,
+  "transicao": 1.0,
+  "mancheteFonte": 38,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "cinema",
+  "cenas": [
+    {
+      "arquivo": "video.mp4",
+      "inicio": 0.0,
+      "fim": 5.8,
+      "volume": 0
+    },
+    {
+      "arquivo": "video.mp4",
+      "inicio": 0.0,
+      "fim": 5.8,
+      "velocidade": 0.7,
+      "volume": 0
+    }
+  ],
+  "mancheteJanelas": [
+    [
+      1.6,
+      10.6
+    ]
+  ]
+}

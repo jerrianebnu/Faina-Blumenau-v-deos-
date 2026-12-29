@@ -1,0 +1,30 @@
+{
+  "alvo": 21,
+  "total": 11.6,
+  "clipes": [
+    {
+      "arquivo": "work/daiane-facchin/clipe-01.mp4",
+      "duracao": 5.8,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 0,
+        "fim": 5.8,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/daiane-facchin/clipe-02.mp4",
+      "duracao": 5.8,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 0,
+        "fim": 5.8,
+        "nota": null
+      }
+    }
+  ]
+}

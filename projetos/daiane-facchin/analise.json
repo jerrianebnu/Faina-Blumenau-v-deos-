@@ -1,0 +1,75 @@
+{
+  "projeto": "daiane-facchin",
+  "geradoEm": "2026-12-29T23:22:16.381Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "video.mov",
+      "duracao": 5.866667,
+      "largura": 360,
+      "altura": 640,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "video.mp4",
+      "duracao": 5.866667,
+      "largura": 360,
+      "altura": 640,
+      "fps": 30,
+      "temAudio": false,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "video.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 5.77,
+      "duracao": 5.77,
+      "nota": 41.7,
+      "metricas": {
+        "nitidez": 0.61,
+        "exposicao": 0.85,
+        "cor": 0.17,
+        "estabilidade": 0,
+        "blur": 4.73,
+        "luma": 102.9,
+        "saturacao": 9.4,
+        "variacao": 37.48
+      }
+    },
+    {
+      "arquivo": "video.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 5.77,
+      "duracao": 5.77,
+      "nota": 41.7,
+      "metricas": {
+        "nitidez": 0.61,
+        "exposicao": 0.85,
+        "cor": 0.17,
+        "estabilidade": 0,
+        "blur": 4.74,
+        "luma": 103,
+        "saturacao": 9.3,
+        "variacao": 37.35
+      }
+    }
+  ]
+}
