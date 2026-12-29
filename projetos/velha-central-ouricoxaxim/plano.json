@@ -4,8 +4,7 @@
   "mancheteInicio": 0,
   "transicao": 1,
   "mancheteFonte": 40,
-  "mancheteBaixo": 190,
-  "logo": "",
+  "logo": "brand/logo.png",
   "clipes": [
     {
       "arquivo": "work/velha-central-ouricoxaxim/clipe-01.mp4",
