@@ -1,0 +1,18 @@
+{
+  "alvo": 22.5,
+  "total": 34.75,
+  "clipes": [
+    {
+      "arquivo": "work/velha-central-ouricoxaxim/clipe-01.mp4",
+      "duracao": 34.75,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mp4",
+        "inicio": 0,
+        "fim": 34.75,
+        "nota": null
+      }
+    }
+  ]
+}

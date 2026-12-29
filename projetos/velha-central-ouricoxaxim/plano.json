@@ -1,0 +1,37 @@
+{
+  "estilo": "fauna",
+  "manchete": "Velha Central: o porco-espinho é tranquilo e noturno; os espinhos são só para quem insiste em tocá-lo",
+  "mancheteInicio": 0,
+  "transicao": 1,
+  "mancheteFonte": 40,
+  "mancheteBaixo": 190,
+  "logo": "",
+  "clipes": [
+    {
+      "arquivo": "work/velha-central-ouricoxaxim/clipe-01.mp4",
+      "duracao": 34.75,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Velha Central · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}
