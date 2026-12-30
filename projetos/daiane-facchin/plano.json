@@ -12,7 +12,7 @@
   "mancheteJanelas": [
     [
       1.6,
-      10.6
+      16.8
     ]
   ],
   "logo": "",
@@ -29,7 +29,7 @@
       "arquivo": "work/daiane-facchin/clipe-02.mp4",
       "duracao": 5.8,
       "zoom": "nenhum",
-      "velocidade": 0.7
+      "velocidade": 0.4
     }
   ],
   "layout": "cheio",
