@@ -1,0 +1,197 @@
+{
+  "estilo": "fauna",
+  "manchete": "Blumenau: foi sonho, foi luta e virou realidade; o resgate de fauna da SEMMAS fechou 2026 com mais de mil atendimentos",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "local": "Blumenau",
+  "narracao": {
+    "modo": "nenhuma"
+  },
+  "trilha": "",
+  "volumeTrilha": 0,
+  "transicao": 0.4,
+  "mancheteFonte": 38,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "natural",
+  "cenas": [
+    {
+      "arquivo": "c01.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c02.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c03.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c04.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c05.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c06.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c07.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c08.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c09.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c10.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c11.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c12.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c13.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c14.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c15.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c16.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c17.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c18.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c19.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c20.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c21.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c22.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c23.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c24.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "c25.mp4",
+      "inicio": 0.3,
+      "fim": 2.9,
+      "volume": 0,
+      "zoom": "nenhum"
+    }
+  ]
+}

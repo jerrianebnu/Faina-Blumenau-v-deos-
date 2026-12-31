@@ -1,0 +1,205 @@
+{
+  "estilo": "fauna",
+  "manchete": "Blumenau: foi sonho, foi luta e virou realidade; o resgate de fauna da SEMMAS fechou 2026 com mais de mil atendimentos",
+  "mancheteInicio": 0,
+  "transicao": 0.4,
+  "mancheteFonte": 38,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-01.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-02.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-03.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-04.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-05.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-06.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-07.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-08.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-09.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-10.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-11.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-12.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-13.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-14.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-15.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-16.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-17.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-18.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-19.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-20.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-21.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-22.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-23.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-24.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/resgate-2026/clipe-25.mp4",
+      "duracao": 2.6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}
