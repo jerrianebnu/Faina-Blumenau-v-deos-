@@ -31,7 +31,7 @@
       "inicio": 0.0,
       "fim": 4.5,
       "volume": 0,
-      "zoom": "sair",
+      "zoom": "entrar",
       "zoomIntensidade": 0.3
     },
     {
@@ -47,7 +47,7 @@
       "inicio": 0.0,
       "fim": 4.5,
       "volume": 0,
-      "zoom": "sair",
+      "zoom": "entrar",
       "zoomIntensidade": 0.3
     },
     {
@@ -63,7 +63,7 @@
       "inicio": 0.0,
       "fim": 4.5,
       "volume": 0,
-      "zoom": "sair",
+      "zoom": "entrar",
       "zoomIntensidade": 0.3
     },
     {
@@ -79,7 +79,7 @@
       "inicio": 0.0,
       "fim": 4.5,
       "volume": 0,
-      "zoom": "sair",
+      "zoom": "entrar",
       "zoomIntensidade": 0.3
     },
     {
@@ -95,7 +95,7 @@
       "inicio": 0.0,
       "fim": 4.5,
       "volume": 0,
-      "zoom": "sair",
+      "zoom": "entrar",
       "zoomIntensidade": 0.3
     },
     {
@@ -111,7 +111,7 @@
       "inicio": 0.0,
       "fim": 4.5,
       "volume": 0,
-      "zoom": "sair",
+      "zoom": "entrar",
       "zoomIntensidade": 0.3
     },
     {
@@ -127,7 +127,7 @@
       "inicio": 0.0,
       "fim": 4.5,
       "volume": 0,
-      "zoom": "sair",
+      "zoom": "entrar",
       "zoomIntensidade": 0.3
     },
     {
@@ -136,46 +136,6 @@
       "fim": 4.5,
       "volume": 0,
       "zoom": "entrar",
-      "zoomIntensidade": 0.3
-    },
-    {
-      "arquivo": "f03e.mp4",
-      "inicio": 0.0,
-      "fim": 4.5,
-      "volume": 0,
-      "zoom": "sair",
-      "zoomIntensidade": 0.3
-    },
-    {
-      "arquivo": "f05e.mp4",
-      "inicio": 0.0,
-      "fim": 4.5,
-      "volume": 0,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3
-    },
-    {
-      "arquivo": "f06e.mp4",
-      "inicio": 0.0,
-      "fim": 4.5,
-      "volume": 0,
-      "zoom": "sair",
-      "zoomIntensidade": 0.3
-    },
-    {
-      "arquivo": "f12e.mp4",
-      "inicio": 0.0,
-      "fim": 4.5,
-      "volume": 0,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3
-    },
-    {
-      "arquivo": "f01e.mp4",
-      "inicio": 0.0,
-      "fim": 4.5,
-      "volume": 0,
-      "zoom": "sair",
       "zoomIntensidade": 0.3
     },
     {
