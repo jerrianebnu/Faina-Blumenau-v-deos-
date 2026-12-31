@@ -1,6 +1,6 @@
 {
   "projeto": "resgate-2026",
-  "geradoEm": "2026-12-31T19:33:25.408Z",
+  "geradoEm": "2026-12-31T19:49:07.237Z",
   "criterios": {
     "limiarCena": 0.3,
     "janela": 4,
@@ -1028,6 +1028,24 @@
       }
     },
     {
+      "arquivo": "c24.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 3.3,
+      "duracao": 3.3,
+      "nota": 50.2,
+      "metricas": {
+        "nitidez": 0.65,
+        "exposicao": 0.99,
+        "cor": 0.38,
+        "estabilidade": 0,
+        "blur": 4.43,
+        "luma": 119.2,
+        "saturacao": 20.9,
+        "variacao": 25.05
+      }
+    },
+    {
       "arquivo": "c37.mp4",
       "cena": 1,
       "inicio": 0,
@@ -1118,24 +1136,6 @@
       }
     },
     {
-      "arquivo": "c24.mp4",
-      "cena": 1,
-      "inicio": 0,
-      "fim": 3.3,
-      "duracao": 3.3,
-      "nota": 47.1,
-      "metricas": {
-        "nitidez": 0.59,
-        "exposicao": 1,
-        "cor": 0.3,
-        "estabilidade": 0.02,
-        "blur": 4.86,
-        "luma": 118.2,
-        "saturacao": 16.3,
-        "variacao": 21.58
-      }
-    },
-    {
       "arquivo": "c21.mp4",
       "cena": 1,
       "inicio": 0,
@@ -1151,6 +1151,24 @@
         "luma": 142,
         "saturacao": 11.5,
         "variacao": 11.64
+      }
+    },
+    {
+      "arquivo": "c25.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 3.8,
+      "duracao": 3.8,
+      "nota": 45,
+      "metricas": {
+        "nitidez": 0.54,
+        "exposicao": 0.99,
+        "cor": 0.31,
+        "estabilidade": 0,
+        "blur": 5.2,
+        "luma": 118.8,
+        "saturacao": 17,
+        "variacao": 26.99
       }
     },
     {
@@ -1241,24 +1259,6 @@
         "luma": 127.4,
         "saturacao": 10.5,
         "variacao": 28.94
-      }
-    },
-    {
-      "arquivo": "c25.mp4",
-      "cena": 1,
-      "inicio": 0,
-      "fim": 3.8,
-      "duracao": 3.8,
-      "nota": 41.5,
-      "metricas": {
-        "nitidez": 0.47,
-        "exposicao": 0.96,
-        "cor": 0.3,
-        "estabilidade": 0,
-        "blur": 5.73,
-        "luma": 113.9,
-        "saturacao": 16.4,
-        "variacao": 28.62
       }
     },
     {
