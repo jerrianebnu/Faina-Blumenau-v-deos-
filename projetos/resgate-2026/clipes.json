@@ -1,6 +1,6 @@
 {
-  "alvo": 23.5,
-  "total": 169.90000000000006,
+  "alvo": 24,
+  "total": 196.40000000000015,
   "clipes": [
     {
       "arquivo": "work/resgate-2026/clipe-01.mp4",
@@ -88,13 +88,13 @@
     },
     {
       "arquivo": "work/resgate-2026/clipe-08.mp4",
-      "duracao": 2.8,
+      "duracao": 3.4,
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c08.mp4",
         "inicio": 0,
-        "fim": 2.8,
+        "fim": 3.4,
         "nota": null
       }
     },
@@ -124,37 +124,37 @@
     },
     {
       "arquivo": "work/resgate-2026/clipe-11.mp4",
-      "duracao": 3,
+      "duracao": 2.8,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c11.mp4",
-        "inicio": 0,
-        "fim": 3,
-        "nota": null
-      }
-    },
-    {
-      "arquivo": "work/resgate-2026/clipe-12.mp4",
-      "duracao": 2.8,
-      "zoom": "sair",
-      "enquadramento": "cortar",
-      "origem": {
-        "arquivo": "c12.mp4",
         "inicio": 0,
         "fim": 2.8,
         "nota": null
       }
     },
     {
+      "arquivo": "work/resgate-2026/clipe-12.mp4",
+      "duracao": 3,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "c12.mp4",
+        "inicio": 0,
+        "fim": 3,
+        "nota": null
+      }
+    },
+    {
       "arquivo": "work/resgate-2026/clipe-13.mp4",
-      "duracao": 3.4,
+      "duracao": 3,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c13.mp4",
         "inicio": 0,
-        "fim": 3.4,
+        "fim": 3,
         "nota": null
       }
     },
@@ -172,13 +172,13 @@
     },
     {
       "arquivo": "work/resgate-2026/clipe-15.mp4",
-      "duracao": 2.8,
+      "duracao": 3.4,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c15.mp4",
         "inicio": 0,
-        "fim": 2.8,
+        "fim": 3.4,
         "nota": null
       }
     },
@@ -196,25 +196,25 @@
     },
     {
       "arquivo": "work/resgate-2026/clipe-17.mp4",
-      "duracao": 3,
+      "duracao": 2.8,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c17.mp4",
         "inicio": 0,
-        "fim": 3,
+        "fim": 2.8,
         "nota": null
       }
     },
     {
       "arquivo": "work/resgate-2026/clipe-18.mp4",
-      "duracao": 3,
+      "duracao": 2.8,
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c18.mp4",
         "inicio": 0,
-        "fim": 3,
+        "fim": 2.8,
         "nota": null
       }
     },
@@ -232,109 +232,109 @@
     },
     {
       "arquivo": "work/resgate-2026/clipe-20.mp4",
-      "duracao": 3.4,
+      "duracao": 3,
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c20.mp4",
+        "inicio": 0,
+        "fim": 3,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/resgate-2026/clipe-21.mp4",
+      "duracao": 3,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "c21.mp4",
+        "inicio": 0,
+        "fim": 3,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/resgate-2026/clipe-22.mp4",
+      "duracao": 3.4,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "c22.mp4",
         "inicio": 0,
         "fim": 3.4,
         "nota": null
       }
     },
     {
-      "arquivo": "work/resgate-2026/clipe-21.mp4",
+      "arquivo": "work/resgate-2026/clipe-23.mp4",
       "duracao": 3.9,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "c21.mp4",
+        "arquivo": "c23.mp4",
         "inicio": 0,
         "fim": 3.9,
         "nota": null
       }
     },
     {
-      "arquivo": "work/resgate-2026/clipe-22.mp4",
-      "duracao": 2.8,
-      "zoom": "sair",
-      "enquadramento": "cortar",
-      "origem": {
-        "arquivo": "c22.mp4",
-        "inicio": 0,
-        "fim": 2.8,
-        "nota": null
-      }
-    },
-    {
-      "arquivo": "work/resgate-2026/clipe-23.mp4",
-      "duracao": 2.8,
-      "zoom": "entrar",
-      "enquadramento": "cortar",
-      "origem": {
-        "arquivo": "c23.mp4",
-        "inicio": 0,
-        "fim": 2.8,
-        "nota": null
-      }
-    },
-    {
       "arquivo": "work/resgate-2026/clipe-24.mp4",
-      "duracao": 3,
+      "duracao": 2.8,
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c24.mp4",
         "inicio": 0,
-        "fim": 3,
+        "fim": 2.8,
         "nota": null
       }
     },
     {
       "arquivo": "work/resgate-2026/clipe-25.mp4",
-      "duracao": 3,
+      "duracao": 2.8,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c25.mp4",
         "inicio": 0,
-        "fim": 3,
+        "fim": 2.8,
         "nota": null
       }
     },
     {
       "arquivo": "work/resgate-2026/clipe-26.mp4",
-      "duracao": 2.8,
+      "duracao": 3,
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c26.mp4",
         "inicio": 0,
-        "fim": 2.8,
+        "fim": 3,
         "nota": null
       }
     },
     {
       "arquivo": "work/resgate-2026/clipe-27.mp4",
-      "duracao": 2.8,
+      "duracao": 3,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c27.mp4",
         "inicio": 0,
-        "fim": 2.8,
+        "fim": 3,
         "nota": null
       }
     },
     {
       "arquivo": "work/resgate-2026/clipe-28.mp4",
-      "duracao": 3,
+      "duracao": 2.8,
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c28.mp4",
         "inicio": 0,
-        "fim": 3,
+        "fim": 2.8,
         "nota": null
       }
     },
@@ -364,61 +364,61 @@
     },
     {
       "arquivo": "work/resgate-2026/clipe-31.mp4",
-      "duracao": 3,
-      "zoom": "entrar",
-      "enquadramento": "cortar",
-      "origem": {
-        "arquivo": "c31.mp4",
-        "inicio": 0,
-        "fim": 3,
-        "nota": null
-      }
-    },
-    {
-      "arquivo": "work/resgate-2026/clipe-32.mp4",
-      "duracao": 3.4,
-      "zoom": "sair",
-      "enquadramento": "cortar",
-      "origem": {
-        "arquivo": "c32.mp4",
-        "inicio": 0,
-        "fim": 3.4,
-        "nota": null
-      }
-    },
-    {
-      "arquivo": "work/resgate-2026/clipe-33.mp4",
       "duracao": 2.8,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "c33.mp4",
+        "arquivo": "c31.mp4",
         "inicio": 0,
         "fim": 2.8,
         "nota": null
       }
     },
     {
-      "arquivo": "work/resgate-2026/clipe-34.mp4",
+      "arquivo": "work/resgate-2026/clipe-32.mp4",
       "duracao": 3,
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "c34.mp4",
+        "arquivo": "c32.mp4",
         "inicio": 0,
         "fim": 3,
         "nota": null
       }
     },
     {
-      "arquivo": "work/resgate-2026/clipe-35.mp4",
+      "arquivo": "work/resgate-2026/clipe-33.mp4",
       "duracao": 3,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "c33.mp4",
+        "inicio": 0,
+        "fim": 3,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/resgate-2026/clipe-34.mp4",
+      "duracao": 3.4,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "c34.mp4",
+        "inicio": 0,
+        "fim": 3.4,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/resgate-2026/clipe-35.mp4",
+      "duracao": 2.8,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c35.mp4",
         "inicio": 0,
-        "fim": 3,
+        "fim": 2.8,
         "nota": null
       }
     },
@@ -460,13 +460,13 @@
     },
     {
       "arquivo": "work/resgate-2026/clipe-39.mp4",
-      "duracao": 2.8,
+      "duracao": 3,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c39.mp4",
         "inicio": 0,
-        "fim": 2.8,
+        "fim": 3,
         "nota": null
       }
     },
@@ -496,37 +496,37 @@
     },
     {
       "arquivo": "work/resgate-2026/clipe-42.mp4",
-      "duracao": 2.8,
+      "duracao": 3,
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c42.mp4",
         "inicio": 0,
-        "fim": 2.8,
+        "fim": 3,
         "nota": null
       }
     },
     {
       "arquivo": "work/resgate-2026/clipe-43.mp4",
-      "duracao": 2.8,
+      "duracao": 3.4,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c43.mp4",
         "inicio": 0,
-        "fim": 2.8,
+        "fim": 3.4,
         "nota": null
       }
     },
     {
       "arquivo": "work/resgate-2026/clipe-44.mp4",
-      "duracao": 2.8,
+      "duracao": 3,
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c44.mp4",
         "inicio": 0,
-        "fim": 2.8,
+        "fim": 3,
         "nota": null
       }
     },
@@ -544,13 +544,13 @@
     },
     {
       "arquivo": "work/resgate-2026/clipe-46.mp4",
-      "duracao": 3,
+      "duracao": 2.8,
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c46.mp4",
         "inicio": 0,
-        "fim": 3,
+        "fim": 2.8,
         "nota": null
       }
     },
@@ -580,13 +580,13 @@
     },
     {
       "arquivo": "work/resgate-2026/clipe-49.mp4",
-      "duracao": 2.8,
+      "duracao": 3,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c49.mp4",
         "inicio": 0,
-        "fim": 2.8,
+        "fim": 3,
         "nota": null
       }
     },
@@ -616,61 +616,169 @@
     },
     {
       "arquivo": "work/resgate-2026/clipe-52.mp4",
-      "duracao": 3.9,
+      "duracao": 2.8,
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "c52.mp4",
+        "inicio": 0,
+        "fim": 2.8,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/resgate-2026/clipe-53.mp4",
+      "duracao": 2.8,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "c53.mp4",
+        "inicio": 0,
+        "fim": 2.8,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/resgate-2026/clipe-54.mp4",
+      "duracao": 2.8,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "c54.mp4",
+        "inicio": 0,
+        "fim": 2.8,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/resgate-2026/clipe-55.mp4",
+      "duracao": 3,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "c55.mp4",
+        "inicio": 0,
+        "fim": 3,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/resgate-2026/clipe-56.mp4",
+      "duracao": 2.8,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "c56.mp4",
+        "inicio": 0,
+        "fim": 2.8,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/resgate-2026/clipe-57.mp4",
+      "duracao": 2.8,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "c57.mp4",
+        "inicio": 0,
+        "fim": 2.8,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/resgate-2026/clipe-58.mp4",
+      "duracao": 2.8,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "c58.mp4",
+        "inicio": 0,
+        "fim": 2.8,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/resgate-2026/clipe-59.mp4",
+      "duracao": 2.8,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "c59.mp4",
+        "inicio": 0,
+        "fim": 2.8,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/resgate-2026/clipe-60.mp4",
+      "duracao": 2.8,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "c60.mp4",
+        "inicio": 0,
+        "fim": 2.8,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/resgate-2026/clipe-61.mp4",
+      "duracao": 3.9,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "c61.mp4",
         "inicio": 0,
         "fim": 3.9,
         "nota": null
       }
     },
     {
-      "arquivo": "work/resgate-2026/clipe-53.mp4",
-      "duracao": 3,
-      "zoom": "entrar",
-      "enquadramento": "cortar",
-      "origem": {
-        "arquivo": "c53.mp4",
-        "inicio": 0,
-        "fim": 3,
-        "nota": null
-      }
-    },
-    {
-      "arquivo": "work/resgate-2026/clipe-54.mp4",
+      "arquivo": "work/resgate-2026/clipe-62.mp4",
       "duracao": 3,
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "c54.mp4",
+        "arquivo": "c62.mp4",
         "inicio": 0,
         "fim": 3,
         "nota": null
       }
     },
     {
-      "arquivo": "work/resgate-2026/clipe-55.mp4",
-      "duracao": 3.4,
+      "arquivo": "work/resgate-2026/clipe-63.mp4",
+      "duracao": 3,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "c55.mp4",
+        "arquivo": "c63.mp4",
+        "inicio": 0,
+        "fim": 3,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/resgate-2026/clipe-64.mp4",
+      "duracao": 3.4,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "c64.mp4",
         "inicio": 0,
         "fim": 3.4,
         "nota": null
       }
     },
     {
-      "arquivo": "work/resgate-2026/clipe-56.mp4",
-      "duracao": 4.4,
-      "zoom": "sair",
+      "arquivo": "work/resgate-2026/clipe-65.mp4",
+      "duracao": 3.9,
+      "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "c56.mp4",
+        "arquivo": "c65.mp4",
         "inicio": 0,
-        "fim": 4.4,
+        "fim": 3.9,
         "nota": null
       }
     }
