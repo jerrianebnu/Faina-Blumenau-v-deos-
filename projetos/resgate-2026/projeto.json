@@ -8,10 +8,12 @@
   },
   "local": "Blumenau",
   "narracao": {
-    "modo": "nenhuma"
+    "modo": "arquivo",
+    "arquivo": "narracao.wav",
+    "transcrever": false
   },
-  "trilha": "",
-  "volumeTrilha": 0,
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.12,
   "transicao": 0.4,
   "mancheteFonte": 38,
   "enquadramento": "auto",

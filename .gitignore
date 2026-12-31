@@ -10,3 +10,4 @@ public/work/
 *.trf
 .DS_Store
 .whisper/
+.piper/
