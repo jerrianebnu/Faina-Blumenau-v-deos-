@@ -1,0 +1,198 @@
+{
+  "estilo": "fauna",
+  "manchete": "Blumenau: medo se combate com conhecimento; palestras sobre serpentes para servidores e alunos da rede municipal",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "local": "Blumenau",
+  "narracao": {
+    "modo": "nenhuma"
+  },
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.5,
+  "transicao": 1.0,
+  "mancheteFonte": 40,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "natural",
+  "cenas": [
+    {
+      "arquivo": "f01.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f02.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f03.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f04.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f05.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f06.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f07.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f08.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f09.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f10.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f11.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f12.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f13.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f14.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f15.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f03e.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f05e.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f09e.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f06e.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f12e.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f01e.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08
+    },
+    {
+      "arquivo": "f16.mp4",
+      "inicio": 0.0,
+      "fim": 3.2,
+      "volume": 0,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08
+    }
+  ]
+}

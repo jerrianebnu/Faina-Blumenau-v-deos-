@@ -1,0 +1,206 @@
+{
+  "estilo": "fauna",
+  "manchete": "Blumenau: medo se combate com conhecimento; palestras sobre serpentes para servidores e alunos da rede municipal",
+  "mancheteInicio": 0,
+  "transicao": 1,
+  "mancheteFonte": 40,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-01.mp4",
+      "duracao": 3.2,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-02.mp4",
+      "duracao": 3.2,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-03.mp4",
+      "duracao": 3.2,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-04.mp4",
+      "duracao": 3.2,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-05.mp4",
+      "duracao": 3.2,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-06.mp4",
+      "duracao": 3.2,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-07.mp4",
+      "duracao": 3.2,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-08.mp4",
+      "duracao": 3.2,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-09.mp4",
+      "duracao": 3.2,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-10.mp4",
+      "duracao": 3.2,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-11.mp4",
+      "duracao": 3.2,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-12.mp4",
+      "duracao": 3.2,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-13.mp4",
+      "duracao": 3.2,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-14.mp4",
+      "duracao": 3.2,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-15.mp4",
+      "duracao": 3.2,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-16.mp4",
+      "duracao": 3.2,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-17.mp4",
+      "duracao": 3.2,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-18.mp4",
+      "duracao": 3.2,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-19.mp4",
+      "duracao": 3.2,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-20.mp4",
+      "duracao": 3.2,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-21.mp4",
+      "duracao": 3.2,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-22.mp4",
+      "duracao": 3.2,
+      "zoom": "sair",
+      "zoomIntensidade": 0.08,
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.5,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}
