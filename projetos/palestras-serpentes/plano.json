@@ -2,136 +2,120 @@
   "estilo": "fauna",
   "manchete": "Blumenau: medo se combate com conhecimento; palestras sobre serpentes para servidores e alunos da rede municipal",
   "mancheteInicio": 0,
-  "transicao": 1.5,
+  "transicao": 2,
   "mancheteFonte": 40,
   "logo": "brand/logo.png",
   "clipes": [
     {
       "volume": 0,
       "arquivo": "work/palestras-serpentes/clipe-01.mp4",
-      "duracao": 4.5,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3,
+      "duracao": 6,
+      "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
       "arquivo": "work/palestras-serpentes/clipe-02.mp4",
-      "duracao": 4.5,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3,
+      "duracao": 6,
+      "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
       "arquivo": "work/palestras-serpentes/clipe-03.mp4",
-      "duracao": 4.5,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3,
+      "duracao": 6,
+      "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
       "arquivo": "work/palestras-serpentes/clipe-04.mp4",
-      "duracao": 4.5,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3,
+      "duracao": 6,
+      "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
       "arquivo": "work/palestras-serpentes/clipe-05.mp4",
-      "duracao": 4.5,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3,
+      "duracao": 6,
+      "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
       "arquivo": "work/palestras-serpentes/clipe-06.mp4",
-      "duracao": 4.5,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3,
+      "duracao": 6,
+      "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
       "arquivo": "work/palestras-serpentes/clipe-07.mp4",
-      "duracao": 4.5,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3,
+      "duracao": 6,
+      "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
       "arquivo": "work/palestras-serpentes/clipe-08.mp4",
-      "duracao": 4.5,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3,
+      "duracao": 6,
+      "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
       "arquivo": "work/palestras-serpentes/clipe-09.mp4",
-      "duracao": 4.5,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3,
+      "duracao": 6,
+      "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
       "arquivo": "work/palestras-serpentes/clipe-10.mp4",
-      "duracao": 4.5,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3,
+      "duracao": 6,
+      "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
       "arquivo": "work/palestras-serpentes/clipe-11.mp4",
-      "duracao": 4.5,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3,
+      "duracao": 6,
+      "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
       "arquivo": "work/palestras-serpentes/clipe-12.mp4",
-      "duracao": 4.5,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3,
+      "duracao": 6,
+      "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
       "arquivo": "work/palestras-serpentes/clipe-13.mp4",
-      "duracao": 4.5,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3,
+      "duracao": 6,
+      "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
       "arquivo": "work/palestras-serpentes/clipe-14.mp4",
-      "duracao": 4.5,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3,
+      "duracao": 6,
+      "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
       "arquivo": "work/palestras-serpentes/clipe-15.mp4",
-      "duracao": 4.5,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3,
+      "duracao": 6,
+      "zoom": "nenhum",
       "velocidade": 1
     },
     {
       "volume": 0,
       "arquivo": "work/palestras-serpentes/clipe-16.mp4",
-      "duracao": 4.5,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3,
+      "duracao": 6,
+      "zoom": "nenhum",
       "velocidade": 1
     }
   ],

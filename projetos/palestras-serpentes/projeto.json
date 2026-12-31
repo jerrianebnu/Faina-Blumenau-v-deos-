@@ -12,139 +12,123 @@
   },
   "trilha": "brand/trilha-ambiente.m4a",
   "volumeTrilha": 0.5,
-  "transicao": 1.5,
+  "transicao": 2.0,
   "mancheteFonte": 40,
   "enquadramento": "auto",
   "estabilizar": false,
   "cor": "natural",
   "cenas": [
     {
-      "arquivo": "f01.mp4",
+      "arquivo": "f01z.mp4",
       "inicio": 0.0,
-      "fim": 4.5,
+      "fim": 6.0,
       "volume": 0,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3
+      "zoom": "nenhum"
     },
     {
-      "arquivo": "f02.mp4",
+      "arquivo": "f02z.mp4",
       "inicio": 0.0,
-      "fim": 4.5,
+      "fim": 6.0,
       "volume": 0,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3
+      "zoom": "nenhum"
     },
     {
-      "arquivo": "f03.mp4",
+      "arquivo": "f03z.mp4",
       "inicio": 0.0,
-      "fim": 4.5,
+      "fim": 6.0,
       "volume": 0,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3
+      "zoom": "nenhum"
     },
     {
-      "arquivo": "f04.mp4",
+      "arquivo": "f04z.mp4",
       "inicio": 0.0,
-      "fim": 4.5,
+      "fim": 6.0,
       "volume": 0,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3
+      "zoom": "nenhum"
     },
     {
-      "arquivo": "f05.mp4",
+      "arquivo": "f05z.mp4",
       "inicio": 0.0,
-      "fim": 4.5,
+      "fim": 6.0,
       "volume": 0,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3
+      "zoom": "nenhum"
     },
     {
-      "arquivo": "f06.mp4",
+      "arquivo": "f06z.mp4",
       "inicio": 0.0,
-      "fim": 4.5,
+      "fim": 6.0,
       "volume": 0,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3
+      "zoom": "nenhum"
     },
     {
-      "arquivo": "f07.mp4",
+      "arquivo": "f07z.mp4",
       "inicio": 0.0,
-      "fim": 4.5,
+      "fim": 6.0,
       "volume": 0,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3
+      "zoom": "nenhum"
     },
     {
-      "arquivo": "f08.mp4",
+      "arquivo": "f08z.mp4",
       "inicio": 0.0,
-      "fim": 4.5,
+      "fim": 6.0,
       "volume": 0,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3
+      "zoom": "nenhum"
     },
     {
-      "arquivo": "f09.mp4",
+      "arquivo": "f09z.mp4",
       "inicio": 0.0,
-      "fim": 4.5,
+      "fim": 6.0,
       "volume": 0,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3
+      "zoom": "nenhum"
     },
     {
-      "arquivo": "f10.mp4",
+      "arquivo": "f10z.mp4",
       "inicio": 0.0,
-      "fim": 4.5,
+      "fim": 6.0,
       "volume": 0,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3
+      "zoom": "nenhum"
     },
     {
-      "arquivo": "f11.mp4",
+      "arquivo": "f11z.mp4",
       "inicio": 0.0,
-      "fim": 4.5,
+      "fim": 6.0,
       "volume": 0,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3
+      "zoom": "nenhum"
     },
     {
-      "arquivo": "f12.mp4",
+      "arquivo": "f12z.mp4",
       "inicio": 0.0,
-      "fim": 4.5,
+      "fim": 6.0,
       "volume": 0,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3
+      "zoom": "nenhum"
     },
     {
-      "arquivo": "f13.mp4",
+      "arquivo": "f13z.mp4",
       "inicio": 0.0,
-      "fim": 4.5,
+      "fim": 6.0,
       "volume": 0,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3
+      "zoom": "nenhum"
     },
     {
-      "arquivo": "f14.mp4",
+      "arquivo": "f14z.mp4",
       "inicio": 0.0,
-      "fim": 4.5,
+      "fim": 6.0,
       "volume": 0,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3
+      "zoom": "nenhum"
     },
     {
-      "arquivo": "f15.mp4",
+      "arquivo": "f15z.mp4",
       "inicio": 0.0,
-      "fim": 4.5,
+      "fim": 6.0,
       "volume": 0,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3
+      "zoom": "nenhum"
     },
     {
-      "arquivo": "f16.mp4",
+      "arquivo": "f16z.mp4",
       "inicio": 0.0,
-      "fim": 4.5,
+      "fim": 6.0,
       "volume": 0,
-      "zoom": "entrar",
-      "zoomIntensidade": 0.3
+      "zoom": "nenhum"
     }
   ]
 }
