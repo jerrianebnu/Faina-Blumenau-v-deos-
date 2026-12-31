@@ -1,6 +1,6 @@
 {
   "alvo": 22,
-  "total": 132,
+  "total": 114,
   "clipes": [
     {
       "arquivo": "work/palestras-serpentes/clipe-01.mp4",
@@ -32,7 +32,7 @@
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "f03z.mp4",
+        "arquivo": "f04z.mp4",
         "inicio": 0,
         "fim": 6,
         "nota": null
@@ -44,7 +44,7 @@
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "f04z.mp4",
+        "arquivo": "f05z.mp4",
         "inicio": 0,
         "fim": 6,
         "nota": null
@@ -56,7 +56,7 @@
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "f05z.mp4",
+        "arquivo": "f06z.mp4",
         "inicio": 0,
         "fim": 6,
         "nota": null
@@ -68,7 +68,7 @@
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "f06z.mp4",
+        "arquivo": "f07z.mp4",
         "inicio": 0,
         "fim": 6,
         "nota": null
@@ -80,7 +80,7 @@
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "f07z.mp4",
+        "arquivo": "f10z.mp4",
         "inicio": 0,
         "fim": 6,
         "nota": null
@@ -92,7 +92,7 @@
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "f08z.mp4",
+        "arquivo": "f11z.mp4",
         "inicio": 0,
         "fim": 6,
         "nota": null
@@ -104,7 +104,7 @@
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "f09z.mp4",
+        "arquivo": "g01z.mp4",
         "inicio": 0,
         "fim": 6,
         "nota": null
@@ -116,7 +116,7 @@
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "f10z.mp4",
+        "arquivo": "g02z.mp4",
         "inicio": 0,
         "fim": 6,
         "nota": null
@@ -128,7 +128,7 @@
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "f11z.mp4",
+        "arquivo": "g04z.mp4",
         "inicio": 0,
         "fim": 6,
         "nota": null
@@ -140,7 +140,7 @@
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "g01z.mp4",
+        "arquivo": "g05z.mp4",
         "inicio": 0,
         "fim": 6,
         "nota": null
@@ -152,7 +152,7 @@
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "g02z.mp4",
+        "arquivo": "f12z.mp4",
         "inicio": 0,
         "fim": 6,
         "nota": null
@@ -164,7 +164,7 @@
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "g03z.mp4",
+        "arquivo": "f13z.mp4",
         "inicio": 0,
         "fim": 6,
         "nota": null
@@ -176,7 +176,7 @@
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "g04z.mp4",
+        "arquivo": "f14z.mp4",
         "inicio": 0,
         "fim": 6,
         "nota": null
@@ -188,7 +188,7 @@
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "g05z.mp4",
+        "arquivo": "f15z.mp4",
         "inicio": 0,
         "fim": 6,
         "nota": null
@@ -200,7 +200,7 @@
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "f12z.mp4",
+        "arquivo": "g07z.mp4",
         "inicio": 0,
         "fim": 6,
         "nota": null
@@ -212,7 +212,7 @@
       "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
-        "arquivo": "f13z.mp4",
+        "arquivo": "g06z.mp4",
         "inicio": 0,
         "fim": 6,
         "nota": null
@@ -222,42 +222,6 @@
       "arquivo": "work/palestras-serpentes/clipe-19.mp4",
       "duracao": 6,
       "zoom": "entrar",
-      "enquadramento": "cortar",
-      "origem": {
-        "arquivo": "f14z.mp4",
-        "inicio": 0,
-        "fim": 6,
-        "nota": null
-      }
-    },
-    {
-      "arquivo": "work/palestras-serpentes/clipe-20.mp4",
-      "duracao": 6,
-      "zoom": "sair",
-      "enquadramento": "cortar",
-      "origem": {
-        "arquivo": "f15z.mp4",
-        "inicio": 0,
-        "fim": 6,
-        "nota": null
-      }
-    },
-    {
-      "arquivo": "work/palestras-serpentes/clipe-21.mp4",
-      "duracao": 6,
-      "zoom": "entrar",
-      "enquadramento": "cortar",
-      "origem": {
-        "arquivo": "g06z.mp4",
-        "inicio": 0,
-        "fim": 6,
-        "nota": null
-      }
-    },
-    {
-      "arquivo": "work/palestras-serpentes/clipe-22.mp4",
-      "duracao": 6,
-      "zoom": "sair",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "f16z.mp4",

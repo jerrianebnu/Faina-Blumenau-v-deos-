@@ -33,13 +33,6 @@
       "zoom": "nenhum"
     },
     {
-      "arquivo": "f03z.mp4",
-      "inicio": 0.0,
-      "fim": 6.0,
-      "volume": 0,
-      "zoom": "nenhum"
-    },
-    {
       "arquivo": "f04z.mp4",
       "inicio": 0.0,
       "fim": 6.0,
@@ -68,20 +61,6 @@
       "zoom": "nenhum"
     },
     {
-      "arquivo": "f08z.mp4",
-      "inicio": 0.0,
-      "fim": 6.0,
-      "volume": 0,
-      "zoom": "nenhum"
-    },
-    {
-      "arquivo": "f09z.mp4",
-      "inicio": 0.0,
-      "fim": 6.0,
-      "volume": 0,
-      "zoom": "nenhum"
-    },
-    {
       "arquivo": "f10z.mp4",
       "inicio": 0.0,
       "fim": 6.0,
@@ -104,13 +83,6 @@
     },
     {
       "arquivo": "g02z.mp4",
-      "inicio": 0.0,
-      "fim": 6.0,
-      "volume": 0,
-      "zoom": "nenhum"
-    },
-    {
-      "arquivo": "g03z.mp4",
       "inicio": 0.0,
       "fim": 6.0,
       "volume": 0,
@@ -153,6 +125,13 @@
     },
     {
       "arquivo": "f15z.mp4",
+      "inicio": 0.0,
+      "fim": 6.0,
+      "volume": 0,
+      "zoom": "nenhum"
+    },
+    {
+      "arquivo": "g07z.mp4",
       "inicio": 0.0,
       "fim": 6.0,
       "volume": 0,

@@ -1,6 +1,6 @@
 {
   "projeto": "palestras-serpentes",
-  "geradoEm": "2026-12-31T12:09:59.854Z",
+  "geradoEm": "2026-12-31T12:22:52.713Z",
   "criterios": {
     "limiarCena": 0.3,
     "janela": 4,
@@ -698,6 +698,19 @@
     },
     {
       "arquivo": "g06z.mp4",
+      "duracao": 6.72,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 25,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "g07z.mp4",
       "duracao": 6.72,
       "largura": 1080,
       "altura": 1920,
@@ -1663,6 +1676,24 @@
         "luma": 101.1,
         "saturacao": 20,
         "variacao": 3.77
+      }
+    },
+    {
+      "arquivo": "g07z.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 6.62,
+      "duracao": 6.62,
+      "nota": 44.2,
+      "metricas": {
+        "nitidez": 0.64,
+        "exposicao": 0.11,
+        "cor": 0.11,
+        "estabilidade": 0.69,
+        "blur": 4.5,
+        "luma": 207.1,
+        "saturacao": 6.3,
+        "variacao": 6.88
       }
     },
     {
