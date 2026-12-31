@@ -1,6 +1,6 @@
 {
   "projeto": "palestras-serpentes",
-  "geradoEm": "2026-12-31T02:26:14.798Z",
+  "geradoEm": "2026-12-31T12:09:59.854Z",
   "criterios": {
     "limiarCena": 0.3,
     "janela": 4,
@@ -630,6 +630,84 @@
       "hdr": false,
       "bits": 8,
       "cortes": []
+    },
+    {
+      "arquivo": "g01z.mp4",
+      "duracao": 6.72,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 25,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "g02z.mp4",
+      "duracao": 6.72,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 25,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "g03z.mp4",
+      "duracao": 6.72,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 25,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "g04z.mp4",
+      "duracao": 6.72,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 25,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "g05z.mp4",
+      "duracao": 6.72,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 25,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    },
+    {
+      "arquivo": "g06z.mp4",
+      "duracao": 6.72,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 25,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
     }
   ],
   "candidatos": [
@@ -703,6 +781,24 @@
         "luma": 102.4,
         "saturacao": 10.7,
         "variacao": 0
+      }
+    },
+    {
+      "arquivo": "g05z.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 6.62,
+      "duracao": 6.62,
+      "nota": 63.5,
+      "metricas": {
+        "nitidez": 0.62,
+        "exposicao": 0.91,
+        "cor": 0.16,
+        "estabilidade": 0.82,
+        "blur": 4.68,
+        "luma": 127.1,
+        "saturacao": 8.8,
+        "variacao": 3.92
       }
     },
     {
@@ -793,6 +889,24 @@
         "luma": 94.5,
         "saturacao": 17.6,
         "variacao": 0
+      }
+    },
+    {
+      "arquivo": "g03z.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 6.62,
+      "duracao": 6.62,
+      "nota": 61.6,
+      "metricas": {
+        "nitidez": 0.55,
+        "exposicao": 0.93,
+        "cor": 0.12,
+        "estabilidade": 0.86,
+        "blur": 5.16,
+        "luma": 125.3,
+        "saturacao": 6.7,
+        "variacao": 3.18
       }
     },
     {
@@ -1048,6 +1162,24 @@
       }
     },
     {
+      "arquivo": "g04z.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 6.62,
+      "duracao": 6.62,
+      "nota": 56.8,
+      "metricas": {
+        "nitidez": 0.62,
+        "exposicao": 0.54,
+        "cor": 0.14,
+        "estabilidade": 0.86,
+        "blur": 4.69,
+        "luma": 163.6,
+        "saturacao": 7.9,
+        "variacao": 3.07
+      }
+    },
+    {
       "arquivo": "f13z.mp4",
       "cena": 1,
       "inicio": 0,
@@ -1081,6 +1213,24 @@
         "luma": 134.5,
         "saturacao": 5.3,
         "variacao": 0
+      }
+    },
+    {
+      "arquivo": "g01z.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 6.62,
+      "duracao": 6.62,
+      "nota": 56.3,
+      "metricas": {
+        "nitidez": 0.4,
+        "exposicao": 0.95,
+        "cor": 0.09,
+        "estabilidade": 0.86,
+        "blur": 6.2,
+        "luma": 123.4,
+        "saturacao": 5,
+        "variacao": 2.98
       }
     },
     {
@@ -1135,6 +1285,24 @@
         "luma": 134.5,
         "saturacao": 5.3,
         "variacao": 0
+      }
+    },
+    {
+      "arquivo": "g06z.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 6.62,
+      "duracao": 6.62,
+      "nota": 55.9,
+      "metricas": {
+        "nitidez": 0.49,
+        "exposicao": 0.95,
+        "cor": 0.17,
+        "estabilidade": 0.65,
+        "blur": 5.56,
+        "luma": 113.5,
+        "saturacao": 9.1,
+        "variacao": 7.66
       }
     },
     {
@@ -1279,6 +1447,24 @@
         "luma": 113.6,
         "saturacao": 5.2,
         "variacao": 6.13
+      }
+    },
+    {
+      "arquivo": "g02z.mp4",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 6.62,
+      "duracao": 6.62,
+      "nota": 52.7,
+      "metricas": {
+        "nitidez": 0.44,
+        "exposicao": 0.61,
+        "cor": 0.16,
+        "estabilidade": 0.87,
+        "blur": 5.93,
+        "luma": 156.7,
+        "saturacao": 8.9,
+        "variacao": 2.77
       }
     },
     {

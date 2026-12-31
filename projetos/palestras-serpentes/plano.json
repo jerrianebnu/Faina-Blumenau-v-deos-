@@ -117,6 +117,48 @@
       "duracao": 6,
       "zoom": "nenhum",
       "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-17.mp4",
+      "duracao": 6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-18.mp4",
+      "duracao": 6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-19.mp4",
+      "duracao": 6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-20.mp4",
+      "duracao": 6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-21.mp4",
+      "duracao": 6,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/palestras-serpentes/clipe-22.mp4",
+      "duracao": 6,
+      "zoom": "nenhum",
+      "velocidade": 1
     }
   ],
   "layout": "cheio",
