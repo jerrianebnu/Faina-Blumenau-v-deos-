@@ -1,0 +1,18 @@
+{
+  "alvo": 23,
+  "total": 32.3,
+  "clipes": [
+    {
+      "arquivo": "work/boa-vista-maopelada/clipe-01.mp4",
+      "duracao": 32.3,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mov",
+        "inicio": 0,
+        "fim": 32.3,
+        "nota": null
+      }
+    }
+  ]
+}

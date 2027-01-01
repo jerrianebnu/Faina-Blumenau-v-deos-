@@ -1,0 +1,36 @@
+{
+  "estilo": "fauna",
+  "manchete": "Boa Vista: alimentar o mão-pelada o põe em risco; perto de casa, ele fica à mercê de cães e carros; não alimente",
+  "mancheteInicio": 0,
+  "transicao": 1,
+  "mancheteFonte": 38,
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "arquivo": "work/boa-vista-maopelada/clipe-01.mp4",
+      "duracao": 32.3,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Boa Vista · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "",
+  "volumeTrilha": 0.35,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}
