@@ -1,0 +1,17 @@
+{
+  "estilo": "fauna",
+  "manchete": "Timbó: cutia com ferimento na cabeça, provavelmente atingida por carro, foi resgatada pela Polícia Militar Ambiental",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Timbó",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "",
+  "transicao": 0.5,
+  "mancheteFonte": 38,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "cinema",
+  "cenas": [
+    {"arquivo": "v2.mov", "inicio": 0.0, "fim": 28.0},
+    {"arquivo": "v1.mov", "inicio": 0.0, "fim": 3.1, "volume": 0}
+  ]
+}

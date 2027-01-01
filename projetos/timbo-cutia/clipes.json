@@ -1,0 +1,30 @@
+{
+  "alvo": 22.5,
+  "total": 31.1,
+  "clipes": [
+    {
+      "arquivo": "work/timbo-cutia/clipe-01.mp4",
+      "duracao": 28,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v2.mov",
+        "inicio": 0,
+        "fim": 28,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/timbo-cutia/clipe-02.mp4",
+      "duracao": 3.1,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "v1.mov",
+        "inicio": 0,
+        "fim": 3.1,
+        "nota": null
+      }
+    }
+  ]
+}
