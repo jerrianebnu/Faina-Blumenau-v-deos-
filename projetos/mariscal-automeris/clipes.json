@@ -1,16 +1,16 @@
 {
-  "alvo": 21,
-  "total": 12,
+  "alvo": 22.5,
+  "total": 24,
   "clipes": [
     {
       "arquivo": "work/mariscal-automeris/clipe-01.mp4",
-      "duracao": 12,
+      "duracao": 24,
       "zoom": "entrar",
       "enquadramento": "cortar",
       "origem": {
         "arquivo": "fotoz.mp4",
         "inicio": 0,
-        "fim": 12,
+        "fim": 24,
         "nota": null
       }
     }

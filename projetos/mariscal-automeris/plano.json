@@ -1,6 +1,6 @@
 {
   "estilo": "fauna",
-  "manchete": "Mariscal: mariposas do gênero Automeris não se alimentam na fase adulta",
+  "manchete": "Mariscal: mariposas do gênero *Automeris* não se alimentam na fase adulta",
   "mancheteInicio": 0,
   "vinhetaTexto": [
     "Fauna de",
@@ -14,7 +14,7 @@
     {
       "volume": 0,
       "arquivo": "work/mariscal-automeris/clipe-01.mp4",
-      "duracao": 12,
+      "duracao": 24,
       "zoom": "nenhum",
       "velocidade": 1
     }

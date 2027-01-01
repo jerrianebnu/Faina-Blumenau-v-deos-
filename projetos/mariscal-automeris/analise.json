@@ -1,6 +1,6 @@
 {
   "projeto": "mariscal-automeris",
-  "geradoEm": "2027-01-01T18:02:05.410Z",
+  "geradoEm": "2027-01-01T18:05:52.051Z",
   "criterios": {
     "limiarCena": 0.3,
     "janela": 4,
@@ -9,7 +9,7 @@
   "fontes": [
     {
       "arquivo": "fotoz.mp4",
-      "duracao": 12.08,
+      "duracao": 24.08,
       "largura": 1080,
       "altura": 1920,
       "fps": 25,
@@ -25,37 +25,91 @@
     {
       "arquivo": "fotoz.mp4",
       "cena": 1,
-      "inicio": 5.99,
-      "fim": 11.98,
-      "duracao": 5.99,
-      "nota": 72.1,
+      "inicio": 19.18,
+      "fim": 23.98,
+      "duracao": 4.8,
+      "nota": 76.1,
       "metricas": {
         "nitidez": 0.81,
-        "exposicao": 0.69,
-        "cor": 0.56,
-        "estabilidade": 0.75,
-        "blur": 3.33,
-        "luma": 87.5,
-        "saturacao": 30.7,
-        "variacao": 5.55
+        "exposicao": 0.72,
+        "cor": 0.59,
+        "estabilidade": 0.86,
+        "blur": 3.34,
+        "luma": 90,
+        "saturacao": 32.7,
+        "variacao": 3.04
+      }
+    },
+    {
+      "arquivo": "fotoz.mp4",
+      "cena": 1,
+      "inicio": 14.39,
+      "fim": 19.18,
+      "duracao": 4.8,
+      "nota": 74.8,
+      "metricas": {
+        "nitidez": 0.81,
+        "exposicao": 0.7,
+        "cor": 0.57,
+        "estabilidade": 0.84,
+        "blur": 3.34,
+        "luma": 88.3,
+        "saturacao": 31.2,
+        "variacao": 3.48
+      }
+    },
+    {
+      "arquivo": "fotoz.mp4",
+      "cena": 1,
+      "inicio": 9.59,
+      "fim": 14.39,
+      "duracao": 4.8,
+      "nota": 73.3,
+      "metricas": {
+        "nitidez": 0.81,
+        "exposicao": 0.68,
+        "cor": 0.54,
+        "estabilidade": 0.82,
+        "blur": 3.31,
+        "luma": 86,
+        "saturacao": 29.5,
+        "variacao": 3.87
+      }
+    },
+    {
+      "arquivo": "fotoz.mp4",
+      "cena": 1,
+      "inicio": 4.8,
+      "fim": 9.59,
+      "duracao": 4.8,
+      "nota": 72,
+      "metricas": {
+        "nitidez": 0.82,
+        "exposicao": 0.66,
+        "cor": 0.51,
+        "estabilidade": 0.8,
+        "blur": 3.29,
+        "luma": 84,
+        "saturacao": 27.8,
+        "variacao": 4.31
       }
     },
     {
       "arquivo": "fotoz.mp4",
       "cena": 1,
       "inicio": 0,
-      "fim": 5.99,
-      "duracao": 5.99,
-      "nota": 68.7,
+      "fim": 4.8,
+      "duracao": 4.8,
+      "nota": 70.7,
       "metricas": {
         "nitidez": 0.82,
         "exposicao": 0.65,
-        "cor": 0.49,
-        "estabilidade": 0.69,
-        "blur": 3.29,
-        "luma": 83.3,
-        "saturacao": 27.1,
-        "variacao": 6.83
+        "cor": 0.48,
+        "estabilidade": 0.78,
+        "blur": 3.25,
+        "luma": 82.6,
+        "saturacao": 26.2,
+        "variacao": 4.81
       }
     }
   ]
