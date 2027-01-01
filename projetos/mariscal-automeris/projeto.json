@@ -1,0 +1,18 @@
+{
+  "estilo": "fauna",
+  "manchete": "Mariscal: mariposas do gênero Automeris não se alimentam na fase adulta",
+  "logo": "",
+  "vinhetaTexto": ["Fauna de", "Bombinhas"],
+  "rodape": "brand/bombinhas/banner-guia-fauna.png",
+  "extras": {"especie": false, "legendas": false, "local": false},
+  "local": "Mariscal · Bombinhas",
+  "narracao": {"modo": "nenhuma"},
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.5,
+  "transicao": 1.0,
+  "mancheteFonte": 40,
+  "enquadramento": "auto",
+  "estabilizar": false,
+  "cor": "natural",
+  "cenas": [{"arquivo": "fotoz.mp4", "inicio": 0.0, "fim": 12.0, "volume": 0, "zoom": "nenhum"}]
+}
