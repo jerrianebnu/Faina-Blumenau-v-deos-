@@ -12,3 +12,4 @@
 - COR PADRÃO: tom de documentário (animais "documental", pessoas "quente"); ver skill fauna-editar.
 - INTEGRIDADE: nunca gerar/alterar a aparência real dos animais (sem IA generativa, interpolação,
   mudança de cor ou velocidade sem pedido explícito). Detalhes em `.claude/skills/fauna-editar/SKILL.md`.
+- MANCHETES: concisas, no MÁXIMO 3 linhas no vídeo (~75 caracteres com mancheteFonte 40). Sempre mostrar ~5 opções antes de montar.
