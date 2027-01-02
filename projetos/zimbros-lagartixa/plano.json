@@ -1,0 +1,62 @@
+{
+  "estilo": "fauna",
+  "manchete": "Zimbros: veio clandestina nos navios coloniais; hoje, a lagartixa-de-casa vigia nossas paredes",
+  "mancheteInicio": 0,
+  "vinhetaTexto": [
+    "Fauna de",
+    "Bombinhas"
+  ],
+  "rodape": "brand/bombinhas/banner-guia-fauna.png",
+  "transicao": 0.6,
+  "mancheteFonte": 40,
+  "mancheteJanelas": [
+    [
+      1.6,
+      16
+    ]
+  ],
+  "logo": "",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/zimbros-lagartixa/clipe-01.mp4",
+      "duracao": 6.4,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/zimbros-lagartixa/clipe-02.mp4",
+      "duracao": 6.4,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/zimbros-lagartixa/clipe-03.mp4",
+      "duracao": 6.4,
+      "zoom": "nenhum",
+      "velocidade": 1
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Zimbros · Bombinhas",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.5,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}

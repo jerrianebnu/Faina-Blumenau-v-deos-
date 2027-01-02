@@ -1,0 +1,42 @@
+{
+  "alvo": 20.5,
+  "total": 19.200000000000003,
+  "clipes": [
+    {
+      "arquivo": "work/zimbros-lagartixa/clipe-01.mp4",
+      "duracao": 6.4,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mov",
+        "inicio": 0,
+        "fim": 6.4,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/zimbros-lagartixa/clipe-02.mp4",
+      "duracao": 6.4,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mov",
+        "inicio": 0,
+        "fim": 6.4,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/zimbros-lagartixa/clipe-03.mp4",
+      "duracao": 6.4,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mov",
+        "inicio": 0,
+        "fim": 6.4,
+        "nota": null
+      }
+    }
+  ]
+}

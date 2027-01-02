@@ -1,0 +1,44 @@
+{
+  "projeto": "zimbros-lagartixa",
+  "geradoEm": "2027-01-02T00:45:04.398Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "video.mov",
+      "duracao": 6.406009,
+      "largura": 360,
+      "altura": 640,
+      "fps": 30,
+      "temAudio": true,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "video.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 6.31,
+      "duracao": 6.31,
+      "nota": 27.6,
+      "metricas": {
+        "nitidez": 0,
+        "exposicao": 0.56,
+        "cor": 0.08,
+        "estabilidade": 0.59,
+        "blur": 12.21,
+        "luma": 161.5,
+        "saturacao": 4.3,
+        "variacao": 9.01
+      }
+    }
+  ]
+}
