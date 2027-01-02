@@ -1,0 +1,80 @@
+{
+  "projeto": "centro-tamandua",
+  "geradoEm": "2027-01-02T13:09:15.559Z",
+  "criterios": {
+    "limiarCena": 0.3,
+    "janela": 4,
+    "minimo": 1.6
+  },
+  "fontes": [
+    {
+      "arquivo": "video.mov",
+      "duracao": 13.916667,
+      "largura": 576,
+      "altura": 1024,
+      "fps": 24,
+      "temAudio": false,
+      "codec": "h264",
+      "transferencia": "bt709",
+      "hdr": false,
+      "bits": 8,
+      "cortes": []
+    }
+  ],
+  "candidatos": [
+    {
+      "arquivo": "video.mov",
+      "cena": 1,
+      "inicio": 4.61,
+      "fim": 9.21,
+      "duracao": 4.61,
+      "nota": 43.1,
+      "metricas": {
+        "nitidez": 0.61,
+        "exposicao": 0.52,
+        "cor": 0.19,
+        "estabilidade": 0.3,
+        "blur": 4.72,
+        "luma": 70,
+        "saturacao": 10.2,
+        "variacao": 15.34
+      }
+    },
+    {
+      "arquivo": "video.mov",
+      "cena": 1,
+      "inicio": 0,
+      "fim": 4.61,
+      "duracao": 4.61,
+      "nota": 41.8,
+      "metricas": {
+        "nitidez": 0.53,
+        "exposicao": 0.57,
+        "cor": 0.17,
+        "estabilidade": 0.34,
+        "blur": 5.3,
+        "luma": 75.2,
+        "saturacao": 9.5,
+        "variacao": 14.63
+      }
+    },
+    {
+      "arquivo": "video.mov",
+      "cena": 1,
+      "inicio": 9.21,
+      "fim": 13.82,
+      "duracao": 4.61,
+      "nota": 37.2,
+      "metricas": {
+        "nitidez": 0.54,
+        "exposicao": 0.68,
+        "cor": 0.23,
+        "estabilidade": 0,
+        "blur": 5.22,
+        "luma": 86,
+        "saturacao": 12.7,
+        "variacao": 22.03
+      }
+    }
+  ]
+}

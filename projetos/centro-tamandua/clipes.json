@@ -1,0 +1,30 @@
+{
+  "alvo": 21,
+  "total": 27.8,
+  "clipes": [
+    {
+      "arquivo": "work/centro-tamandua/clipe-01.mp4",
+      "duracao": 13.9,
+      "zoom": "entrar",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mov",
+        "inicio": 0,
+        "fim": 13.9,
+        "nota": null
+      }
+    },
+    {
+      "arquivo": "work/centro-tamandua/clipe-02.mp4",
+      "duracao": 13.9,
+      "zoom": "sair",
+      "enquadramento": "cortar",
+      "origem": {
+        "arquivo": "video.mov",
+        "inicio": 0,
+        "fim": 13.9,
+        "nota": null
+      }
+    }
+  ]
+}

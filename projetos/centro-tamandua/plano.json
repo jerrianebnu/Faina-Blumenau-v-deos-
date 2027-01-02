@@ -1,0 +1,51 @@
+{
+  "estilo": "fauna",
+  "manchete": "Centro: morador antigo da região, o tamanduá-mirim passeou em frente ao Neumarkt",
+  "mancheteInicio": 0,
+  "transicao": 0.8,
+  "mancheteFonte": 40,
+  "mancheteJanelas": [
+    [
+      1.6,
+      34.5
+    ]
+  ],
+  "logo": "brand/logo.png",
+  "clipes": [
+    {
+      "volume": 0,
+      "arquivo": "work/centro-tamandua/clipe-01.mp4",
+      "duracao": 13.9,
+      "zoom": "nenhum",
+      "velocidade": 1
+    },
+    {
+      "volume": 0,
+      "arquivo": "work/centro-tamandua/clipe-02.mp4",
+      "duracao": 13.9,
+      "zoom": "entrar",
+      "zoomIntensidade": 0.4,
+      "velocidade": 0.6
+    }
+  ],
+  "layout": "cheio",
+  "extras": {
+    "especie": false,
+    "legendas": false,
+    "local": false
+  },
+  "especie": {
+    "nomePopular": "",
+    "nomeCientifico": "",
+    "detalhe": ""
+  },
+  "local": "Centro · Blumenau",
+  "narracao": "",
+  "narracaoInicio": 0.8,
+  "trilha": "brand/trilha-ambiente.m4a",
+  "volumeTrilha": 0.5,
+  "volumeAmbiente": 1,
+  "legendas": [],
+  "credito": "",
+  "assinatura": ""
+}
